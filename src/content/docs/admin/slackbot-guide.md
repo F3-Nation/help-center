@@ -228,7 +228,9 @@ When someone cannot see a control, identify the tool and role first. Do not gran
 
 Choose the AO and default location, then its event type and optional tag. Set the start date and, if the schedule is temporary, an end date. A blank end date means it continues indefinitely. The form describes a one-hour default duration when no end time is provided.
 
-Select the weekdays and interval. **Series Frequency** distinguishes Week from Month. **Which week of the month?** only applies to monthly schedules; **Last** means the last occurrence of that weekday, not necessarily a fixed fourth week. A blank series name defaults to the AO name plus event type.
+When adding a series, select the weekdays and interval. The Slack editor for an existing series does not currently expose a weekday field. To change an existing workout’s weekday, use [Change a recurring workout’s day of the week](../change-workout-weekday/).
+
+**Series Frequency** distinguishes Week from Month. **Which week of the month?** only applies to monthly schedules; **Last** means the last occurrence of that weekday, not necessarily a fixed fourth week. A blank series name defaults to the AO name plus event type.
 
 Review these independent options before saving:
 
