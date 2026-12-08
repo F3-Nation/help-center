@@ -3,6 +3,7 @@ title: "My stats are split between two profiles. What should I do?"
 description: "Bring split attendance and history back into one profile."
 audience: "PAX"
 reviewStatus: "Form instructions reviewed; merge process not performed"
+topic: "Profiles and stats"
 ---
 
 Two profiles, one PAX? Choose the account you want to keep, then ask authorized support to bring your history together.
@@ -28,5 +29,4 @@ PAX can request a merge; authorized support performs it. The form describes movi
 
 ## Helpful links
 
-- [F3 Operations: PAX identity and account recovery](https://f3-tech-help-pilot.michaeldpotter.chatgpt.site/references.html#pax-identity-and-account-recovery)
 - [F3 — Request to Merge F3 Profile](https://docs.google.com/forms/d/e/1FAIpQLSdCMxf-sC-lp-A6ybZNIx562Ky3B0gVPaCtJYBZE9La3r3MWA/viewform)

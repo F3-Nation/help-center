@@ -3,6 +3,7 @@ title: "Give visiting PAX credit in your backblast"
 description: "Find the right Nation profile, even when a visitor is not in your Slack."
 audience: "PAX"
 reviewStatus: "Operations cross-workspace attendance guidance reviewed"
+topic: "Backblasts"
 ---
 
 A visiting PAX should not need a second attendance record just because he is not in your workspace.

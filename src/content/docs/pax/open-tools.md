@@ -3,6 +3,7 @@ title: "Open the F3 Nation tools in Slack"
 description: "Find calendars, settings, and workout posts in your regional Slack."
 audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
+topic: "Getting started"
 ---
 
 Your regional Slack workspace puts the Nation App’s tools close at hand. Use the full commands below to get where you need to go.

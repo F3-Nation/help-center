@@ -6,7 +6,7 @@ reviewStatus: Maintainer review required
 ---
 
 :::note[About this guidance]
-F3 Nation’s help center provides practical guidance for PAX and regional administrators. Instructions marked as not live-tested still need verification against the current application.
+F3 Nation’s help center provides practical guidance for PAX and regional administrators. Some instructions have not been tested against the live application; check the current app before relying on a step.
 :::
 
 Use the sidebar to browse PAX and admin guides, or search for the task you want to complete. No account is needed for reading a published copy; repository access is separate from website access.
@@ -18,4 +18,4 @@ Use the sidebar to browse PAX and admin guides, or search for the task you want 
 - Find the admin quick guide and its permission limitations.
 - Read the contributing guide to learn how article proposals and media work.
 
-This repository contains only reader-facing guidance. Private source evidence, Slack post links, personal data, and credentials do not belong here.
+Published articles contain only reader-facing guidance. Private source evidence, Slack post links, personal data, and credentials do not belong here.

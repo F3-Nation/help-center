@@ -3,6 +3,7 @@ title: "Submit a backblast for your workout"
 description: "Capture the workout and give every PAX credit for posting."
 audience: "PAX"
 reviewStatus: "Current Slack App SOP reviewed 2026-12-06; authenticated flow not tested"
+topic: "Backblasts"
 ---
 
 The workout is done. Now capture who posted and what went down—without creating a duplicate event.

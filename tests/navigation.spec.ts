@@ -94,3 +94,39 @@ test('search passage links reveal matching instructions in a hidden tab', async 
   await expect(article.getByRole('tabpanel').filter({ hasText: 'Start Date Override' })).toBeVisible();
   await expect(page.locator('#reader-new-tab')).toHaveAttribute('href', /\/pax\/f3-me-quick-guide\/$/);
 });
+
+test('two-word searches offer partial matches', async ({ page }) => {
+  await page.locator('#search').fill('calendar zzzzqq');
+  await expect(page.locator('#heading')).toHaveText('Closest matches across all articles');
+  await expect(page.locator('#articles article:visible').first()).toBeVisible();
+});
+
+test('role filters apply before and during search without losing the query', async ({ page }) => {
+  const audience = page.locator('#audience');
+  const admin = page.locator('#articles article').filter({ has: page.locator('a[href$="/admin/install-connect/"]') });
+  const pax = page.locator('#articles article').filter({ has: page.locator('a[href$="/pax/take-q/"]') });
+  await audience.selectOption('admin');
+  await expect(admin).toBeVisible();
+  await expect(pax).toBeHidden();
+  await audience.selectOption('PAX');
+  await expect(admin).toBeHidden();
+  await expect(pax).toBeVisible();
+  await page.locator('#search').fill('calendar');
+  for (const role of ['admin', 'PAX']) {
+    await audience.selectOption(role);
+    await expect(page.locator('#search')).toHaveValue('calendar');
+    const results = page.locator('#articles article:visible');
+    expect(await results.count()).toBeGreaterThan(0);
+    for (const value of await results.evaluateAll(nodes => nodes.map(n => n.getAttribute('data-audience')))) {
+      expect(value === 'PAX').toBe(role === 'PAX');
+    }
+  }
+});
+
+test('visitor attendance is listed under Backblasts', async ({ page }) => {
+  const article = page.locator('#articles article').filter({ has: page.locator('a[href$="/pax/visiting-pax-attendance/"]') });
+  await page.getByRole('button', { name: 'Backblasts', exact: true }).click();
+  await expect(article).toBeVisible();
+  await page.getByRole('button', { name: 'F3 websites', exact: true }).click();
+  await expect(article).toBeHidden();
+});

@@ -5,7 +5,7 @@ const docs = (await getCollection('docs')).filter(e => e.id.startsWith('pax/') |
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const rows = docs.map(e => ({
  title: e.data.title, summary: e.data.description || '', audience: e.data.audience,
- topic: e.data.topic || (e.id.startsWith('admin/') ? 'Regional administration' : /profile|emergency|me-quick/.test(e.id) ? 'Profiles and stats' : /backblast/.test(e.id) ? 'Backblasts' : /take-q/.test(e.id) ? 'Calendars and Qs' : /site|region-pages/.test(e.id) ? 'F3 websites' : 'Getting started'),
+ topic: e.data.topic!,
  href: `${base}/${e.id.replace(/\.(md|mdx)$/, '')}/`, text: e.body || '', status: e.data.reviewStatus,
 }));
 const rendered = await Promise.all(docs.map(async (entry) => ({ entry, ...(await renderEntry(entry)) })));
@@ -127,10 +127,11 @@ function highlighted(target:HTMLElement,text:string,words:string[]) {
 function render(){
  topicSelect.value=topic;
  const words=queryWords(input.value);
- const completeMatch=index.some(item=>words.every(w=>(item.title+' '+item.text).toLowerCase().includes(w)));
+ const matchesAudience=(item: typeof index[number])=>!audience.value||(audience.value==='PAX'?item.card.dataset.audience==='PAX':item.card.dataset.audience!=='PAX');
+ const completeMatch=index.some(item=>matchesAudience(item)&&words.every(w=>(item.title+' '+item.text).toLowerCase().includes(w)));
  const scored=index.map(item=>{
   const lower=(item.title+' '+item.text).toLowerCase();
-  const show=words.length?(completeMatch?words.every(w=>lower.includes(w)):words.filter(w=>lower.includes(w)).length>=Math.max(1,Math.ceil(words.length*0.65))):(!topic||item.card.dataset.topic===topic)&&(!audience.value||(audience.value==='PAX'?item.card.dataset.audience==='PAX':item.card.dataset.audience!=='PAX'));
+  const show=matchesAudience(item)&&(words.length?(completeMatch?words.every(w=>lower.includes(w)):words.filter(w=>lower.includes(w)).length>=Math.max(1,Math.min(words.length-1,Math.ceil(words.length*0.65)))):(!topic||item.card.dataset.topic===topic));
   let best=item.passages[0],bestScore=-1;
   for(const passage of item.passages){
    const timingBonus=/\b(often|when|frequency)\b/i.test(input.value)&&/\b(hourly|daily|weekly|minutes?|scheduled)\b/i.test(passage.text)?12:0;

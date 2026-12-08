@@ -3,6 +3,7 @@ title: "Admin quick guide: choose the right management screen"
 description: "Choose the right screen for users, workouts, locations, and regional leadership."
 audience: "Editor or admin required"
 reviewStatus: "Public pages and/or repository reviewed; authenticated flows not tested"
+topic: "Regional administration"
 ---
 
 <span class="permission-pill">Editor or admin required</span>

@@ -3,6 +3,7 @@ title: "Find an open slot and take the Q"
 description: "Find your date, take the Q, and confirm you’re on the calendar."
 audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
+topic: "Calendars and Qs"
 ---
 
 Ready to lead? Find an open spot on the calendar, check the details, and put your name down.

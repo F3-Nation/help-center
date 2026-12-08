@@ -3,6 +3,7 @@ title: "Find and share your region’s public workout page"
 description: "Find workout details and share your region with visiting PAX."
 audience: "PAX"
 reviewStatus: "Public pages and/or repository reviewed; authenticated flows not tested"
+topic: "F3 websites"
 ---
 
 Going downrange or welcoming a visitor? Your region’s public workout page is an easy place to start.

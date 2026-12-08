@@ -3,6 +3,7 @@ title: "Install the Nation App and connect your region"
 description: "Connect your regional Slack workspace to the Nation App."
 audience: "Admin"
 reviewStatus: "Document guidance reviewed; live flow not tested"
+topic: "Regional administration"
 ---
 
 <span class="permission-pill">Admin required</span>
