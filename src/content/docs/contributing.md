@@ -140,6 +140,8 @@ Put reviewed images in `public/media` and reference them using the site's `/medi
 
 Remove personal contact details, private conversations, emergency information, invite links, credentials, and sign-in codes before adding media. Use synthetic examples where possible. Label mockups and illustrations as such; never present them as screenshots of a working application. Keep originals and private source evidence outside Git. When a UI changes, update or remove misleading screenshots.
 
+For Slack Block Kit screenshots and source-based UI previews, **use Slack’s Block Kit Builder** to render the source-generated payload with synthetic data. Do not substitute a custom HTML/CSS renderer or an AI-generated imitation. Label Builder captures as previews, not authenticated production screenshots; they do not verify live interactions, permissions, or deployment. If the Builder is inaccessible, report the blocker and leave the capture pending rather than silently substituting another renderer. An alternative requires explicit maintainer approval.
+
 Videos need captions or a transcript. Keep large original recordings in maintained media storage rather than the repository; use approved links or supported embeds.
 
 ## Local setup and checks
