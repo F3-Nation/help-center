@@ -113,9 +113,7 @@ First reopen the relevant screen and check the same region, date, and account. A
 
 ## Traveling: use Downrange without starting over
 
-Search for the destination region in Downrange. The result depends on that region’s invitation policy: it may show a link, offer a request for an invite, or ask for an email address so destination admins can invite you directly.
-
-Read the destination’s instructions and add a useful introduction when requesting an invitation. If an approved link fails, use **That link didn’t work** when offered rather than submitting multiple unrelated requests.
+Traveling or travelling to another region? Follow [Posting downrange: get a Slack invite to another region](../downrange-slack-invite/) for step-by-step instructions. The destination’s policy determines whether you see a link, request approval, or share your email for an invitation.
 
 Visiting PAX can HC from another region’s calendar. Taking an open Q remotely depends on the destination’s **Take Q from other regions’ calendars** setting. A missing Take Q action does not mean you cannot visit.
 

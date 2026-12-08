@@ -8,6 +8,8 @@ topic: "Troubleshooting"
 
 An approved Downrange request and a working Slack invitation are two different things. The invitation itself can still be unusable.
 
+Need to request an invite first? See [Posting downrange: get a Slack invite to another region](../../pax/downrange-slack-invite/).
+
 ## Try this
 
 1. Confirm the destination region and workspace in the invitation.
