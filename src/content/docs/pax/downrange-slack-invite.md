@@ -2,7 +2,7 @@
 title: "Posting downrange: get a Slack invite to another region"
 description: "Traveling or travelling? Use the F3 Slackbot’s Downrange menu to join another region’s Slack before your visit."
 audience: "PAX"
-reviewStatus: "Draft; source checked 2026-12-08; illustrated with synthetic data, not live Slack screenshots"
+reviewStatus: "Draft; source checked 2026-12-08; Block Kit Builder previews with synthetic data; not live-tested"
 topic: "Getting started"
 ---
 
@@ -21,9 +21,9 @@ A request is not a Slack membership. The destination region decides whether to s
 3. Under **Search for a region**, type at least two characters of the destination region’s name.
 4. Select the intended region from the results. Read the invitation information that appears below the search.
 
-<img src="/media/downrange-search-illustration.png" alt="Source-based form illustration: Downrange has a Search for a region selector with the placeholder Type to search for a region." />
+<img src="/media/downrange-search-illustration.png" alt="Block Kit Builder preview: Downrange has a Search for a region selector with the placeholder Type to search for a region." />
 
-*Form illustration from the app’s view builder, not a live Slack screenshot. Use the region search to find where you are visiting.*
+*Block Kit Builder preview with synthetic data, not a live Slack screenshot. Use the region search to find where you are visiting.*
 
 ## Get the invite
 
@@ -41,9 +41,9 @@ Follow the option shown for that region:
 2. Click **Send Request for Invite**. This sends a request to the destination region’s admins; it does not immediately join you to Slack.
 3. Check the confirmation shown in Downrange, then watch for a reply from the F3 Nation app in Slack. An approved link request can arrive by DM.
 
-<img src="/media/downrange-request-illustration.png" alt="Source-based form illustration with Example Region selected, an optional Introduction, and the Send Request for Invite button." />
+<img src="/media/downrange-request-illustration.png" alt="Block Kit Builder preview with Example Region selected, an optional Introduction, and the Send Request for Invite button." />
 
-*Form illustration with synthetic region data. Add a useful introduction, then send the request when you are ready to contact that region’s admins.*
+*Block Kit Builder preview with synthetic region data, not a live Slack screenshot. Add a useful introduction, then send the request when you are ready to contact that region’s admins.*
 
 ### The region uses direct email invitations
 

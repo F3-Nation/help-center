@@ -142,6 +142,16 @@ Remove personal contact details, private conversations, emergency information, i
 
 For Slack Block Kit screenshots and source-based UI previews, **use Slack’s Block Kit Builder** to render the source-generated payload with synthetic data. Do not substitute a custom HTML/CSS renderer or an AI-generated imitation. Label Builder captures as previews, not authenticated production screenshots; they do not verify live interactions, permissions, or deployment. If the Builder is inaccessible, report the blocker and leave the capture pending rather than silently substituting another renderer. An alternative requires explicit maintainer approval.
 
+### Standard Slack preview capture
+
+1. Generate the relevant Block Kit payload from checked application source with synthetic data; record the revision and capture date in private review evidence.
+2. Load it into Slack’s Block Kit Builder using the matching surface and light mode. Compare the rendered controls with the source payload, including optional fields and footer buttons; remove Builder-added defaults that are absent from the source. Disclose any preview-only compatibility adjustments.
+3. Use the existing F3 logo from `public/media/f3-logo.svg` in the preview’s app-icon/header position instead of the Builder’s generic icon. This is a capture-only branding adjustment, not a change to app configuration. Do not redraw the logo.
+4. Capture only the complete form or relevant message, with consistent padding, readable native Slack text, and no Builder editor, toolbar, hover controls, clipped content, or unrelated workspace UI. Match nearby screenshots; do not rebuild the controls in custom HTML/CSS.
+5. Add descriptive alternative text and a caption identifying it as a Block Kit Builder preview with synthetic data, not a live procedure test. Inspect the image and the article on desktop and phone, standalone and in the homepage reader.
+
+Do not use **Preview in Slack** or send requests merely to capture documentation. Keep source payloads and original captures outside published sources; publish only privacy-reviewed media.
+
 Videos need captions or a transcript. Keep large original recordings in maintained media storage rather than the repository; use approved links or supported embeds.
 
 ## Local setup and checks
