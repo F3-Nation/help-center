@@ -38,7 +38,7 @@ for (const section of sections) {
 let opener: HTMLAnchorElement | null = null;
 document.addEventListener('click', event => {
  const link=(event.target as Element).closest<HTMLAnchorElement>('a');
- if(!link || link.id==='reader-new-tab' || link.target==='_blank' || link.hasAttribute('download') || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ if(!link || link.getAttribute('role')==='tab' || link.id==='reader-new-tab' || link.target==='_blank' || link.hasAttribute('download') || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
  const url=new URL(link.href,location.href);
  if(url.origin!==location.origin) return;
  const section=sections.find(item=>item.dataset.href===url.pathname);
@@ -48,12 +48,17 @@ document.addEventListener('click', event => {
  sections.forEach(item=>item.hidden=item!==section);
  const titleLink=[...document.querySelectorAll<HTMLAnchorElement>('[data-reader-link]')].find(item=>new URL(item.href).pathname===url.pathname);
  document.querySelector('#reader-title')!.textContent=titleLink?.textContent||link.textContent;
- document.querySelector('#reader-new-tab')!.setAttribute('href',url.href);
+ document.querySelector('#reader-new-tab')!.setAttribute('href',url.hash.startsWith('#search-passage-') ? url.origin+url.pathname : url.href);
  if(!reader.open) reader.showModal();
  document.body.style.overflow='hidden';reader.scrollTop=0;
  if(url.hash){
   let id='';try{id=decodeURIComponent(url.hash.slice(1));}catch{return;}
   const heading=[...section.querySelectorAll<HTMLElement>('[id]')].find(item=>item.id===id);
+  if(heading){
+   const panel=heading.closest<HTMLElement>('[role="tabpanel"]');
+   const tab=panel && [...section.querySelectorAll<HTMLAnchorElement>('[role="tab"]')].find(item=>item.id===panel.getAttribute('aria-labelledby'));
+   tab?.click();
+  }
   if(heading) requestAnimationFrame(()=>{reader.scrollTop+=heading.getBoundingClientRect().top-reader.getBoundingClientRect().top-90;});
  }
 });
@@ -101,7 +106,10 @@ const index=cards.map((card, order)=>{
  const passages: {text:string;heading:string;anchor:string}[]=[];
  section?.querySelectorAll<HTMLElement>('h2,h3,h4,p,li,tr,pre').forEach(node=>{
   if(/^H[234]$/.test(node.tagName)){heading=node.textContent?.replace(/Section titled.*$/,'').trim()||'';anchor=node.id;}
-  else if(!node.closest('li li') && node.textContent?.trim()) passages.push({text:node.textContent.replace(/\s+/g,' ').trim(),heading,anchor});
+  else if(!node.closest('li li') && node.textContent?.trim()) {
+   if(node.closest('[role="tabpanel"]') && !node.id) node.id='search-passage-'+order+'-'+passages.length;
+   passages.push({text:node.textContent.replace(/\s+/g,' ').trim(),heading,anchor:node.closest('[role="tabpanel"]')?node.id:anchor});
+  }
  });
  return {card,link,order,passages,title:link.textContent||'',text:section?.textContent||card.dataset.search||''};
 });

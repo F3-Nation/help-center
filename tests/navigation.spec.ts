@@ -84,3 +84,13 @@ test('mobile topic dropdown replaces buttons and stays synchronized on desktop',
   await expect(page.getByRole('button', { name: 'Handbooks', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#topic-select')).not.toBeVisible();
 });
+
+test('search passage links reveal matching instructions in a hidden tab', async ({ page }) => {
+  await page.locator('#search').fill('Start Date Override');
+  const result = page.locator('#articles article:visible').filter({ has: page.locator('a[data-reader-link][href$="/pax/f3-me-quick-guide/"]') });
+  await result.locator('.search-section').click();
+  const article = page.locator('.reader-article:visible');
+  await expect(article.getByRole('tab', { name: 'In Slack', exact: true })).toHaveAttribute('aria-selected', 'true');
+  await expect(article.getByRole('tabpanel').filter({ hasText: 'Start Date Override' })).toBeVisible();
+  await expect(page.locator('#reader-new-tab')).toHaveAttribute('href', /\/pax\/f3-me-quick-guide\/$/);
+});
