@@ -1,78 +1,151 @@
+<p align="center">
+  <img src="public/media/f3-logo.svg" alt="F3" width="180" />
+</p>
+
 # F3 Nation Help Center
 
-A shared home for practical guidance on using F3 Nation’s technology: frequently
-asked questions, troubleshooting articles, and step-by-step guides for PAX and
-the volunteers who support their regions.
+### Less tech friction. More time in the gloom.
 
-## Who this is for
+Practical answers for the PAX—and the volunteers who keep F3’s technology moving.
+From your first Slackbot command to regional administration, this project turns
+hard-won answers into guidance the next guy can actually find.
 
-- **All PAX:** find workouts, manage an F3 profile, use the Nation Slack app,
-  and understand attendance and statistics.
-- **Qs and Site Qs:** manage Q commitments, preblasts, backblasts, and workout
-  information.
-- **Regional administrators and ITQs:** configure regional tools, maintain
-  accurate records, and help PAX resolve problems.
+**Find an answer. Learn the tools. Help the next PAX.**
 
-Articles should clearly identify actions that require editor or administrator
-permissions. Where a task is supported both on the web and in Slack, show both
-routes and explain meaningful differences.
+[Explore the handbooks](#start-here) · [Contribute an answer](#bring-what-you-know) · [Run locally](#launch-your-local-copy) · [Contributor guide](src/content/docs/contributing.md)
 
-## Project approach
+> **Project status:** An actively developing Astro/Starlight prototype. Coverage
+> and screenshots are still growing; this is not a complete migration of the pilot.
+> The build workflow validates changes but does not deploy the site.
 
-The help center is being developed from an Astro Starlight proof of concept.
-The approach uses Markdown and MDX for articles, Git for change history, and
-pull requests for review. Starlight provides the documentation layout and
-build-time search; the public reading experience is designed around finding
-answers by task and topic.
+## Start here
 
-This repository is the destination for that work. It currently contains the
-project introduction only; the site source, migrated articles, build checks,
-and publishing configuration are not installed here. There are no local build
-or development commands to run yet.
+| Your mission | Your starting point |
+| --- | --- |
+| Get comfortable with the Slackbot | [PAX quick start and handbook](src/content/docs/pax/slackbot-guide.md) |
+| Configure tools for your region | [Regional admin handbook](src/content/docs/admin/slackbot-guide.md) |
+| Find regional leadership or your ITQ | [Organization and ITQ guide](src/content/docs/pax/organization-and-itqs.md) |
+| Understand missing data or delayed changes | [Troubleshooting updates](src/content/docs/troubleshooting/changes-not-showing.md) |
+| Get help with something not covered | [Where to ask for help](src/content/docs/troubleshooting/get-help.md) |
+| Make the knowledge base better | [Contributor guide and templates](src/content/docs/contributing.md) |
 
-Content and media should remain portable rather than depend on a proprietary
-knowledge-base format. Screenshots need descriptive alternative text, and
-instructional videos need captions or a transcript. Large video originals
-belong in maintained media storage rather than the source repository.
+## Built for the people doing the work
 
-## Contributing
+- **PAX:** profiles, Slack tools, workout information, attendance, and statistics.
+- **Qs and Site Qs:** Q commitments, preblasts, backblasts, and accurate event information.
+- **Regional administrators and ITQs:** configuration, permissions, troubleshooting, and supporting your region.
 
-Contributions use forks and pull requests, including contributions from
-maintainers. Propose focused changes that a reviewer can verify in one sitting.
-Describe the reader-facing improvement and how to check it. Human maintainers
-review and merge changes; access to the repository does not make unreviewed
-content authoritative.
+The goal is useful guidance at two speeds: **a quick answer when you need it,
+and a deeper handbook when you want to understand the options.** Permission-dependent
+actions should be identified clearly. Where web and Slack routes are supported,
+guides should explain their meaningful differences.
 
-For each article:
+## Bring what you know
 
-- State the task, intended audience, and any permission requirements.
-- Prefer clear steps and meaningful links over unexplained tool names.
-- Preserve links and attribution to supporting documents.
-- Distinguish verified behavior from reported issues, planned features, and
-  procedures that have not been tested in the live application.
-- Check that screenshots, examples, and instructions are appropriate for a
-  public audience.
+You do not need to be a developer—or a polished writer—to contribute.
 
-## Sources, privacy, and AI assistance
+**A recurring question. A confusing setting. A fix that finally worked.**
+Those are all good starting points. Send a maintainer the question, the answer
+as you understand it, and how it was verified. Keep private evidence in an
+approved private channel rather than a public issue or pull request.
 
-Slack discussions, documents, application behavior, and source-code references
-can inform articles. Detailed source provenance belongs in a separate,
-access-controlled record so guidance can be checked and maintained without
-exposing private discussions.
+For source contributions, the flow is:
 
-Do not commit private Slack archives, Slack-post attribution or links,
-credentials, sign-in codes, personal contact information, or unredacted private
-screenshots. Public document citations do not grant readers access to those
-documents; their original sharing permissions still apply.
+**Search → verify → write → preview → pull request → human review**
 
-AI agents may help discover topics, reconcile sources, and draft article
-changes. Their proposals follow the same pull-request review process as human
-contributions. An agent’s summary is not proof that a procedure works or that a
-feature is deployed.
+Use a fork and focused branch, including for maintainer contributions. Update
+existing coverage before creating another article. The
+[shared contributor guide](src/content/docs/contributing.md) covers titles,
+categories, article templates, screenshots, checks, and the review process.
+It is the editorial reference for humans and AI-assisted contributions alike.
+AI agents must also follow [the repository instructions](AGENTS.md).
 
-## Hosting
+## Plain text. Real history. No database required.
 
-GitHub Pages is the proposed public hosting target. Repository visibility,
-website publication, custom domains, and deployment settings are separate
-choices. This introduction does not enable hosting, change DNS, or publish a
-website.
+The answers live in Markdown and MDX. Astro and Starlight turn them into a
+searchable, themed website; Git preserves the change history, and pull requests
+make proposed changes reviewable.
+
+- **Portable content:** articles remain readable outside the website.
+- **Shared presentation:** the site handles layout, navigation, and styling.
+- **Searchable answers:** the homepage supports topic/audience browsing and search.
+- **Reviewable changes:** small corrections and full guides use the same workflow.
+
+No database is needed to serve the articles. Content changes require rebuilding
+the site; editing locally is not the same as publishing.
+
+## Launch your local copy
+
+Use the Node version specified in [.nvmrc](.nvmrc), then run from the repository root:
+
+```sh
+npm ci
+npm run build
+npm run check:links
+npm run dev -- --host 127.0.0.1 --port 8953 --background
+```
+
+Open **http://127.0.0.1:8953/**.
+If that port is occupied, use another unused port without stopping someone else’s service.
+
+Manage your background dev server:
+
+```sh
+npm exec astro dev status
+npm exec astro dev logs
+npm exec astro dev stop
+```
+
+To inspect generated full-article search, build the site, stop your own dev
+server, and serve the production output:
+
+```sh
+npm run build
+npm run preview -- --host 127.0.0.1 --port 8953
+```
+
+Stop that foreground preview with Ctrl+C. These commands run a local copy;
+they do not publish a website.
+
+## Know the terrain
+
+| Location | What belongs there |
+| --- | --- |
+| [src/content/docs/](src/content/docs/) | Articles, handbooks, troubleshooting, and contributor guidance |
+| [public/media/](public/media/) | Reviewed images and illustrations safe for public reading |
+| [src/pages/index.astro](src/pages/index.astro) | Searchable help-center homepage |
+| [src/styles/](src/styles/) | Shared site and article styling |
+| [astro.config.mjs](astro.config.mjs) | Astro/Starlight configuration and navigation |
+| [scripts/check-links.mjs](scripts/check-links.mjs) | Built internal-link and media checks |
+
+## Trust is part of the product
+
+A helpful answer needs more than confident wording. Verify UI labels, permissions,
+and behavior. Distinguish current implementation from production deployment,
+reported issues from confirmed causes, and planned features from available ones.
+
+Slack discussions and source code can inform an article, but private source
+provenance belongs in separate, access-controlled storage—not the public reading experience.
+Do not commit private Slack archives, message attribution or links, credentials,
+sign-in codes, personal contact information, or unredacted private screenshots.
+Use synthetic examples where possible.
+
+Screenshots need useful alternative text and captions. Videos need captions or
+a transcript; large originals belong in maintained media storage, not Git.
+Public document citations do not change the source document’s sharing permissions.
+
+**Human maintainers review and merge. AI assistance does not bypass review.**
+
+## Publication is a separate step
+
+GitHub Pages is the proposed public hosting target. Hosting, domains, DNS, and
+deployment settings are separate decisions. A passing build or merged article
+does not, by itself, mean the public website has changed.
+
+---
+
+**Solved it once? Help the next PAX find it.**
+
+### Browser regression checks
+
+After building, run `npx playwright install chromium` once, then `npm run test:e2e`. The tests start an isolated static preview on loopback port 8961 and stop it afterward; leave that port free. They cover related-article navigation, search excerpts and section jumps, and clearing search when selecting a topic.

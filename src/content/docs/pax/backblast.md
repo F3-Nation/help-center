@@ -1,0 +1,43 @@
+---
+title: "Submit a backblast for your workout"
+description: "Capture the workout and give every PAX credit for posting."
+audience: "PAX"
+reviewStatus: "Current Slack App SOP reviewed 2026-12-06; authenticated flow not tested"
+topic: "Backblasts"
+---
+
+The workout is done. Now capture who posted and what went down—without creating a duplicate event.
+
+## Get started
+
+1. Use Fill Backblast on the event's original preblast or the bot's post-Q reminder. You can also use `/backblast` and select your past Q.
+2. Confirm the event, date, AO, Q, and any co-Qs.
+3. Review attendance: remove no-shows and add walk-ups, Downrange PAX, and FNGs.
+4. Add the title, group photo if appropriate, and Moleskine.
+5. Choose **Send now** to publish, or **Save and send later** to keep a draft. Check the option before submitting.
+6. After publishing, check the date, attendance, and photo on the posted backblast.
+
+<div class="annotated-screenshot">
+<img src="/media/backblast-attendance.png" alt="Illustration of backblast attendance fields and posting choices." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:21%;width:92%;height:7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:37.3%;width:92%;height:7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:53.5%;width:92%;height:7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:70.4%;width:27%;height:9%"></span>
+</div>
+
+*Form excerpt illustration: review attendance, then choose Send now or Save and send later.*
+
+## Keep your work—and the right record
+
+Writing a long recap on your phone? Save a draft before switching apps or locking the screen. You can also write the narrative in your notes app and paste it into the form.
+
+Use the [visitor attendance guide](/pax/visiting-pax-attendance/) for PAX who are not in your workspace. Compare the final attendance list with who actually posted; an HC is a plan, not proof of attendance.
+
+Keep private COT details out of the Moleskine: that text can appear publicly in PAX Vault and other F3 tools. Add the group photo through the supported upload field rather than relying on a Slack reply as its long-term record.
+
+## Need to correct something?
+
+Open the original backblast's edit action and confirm the event before saving. If editing is locked, ask your regional admin. For an older event, move the calendar search start date backward. Date and event-tag corrections may require an authorized helper to use **Settings → Manage Schedules & Events → Manage Single Events** instead of the backblast form.
+
+A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same record, stop and ask support to check their event linkage. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
+
+## Reference
+
+- [F3 Nation Slack App SOP — Submitting a Backblast](https://docs.google.com/document/d/1e7tmuY3irKDt9oy1URQVcxPwxyet1ZY_bVZhGvhESEw/edit)

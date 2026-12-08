@@ -1,0 +1,21 @@
+import { defineConfig } from 'astro/config';
+import externalLinks from './scripts/external-links.mjs';
+import starlight from '@astrojs/starlight';
+export default defineConfig({
+  site: 'https://help.f3nation.com',
+  markdown: { rehypePlugins: [externalLinks] },
+  integrations: [starlight({
+    title: 'F3 Tech Help',
+    logo: { src: './src/assets-f3-logo.svg', alt: 'F3 Nation', replacesTitle: false },
+    description: 'Practical guidance for F3 Nation technology.',
+    customCss: ['./src/styles/custom.css'],
+    sidebar: [
+      { label: 'Help center', link: '/' },
+      { label: 'About this help center', slug: 'overview' },
+      { label: 'Troubleshooting', items: [{ autogenerate: { directory: 'troubleshooting' } }] },
+      { label: 'For PAX', items: [{ autogenerate: { directory: 'pax' } }] },
+      { label: 'For admins', items: [{ autogenerate: { directory: 'admin' } }] },
+      { label: 'Contributor guide', slug: 'contributing' },
+    ],
+  })],
+});
