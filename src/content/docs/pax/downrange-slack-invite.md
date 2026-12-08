@@ -21,7 +21,10 @@ A request is not a Slack membership. The destination region decides whether to s
 3. Under **Search for a region**, type at least two characters of the destination region’s name.
 4. Select the intended region from the results. Read the invitation information that appears below the search.
 
+<div class="annotated-screenshot">
 <img src="/media/downrange-search-illustration.png" alt="Block Kit Builder preview: Downrange has a Search for a region selector with the placeholder Type to search for a region." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:4.1%;top:39.3%;width:44.5%;height:9%"></span>
+</div>
 
 *Block Kit Builder preview with synthetic data, not a live Slack screenshot. Use the region search to find where you are visiting.*
 
@@ -41,7 +44,11 @@ Follow the option shown for that region:
 2. Click **Send Request for Invite**. This sends a request to the destination region’s admins; it does not immediately join you to Slack.
 3. Check the confirmation shown in Downrange, then watch for a reply from the F3 Nation app in Slack. An approved link request can arrive by DM.
 
+<div class="annotated-screenshot">
 <img src="/media/downrange-request-illustration.png" alt="Block Kit Builder preview with Example Region selected, an optional Introduction, and the Send Request for Invite button." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:4.1%;top:56.4%;width:91.8%;height:18.3%"></span>
+<span aria-hidden="true" class="screenshot-highlight" style="left:4.1%;top:79%;width:44.5%;height:5%"></span>
+</div>
 
 *Block Kit Builder preview with synthetic region data, not a live Slack screenshot. Add a useful introduction, then send the request when you are ready to contact that region’s admins.*
 
