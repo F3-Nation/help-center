@@ -1,0 +1,23 @@
+@import './guide-content.css';
+:root { --sl-color-accent-low: #450a0a; --sl-color-accent: #dc2626; --sl-color-accent-high: #fecaca; }
+
+/* Keep supporting cautions subordinate to the instructions. */
+.starlight-aside--caution{background:transparent!important;border:0!important;border-top:1px solid #d9e1e5!important;padding:10px 0 0!important;margin:20px 0!important;font-size:.85rem!important;line-height:1.6!important;color:#50616b!important}
+.starlight-aside--caution .starlight-aside__title{display:none!important}
+.starlight-aside--caution p{margin:0!important;color:inherit!important;font-size:inherit!important}
+
+:root{--sl-color-accent:#ff8585;--sl-color-accent-high:#ffc7c7;--sl-color-accent-low:#442427}
+:root[data-theme="light"]{--sl-color-accent:#b52324;--sl-color-accent-high:#8c171b;--sl-color-accent-low:#fce9e9}
+:root[data-theme="dark"] .starlight-aside--caution{color:#b9bec3!important;border-color:#41464b!important}
+
+.permission-pill{display:inline-block;border:1px solid currentColor;border-radius:7px;padding:3px 11px;font-size:.78rem;font-weight:650;font-variant-caps:all-small-caps;letter-spacing:.055em;line-height:1.5;background:var(--badge,#fce9e9);color:var(--badge-ink,#8c171b)}
+:root[data-theme="dark"] .permission-pill{background:#442427;color:#ffc7c7}
+
+:root{--sl-font:Arial,Helvetica,sans-serif;--sl-color-bg:#17191c;--sl-color-bg-nav:#0c0c0c;--sl-color-bg-sidebar:#17191c;--sl-color-hairline:#41464b;--sl-color-text:#f2f2f2}
+:root[data-theme="light"]{--sl-color-bg:#fff;--sl-color-bg-nav:#0c0c0c;--sl-color-bg-sidebar:#f2f3f4;--sl-color-hairline:#d8dadd;--sl-color-text:#181818}
+.header{border-bottom:3px solid #b52324}
+.header .site-title{color:white;font-size:1rem;font-weight:800;letter-spacing:.04em}
+.header .site-title img{filter:invert(1)}
+.header starlight-theme-select{color:white}
+.content-panel h1{font-weight:850;letter-spacing:-.035em;line-height:1.15;font-size:clamp(1.8rem,4vw,2.5rem)}
+.sl-markdown-content{--guide-line:var(--sl-color-hairline);--guide-paper:var(--sl-color-bg-sidebar);--guide-accent:var(--sl-color-accent)}

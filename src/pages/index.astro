@@ -1,0 +1,242 @@
+---
+import ThemePicker from '../components/ThemePicker.astro';
+import { getCollection, render as renderEntry } from 'astro:content';
+const docs = (await getCollection('docs')).filter(e => e.id.startsWith('pax/') || e.id.startsWith('admin/') || e.id.startsWith('troubleshooting/'));
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const rows = docs.map(e => ({
+ title: e.data.title, summary: e.data.description || '', audience: e.data.audience,
+ topic: e.data.topic || (e.id.startsWith('admin/') ? 'Regional administration' : /profile|emergency|me-quick/.test(e.id) ? 'Profiles and stats' : /backblast/.test(e.id) ? 'Backblasts' : /take-q/.test(e.id) ? 'Calendars and Qs' : /site|region-pages/.test(e.id) ? 'F3 websites' : 'Getting started'),
+ href: `${base}/${e.id.replace(/\.(md|mdx)$/, '')}/`, text: e.body || '', status: e.data.reviewStatus,
+}));
+const rendered = await Promise.all(docs.map(async (entry) => ({ entry, ...(await renderEntry(entry)) })));
+const normalized = (text: string) => text.toLowerCase().replace(/[.!?]+$/g, '').trim();
+const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'Handbooks') - Number(a === 'Handbooks'));
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>F3 Tech Help</title><link rel="icon" type="image/svg+xml" href={`${base}/media/f3-logo.svg`}/><link rel="stylesheet" href={`${base}/pilot.css`}/><style>.article-card{padding:20px}.article-card h3{font-size:1.14rem;line-height:1.4;margin:9px 0}.article-card h3 a{color:var(--ink);text-decoration:none}.article-card h3 a:hover{text-decoration:underline}.article-card p{color:var(--muted);margin:0;font-size:.94rem}.article-card .review-status{margin-top:12px;font-size:.8rem}@media(max-width:700px){.article-card{padding:16px}}.demo-label{font-size:.8rem;color:#50616b}</style></head>
+<body><a class="skip" href="#results">Skip to articles</a><header><a class="brand" href={`${base}/`}><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="56" height="56"/> <span>TECH HELP</span></a><ThemePicker /></header>
+<section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
+<main><aside><select id="audience" aria-label="Filter articles by audience"><option value="">Role: Everyone</option><option value="PAX">Role: PAX</option><option value="admin">Role: Regional admins</option></select><select id="topic-select" aria-label="Filter articles by topic"><option value="">Topic: All topics</option>{topics.map(t=><option value={t}>Topic: {t}</option>)}</select><h2>Browse topics</h2><nav id="topics" aria-label="Topics"><button data-topic="" aria-pressed="true">All topics</button>{topics.map(t=><button data-topic={t} aria-pressed="false">{t}</button>)}</nav></aside>
+<section id="results" tabindex="-1"><div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p><div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p>{r.audience !== 'PAX' && <div class="card-permissions"><span class="permission-pill">{r.audience === 'Admin' ? 'Admin required' : r.audience}</span></div>}</div></article>)}</div></section></main>
+<footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
+<dialog id="reader" aria-labelledby="reader-title">
+<div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a></div>
+<div class="reader-heading"><div class="reader-brand"><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="44" height="44"/><span class="eyebrow">TECH HELP · GUIDE</span></div><h2 id="reader-title"></h2></div>
+<div id="reader-content">{rendered.map(({entry, Content}) => <section class="reader-article" data-href={`${base}/${entry.id.replace(/\.(md|mdx)$/, '')}/`} hidden><Content /></section>)}</div>
+</dialog>
+<script>
+const reader = document.querySelector<HTMLDialogElement>('#reader')!;
+const sections = [...document.querySelectorAll<HTMLElement>('.reader-article')];
+// Embedded Markdown retains links relative to its standalone article.
+for (const section of sections) {
+ const articleUrl = new URL(section.dataset.href!, location.href);
+ section.querySelectorAll<HTMLAnchorElement>('a[href]').forEach(link => {
+  const href = link.getAttribute('href')!;
+  link.href = new URL(href, articleUrl).href;
+ });
+}
+let opener: HTMLAnchorElement | null = null;
+document.addEventListener('click', event => {
+ const link=(event.target as Element).closest<HTMLAnchorElement>('a');
+ if(!link || link.id==='reader-new-tab' || link.target==='_blank' || link.hasAttribute('download') || event.button!==0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+ const url=new URL(link.href,location.href);
+ if(url.origin!==location.origin) return;
+ const section=sections.find(item=>item.dataset.href===url.pathname);
+ if(!section) return;
+ event.preventDefault();
+ if(!reader.open) opener=link;
+ sections.forEach(item=>item.hidden=item!==section);
+ const titleLink=[...document.querySelectorAll<HTMLAnchorElement>('[data-reader-link]')].find(item=>new URL(item.href).pathname===url.pathname);
+ document.querySelector('#reader-title')!.textContent=titleLink?.textContent||link.textContent;
+ document.querySelector('#reader-new-tab')!.setAttribute('href',url.href);
+ if(!reader.open) reader.showModal();
+ document.body.style.overflow='hidden';reader.scrollTop=0;
+ if(url.hash){
+  let id='';try{id=decodeURIComponent(url.hash.slice(1));}catch{return;}
+  const heading=[...section.querySelectorAll<HTMLElement>('[id]')].find(item=>item.id===id);
+  if(heading) requestAnimationFrame(()=>{reader.scrollTop+=heading.getBoundingClientRect().top-reader.getBoundingClientRect().top-90;});
+ }
+});
+document.querySelector('#reader-close')!.addEventListener('click', () => reader.close());
+reader.addEventListener('keydown', event => { if(event.key === 'Escape'){ event.preventDefault(); reader.close(); } }, true);
+reader.addEventListener('close', () => {document.body.style.overflow = ''; opener?.focus({preventScroll:true});});
+
+const input=document.querySelector('#search') as HTMLInputElement;
+const audience=document.querySelector('#audience') as HTMLSelectElement;
+const phoneLayout = matchMedia('(max-width: 700px)');
+function fitSearchViewport() {
+ document.documentElement.style.setProperty('--search-height', `${window.visualViewport?.height ?? window.innerHeight}px`);
+ document.documentElement.style.setProperty('--search-top', `${window.visualViewport?.offsetTop ?? 0}px`);
+}
+window.visualViewport?.addEventListener('resize', fitSearchViewport);
+window.visualViewport?.addEventListener('scroll', fitSearchViewport);
+fitSearchViewport();
+input.addEventListener('focus', () => {
+ if (!phoneLayout.matches) return;
+ document.body.classList.add('search-focused');
+ window.scrollTo({top: 0, behavior: 'instant'});
+});
+document.querySelector('#search-done')!.addEventListener('click', () => {
+ input.blur();
+ document.body.classList.remove('search-focused');
+});
+phoneLayout.addEventListener('change', () => {
+ if (!phoneLayout.matches) document.body.classList.remove('search-focused');
+});
+
+let topic='';
+const topicSelect=document.querySelector<HTMLSelectElement>('#topic-select')!;
+topicSelect.addEventListener('change',()=>{topic=topicSelect.value;input.value='';render();});
+const cards = [...document.querySelectorAll<HTMLElement>('#articles article')];
+const ignored = new Set(['a','an','the','what','does','do','is','are','how','can','i','my','to','of','in','it','why','often','when']);
+function queryWords(value: string) {
+ const terms=value.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
+ const useful=terms.filter(w=>!ignored.has(w));
+ return [...new Set((useful.length?useful:terms).map(w=>w.length>5&&w.endsWith('ing')?w.slice(0,-3):w.length>5&&w.endsWith('ed')?w.slice(0,-2):w.length>4&&w.endsWith('s')?w.slice(0,-1):w))];
+}
+const index=cards.map((card, order)=>{
+ const link=card.querySelector<HTMLAnchorElement>('h3 a')!;
+ const section=sections.find(s=>s.dataset.href===link.getAttribute('href'));
+ let heading='', anchor='';
+ const passages: {text:string;heading:string;anchor:string}[]=[];
+ section?.querySelectorAll<HTMLElement>('h2,h3,h4,p,li,tr,pre').forEach(node=>{
+  if(/^H[234]$/.test(node.tagName)){heading=node.textContent?.replace(/Section titled.*$/,'').trim()||'';anchor=node.id;}
+  else if(!node.closest('li li') && node.textContent?.trim()) passages.push({text:node.textContent.replace(/\s+/g,' ').trim(),heading,anchor});
+ });
+ return {card,link,order,passages,title:link.textContent||'',text:section?.textContent||card.dataset.search||''};
+});
+function highlighted(target:HTMLElement,text:string,words:string[]) {
+ target.replaceChildren();
+ // Build text nodes, never HTML from a query or article passage.
+ const pattern=new RegExp('('+words.join('|')+')[\\p{L}\\p{N}]*','giu');
+ let last=0;
+ for(const match of text.matchAll(pattern)){
+  target.append(document.createTextNode(text.slice(last,match.index)));
+  const mark=document.createElement('mark');mark.textContent=match[0];target.append(mark);last=match.index!+match[0].length;
+ }
+ target.append(document.createTextNode(text.slice(last)));
+}
+function render(){
+ topicSelect.value=topic;
+ const words=queryWords(input.value);
+ const completeMatch=index.some(item=>words.every(w=>(item.title+' '+item.text).toLowerCase().includes(w)));
+ const scored=index.map(item=>{
+  const lower=(item.title+' '+item.text).toLowerCase();
+  const show=words.length?(completeMatch?words.every(w=>lower.includes(w)):words.filter(w=>lower.includes(w)).length>=Math.max(1,Math.ceil(words.length*0.65))):(!topic||item.card.dataset.topic===topic)&&(!audience.value||(audience.value==='PAX'?item.card.dataset.audience==='PAX':item.card.dataset.audience!=='PAX'));
+  let best=item.passages[0],bestScore=-1;
+  for(const passage of item.passages){
+   const timingBonus=/\b(often|when|frequency)\b/i.test(input.value)&&/\b(hourly|daily|weekly|minutes?|scheduled)\b/i.test(passage.text)?12:0;
+   const score=timingBonus+words.reduce((n,w)=>n+(passage.text.toLowerCase().includes(w)?2:0)+(passage.heading.toLowerCase().includes(w)?3:0),0);
+   if(score>bestScore){best=passage;bestScore=score;}
+  }
+  const box=item.card.querySelector<HTMLElement>('.search-match')!;box.hidden=!show||!words.length;box.replaceChildren();
+  if(show&&words.length&&best){
+   const jump=document.createElement('a');jump.className='search-section';jump.href=item.link.getAttribute('href')!+(best.anchor?'#'+encodeURIComponent(best.anchor):'');jump.textContent=best.heading||'Read matching passage';
+   const excerpt=document.createElement('p');const first=Math.min(...words.map(w=>best.text.toLowerCase().indexOf(w)).filter(n=>n>=0));
+   let start=Number.isFinite(first)?Math.max(0,first-80):0;
+   if(start>0){const boundary=best.text.indexOf(' ',start);if(boundary>=0)start=boundary+1;}
+   const end=Math.min(best.text.length,start+300);let text=best.text.slice(start,end);if(end<best.text.length)text=text.replace(/\s+\S*$/,'');
+   highlighted(excerpt,(start?'…':'')+text+(end<best.text.length?'…':''),words);box.append(jump,excerpt);
+  }
+  item.card.hidden=!show;
+  return {...item,show,score:bestScore+words.reduce((n,w)=>n+(item.title.toLowerCase().includes(w)?8:0),0)};
+ });
+ scored.sort((a,b)=>words.length?b.score-a.score||a.order-b.order:a.order-b.order).forEach(item=>document.querySelector('#articles')!.append(item.card));
+ const count=scored.filter(i=>i.show).length;
+ document.querySelector('#count')!.textContent=`${count} articles`;
+ document.querySelector('#heading')!.textContent=words.length?(completeMatch?'Search results across all articles':'Closest matches across all articles'):topic||'All articles';
+ (document.querySelector('#empty') as HTMLElement).hidden=count>0;
+ document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic===topic)));
+}
+input.addEventListener('input',render);audience.addEventListener('change',render);document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.onclick=()=>{topic=b.dataset.topic||'';input.value='';render();});(document.querySelector('#clear') as HTMLButtonElement).onclick=()=>{input.value='';render();};(document.querySelector('#reset') as HTMLButtonElement).onclick=()=>{topic='';input.value='';audience.value='';render();};
+</script></body></html>
+
+<style is:global>
+#reader{position:fixed;inset:0 0 0 auto;margin:0;width:min(900px,94vw);max-width:none;height:100dvh;max-height:none;border:0;padding:0;color:var(--ink);background:white;color-scheme:light;box-shadow:-12px 0 50px #13232c33;overflow-y:auto}
+#reader::backdrop{background:#13232c99}
+.reader-toolbar{position:sticky;top:0;z-index:2;background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 28px}
+.reader-toolbar button{border:1px solid #6c818b;background:transparent;color:white;padding:8px 12px;border-radius:5px}
+.reader-toolbar a{color:white;font-size:.9rem}
+.reader-heading{padding:32px 36px 16px;border-bottom:1px solid var(--line)}
+.reader-heading h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.025em;margin:12px 0}
+#reader-content{padding:24px 36px 50px;line-height:1.8}
+#reader-content section{border:0;margin:0}
+#reader-content h2{font-size:1.5rem;margin-top:32px}#reader-content h3{font-size:1.2rem}
+#reader-content li{margin:8px 0}#reader-content img,#reader-content video{max-width:100%;height:auto}
+#reader-content pre{overflow-x:auto;padding:16px;background:var(--paper)}
+#reader-content .starlight-aside{padding:16px 20px;background:#fff4df;border-left:3px solid #ba7200;margin:20px 0}
+#reader-content .starlight-aside__title{font-weight:700;display:flex;align-items:center;gap:8px}
+#reader-content .starlight-aside__title svg{width:20px;height:20px}
+#reader-content [role=tablist]{display:flex;gap:8px;border-bottom:1px solid var(--line);padding:0;list-style:none}
+#reader-content [role=tab]{display:block;padding:10px 16px;color:var(--ink);text-decoration:none}
+#reader-content [role=tab][aria-selected=true]{border-bottom:3px solid var(--orange);font-weight:700}
+#reader-content [hidden]{display:none!important}
+@media(max-width:700px){#reader{width:100vw}.reader-toolbar{padding:12px 16px}.reader-heading{padding:24px 20px 12px}#reader-content{padding:20px}.reader-toolbar a{font-size:.8rem}}
+</style>
+
+<style is:global>
+#reader-content .starlight-aside{color:#13232c;background:#fff4df}
+#reader-content .starlight-aside *{color:inherit}
+#reader-content .starlight-aside a{color:#174f74;text-decoration:underline}
+</style>
+
+<style is:global>
+
+/* Keep supporting cautions subordinate to the instructions. */
+#reader-content .starlight-aside--caution{background:transparent!important;border:0!important;border-top:1px solid #d9e1e5!important;padding:10px 0 0!important;margin:20px 0!important;font-size:.85rem!important;line-height:1.6!important;color:#50616b!important}
+#reader-content .starlight-aside--caution .starlight-aside__title{display:none!important}
+#reader-content .starlight-aside--caution p{margin:0!important;color:inherit!important;font-size:inherit!important}
+
+</style>
+
+<style>.card-permissions{margin-top:16px}.article-card p[hidden]{display:none}</style>
+
+<style>.brand,.reader-brand{display:flex;align-items:center;gap:14px}.brand img,.reader-brand img{display:block;object-fit:contain;flex-shrink:0}</style>
+
+<style is:global>
+@import "../styles/theme.css";
+</style>
+
+<style is:global>
+.search-match{margin:10px 0 14px;line-height:1.65;overflow-wrap:anywhere}
+.search-match[hidden]{display:none}
+.search-section{display:inline-block;font-size:.85rem;font-weight:700;margin-bottom:6px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.search-match mark{background:#ffe39a;color:#201700;border-radius:2px;padding:0 2px}
+</style>
+
+<style is:global>
+#search-done{display:none}
+@media(max-width:700px){
+ body.search-focused>header,body.search-focused main>aside,
+ body.search-focused .hero>.eyebrow,body.search-focused .hero>h1,
+ body.search-focused .hero>p{display:none}
+ body.search-focused .hero{position:sticky;top:0;z-index:3;padding:8px 12px;background:var(--surface);border-bottom:1px solid var(--line)}
+ body.search-focused .searchbox{margin:0;max-width:none}
+ body.search-focused #search-done{display:block}
+ body.search-focused main{margin-top:16px}
+ body.search-focused .demo-label{display:none}
+}
+</style>
+
+<style is:global>
+@media(max-width:700px){
+ body.search-focused{position:fixed;top:var(--search-top,0px);left:0;right:0;height:var(--search-height,100dvh);display:flex;flex-direction:column;overflow:hidden}
+ body.search-focused .hero{position:relative;flex:none}
+ body.search-focused main{flex:1;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;margin:0;padding-top:16px;padding-bottom:24px;-webkit-overflow-scrolling:touch}
+ body.search-focused>footer{display:none}
+}
+</style>
+
+<style>#audience{margin-top:0;margin-bottom:20px}</style>
+
+<style>@media(min-width:701px){#audience{margin-top:0;margin-bottom:20px}}</style>
+
+<style is:global>
+#topic-select{display:none}
+@media(max-width:700px){
+ main>aside>h2,main>aside>#topics{display:none}
+ #topic-select{display:block;margin:0}
+ #audience{margin-bottom:8px}
+ main>aside{margin-bottom:20px}
+}
+</style>

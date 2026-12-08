@@ -1,0 +1,55 @@
+---
+title: "Which F3 website should I use?"
+description: "Choose the right F3 tool for the task."
+audience: "PAX"
+reviewStatus: "Public pages and/or repository reviewed; authenticated flows not tested"
+---
+
+Looking for a workout, updating your profile, or planning your next Q? Start with what you want to do—not a list of app names.
+
+## Find a workout
+
+- **[F3 Map](https://map.f3nation.com/)** — explore workout locations on a map.
+- **[F3 Near Me](https://f3near.me/)** — find workouts near you.
+- **[Region Pages](https://regions.f3nation.com/)** — browse a region’s public workout listing and share it with a friend or visiting PAX.
+
+Before heading to an unfamiliar AO, check the time, address, and local notes. Confirm holiday or one-time changes with the region.
+
+## Update your profile
+
+**[F3 Me](https://me.f3nation.com/)** is the place for your profile, photo, personal details, and emergency contact information. Sign in with your established F3 email.
+
+## Check your attendance and stats
+
+Open **[PAX Vault](https://pax-vault.f3nation.com/)** for attendance and leadership statistics. If your history is split across profiles, see the [profile merge guide](/help-center/pax/duplicate-profile/).
+
+## Plan your next beatdown
+
+Use **[F3 Codex](https://codex.f3nation.com/)** for exercises and F3 terminology. A little inspiration for your next Q is only a click away.
+
+<div class="annotated-screenshot">
+<img src="/help-center/media/codex-exercise-search.png" alt="Search field in the F3 Codex Exicon." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:23%;width:94%;height:56%"></span>
+</div>
+
+*Search the Exicon by exercise name, alias, or description.*
+
+## Find the organizational structure
+
+The **[Org Chart](https://apps.f3nation.com/org)** shows F3’s organizational structure.
+
+## Manage regional records
+
+<span class="permission-pill">Editor or admin required</span>
+
+Use **[F3 Admin](https://admin.f3nation.com/)** for authorized regional data management. Signing in does not grant permissions; the records you can change depend on your assigned role and organization.
+
+See the [Admin quick guide](/help-center/admin/admin-quick-guide/) to choose the right management screen.
+
+## Not sure where to start?
+
+Bookmark the **[F3 Nation Apps directory](https://apps.f3nation.com/)** as your starting point for F3 tools. Not every Slack action has a web equivalent.
+
+## References
+
+- [F3 Nation Apps directory](https://apps.f3nation.com/)
