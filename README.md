@@ -85,7 +85,7 @@ npm run check:links
 npm run dev -- --host 127.0.0.1 --port 8953 --background
 ```
 
-Open **http://127.0.0.1:8953/help-center/**.
+Open **http://127.0.0.1:8953/**.
 If that port is occupied, use another unused port without stopping someone else’s service.
 
 Manage your background dev server:

@@ -14,7 +14,7 @@ A visiting PAX should not need a second attendance record just because he is not
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/backblast-attendance.png" alt="Form excerpt illustration: Use the remote-PAX field when the visitor is not in this Slack space." />
+<img src="/media/backblast-attendance.png" alt="Form excerpt illustration: Use the remote-PAX field when the visitor is not in this Slack space." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:37%;width:92%;height:7%"></span>
 </div>
 

@@ -13,7 +13,7 @@ Posted this morning but not seeing credit yet? Check the source backblast first.
 1. Confirm that the backblast was submitted for the correct date and AO—not just that a preblast exists.
 2. Ask the Q to check the final attendance list and the identity selected for you.
 3. Open [PAX Vault](https://pax-vault.f3nation.com/) and check the correct profile, region, and date filters.
-4. If you have more than one profile, use the [profile merge guide](/help-center/pax/duplicate-profile/) instead of creating another account.
+4. If you have more than one profile, use the [profile merge guide](/pax/duplicate-profile/) instead of creating another account.
 5. Allow for data refreshes. The operations material describes upstream processing and caching, so refreshing the browser is not proof that fresh source data has arrived. There is no verified refresh deadline in this guide.
 
 ## Still missing?
@@ -30,7 +30,7 @@ Ask the Q or admin whether the event was intentionally excluded from PAX Vault s
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/event-visibility.png" alt="Form excerpt illustration: Ask whether Exclude stats from PAX Vault was intentionally selected." />
+<img src="/media/event-visibility.png" alt="Form excerpt illustration: Ask whether Exclude stats from PAX Vault was intentionally selected." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:63%;width:78%;height:7%"></span>
 </div>
 

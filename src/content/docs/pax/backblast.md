@@ -17,7 +17,7 @@ The workout is done. Now capture who posted and what went down—without creatin
 6. After publishing, check the date, attendance, and photo on the posted backblast.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/backblast-attendance.png" alt="Illustration of backblast attendance fields and posting choices." />
+<img src="/media/backblast-attendance.png" alt="Illustration of backblast attendance fields and posting choices." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:21%;width:92%;height:7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:37.3%;width:92%;height:7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:53.5%;width:92%;height:7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:70.4%;width:27%;height:9%"></span>
 </div>
 
@@ -27,7 +27,7 @@ The workout is done. Now capture who posted and what went down—without creatin
 
 Writing a long recap on your phone? Save a draft before switching apps or locking the screen. You can also write the narrative in your notes app and paste it into the form.
 
-Use the [visitor attendance guide](/help-center/pax/visiting-pax-attendance/) for PAX who are not in your workspace. Compare the final attendance list with who actually posted; an HC is a plan, not proof of attendance.
+Use the [visitor attendance guide](/pax/visiting-pax-attendance/) for PAX who are not in your workspace. Compare the final attendance list with who actually posted; an HC is a plan, not proof of attendance.
 
 Keep private COT details out of the Moleskine: that text can appear publicly in PAX Vault and other F3 tools. Add the group photo through the supported upload field rather than relying on a Slack reply as its long-term record.
 

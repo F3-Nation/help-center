@@ -33,7 +33,7 @@ This creates an individual event. After the workout, use that same event for its
 5. Add the workout summary, review the posting option, and submit. Check the saved workout and attendance, and check the channel when the backblast is due to post.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/unscheduled-event.png" alt="Backblast form excerpt illustration showing the New Unscheduled Event button." />
+<img src="/media/unscheduled-event.png" alt="Backblast form excerpt illustration showing the New Unscheduled Event button." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:42%;width:45%;height:20%"></span>
 </div>
 

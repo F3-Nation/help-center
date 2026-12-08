@@ -16,7 +16,7 @@ Two profiles, one PAX? Choose the account you want to keep, then ask authorized 
 5. After the merge is completed, sign in to [https://me.f3nation.com](https://me.f3nation.com) and check the combined profile and history.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/profile-merge-email.png" alt="Blank New Email field on the profile merge request form." />
+<img src="/media/profile-merge-email.png" alt="Blank New Email field on the profile merge request form." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4.1%;top:63%;width:50%;height:15%"></span>
 </div>
 

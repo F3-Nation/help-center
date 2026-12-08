@@ -36,7 +36,7 @@ An FNG-reminder issue can have a different cause from an invitation failure. If 
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/downrange-settings.png" alt="Form excerpt illustration: Save the regional invitation in Slack invite link." />
+<img src="/media/downrange-settings.png" alt="Form excerpt illustration: Save the regional invitation in Slack invite link." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:64%;width:92%;height:11%"></span>
 </div>
 

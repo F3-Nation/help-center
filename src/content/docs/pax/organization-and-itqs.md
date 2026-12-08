@@ -17,7 +17,7 @@ Need help with F3 technology, but not sure who handles it? Start with your regio
 5. If regional help is unavailable or the problem needs wider support, find your region’s parent organizations in the directory and look for the **Sector ITQ**.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/organization-search.png" alt="F3 Geographic Directory search field beneath the Nation breadcrumb" />
+<img src="/media/organization-search.png" alt="F3 Geographic Directory search field beneath the Nation breadcrumb" />
 <span aria-hidden="true" class="screenshot-highlight" style="left:5%;top:52%;width:90%;height:34%"></span>
 </div>
 

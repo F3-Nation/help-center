@@ -16,7 +16,7 @@ The best workout listing gets a new guy to the flag—not just the right parking
 5. After an approved update, check the public view again. Hand these details to the next Site Q when leadership changes.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/public-workout-details.png" alt="Public workout card showing its time, address, workout type, and parking notes." />
+<img src="/media/public-workout-details.png" alt="Public workout card showing its time, address, workout type, and parking notes." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:2.8%;top:21.8%;width:64%;height:16%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:2.8%;top:59%;width:61%;height:33%"></span>
 </div>
 

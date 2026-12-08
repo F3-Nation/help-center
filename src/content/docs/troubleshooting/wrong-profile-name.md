@@ -13,7 +13,7 @@ Your Slack display name and Nation profile are not the same setting. If a calend
 1. Open [F3 Me](https://me.f3nation.com/) with your established F3 email.
 2. Review your **F3 Name** and **Home Region**. Select the region you intend to call home rather than assuming recent attendance will update it.
 3. Save the change and check for confirmation. Keep your home region in its own field rather than appending it to your F3 name.
-4. If attendance is split across identities, follow the [profile merge guide](/help-center/pax/duplicate-profile/).
+4. If attendance is split across identities, follow the [profile merge guide](/pax/duplicate-profile/).
 
 ## Need someone to help?
 

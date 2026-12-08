@@ -21,14 +21,14 @@ Before heading to an unfamiliar AO, check the time, address, and local notes. Co
 
 ## Check your attendance and stats
 
-Open **[PAX Vault](https://pax-vault.f3nation.com/)** for attendance and leadership statistics. If your history is split across profiles, see the [profile merge guide](/help-center/pax/duplicate-profile/).
+Open **[PAX Vault](https://pax-vault.f3nation.com/)** for attendance and leadership statistics. If your history is split across profiles, see the [profile merge guide](/pax/duplicate-profile/).
 
 ## Plan your next beatdown
 
 Use **[F3 Codex](https://codex.f3nation.com/)** for exercises and F3 terminology. A little inspiration for your next Q is only a click away.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/codex-exercise-search.png" alt="Search field in the F3 Codex Exicon." />
+<img src="/media/codex-exercise-search.png" alt="Search field in the F3 Codex Exicon." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:23%;width:94%;height:56%"></span>
 </div>
 
@@ -44,7 +44,7 @@ The **[Org Chart](https://apps.f3nation.com/org)** shows F3’s organizational s
 
 Use **[F3 Admin](https://admin.f3nation.com/)** for authorized regional data management. Signing in does not grant permissions; the records you can change depend on your assigned role and organization.
 
-See the [Admin quick guide](/help-center/admin/admin-quick-guide/) to choose the right management screen.
+See the [Admin quick guide](/admin/admin-quick-guide/) to choose the right management screen.
 
 ## Not sure where to start?
 

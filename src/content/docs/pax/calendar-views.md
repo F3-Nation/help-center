@@ -16,7 +16,7 @@ The December 2026 calendar update added saved filters and events from other regi
 4. If workouts seem to disappear later, check your saved filters first. Use **Reset to default** when available to clear the saved view.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/calendar-filters.png" alt="Calendar filter controls and Save view button in an illustrative Block Kit preview with synthetic example data." />
+<img src="/media/calendar-filters.png" alt="Calendar filter controls and Save view button in an illustrative Block Kit preview with synthetic example data." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:15.21%;width:44.69%;height:3.57%"></span>
 </div>
 
@@ -30,7 +30,7 @@ With filters expanded, add **Nearby regions** or search under **Other regions**.
 Taking a Q in another region does not necessarily grant permission to edit its preblast or backblast. The rollout discussion said visitors still needed to join the destination Slack workspace to post their backblast; confirm with the host region before leading.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/calendar-options.png" alt="Special events only option in an illustrative Block Kit preview with synthetic example data." />
+<img src="/media/calendar-options.png" alt="Special events only option in an illustrative Block Kit preview with synthetic example data." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:24.56%;width:92.08%;height:4.60%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:34.94%;width:92.08%;height:4.60%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:84.79%;width:25%;height:2.38%"></span>
 </div>
 

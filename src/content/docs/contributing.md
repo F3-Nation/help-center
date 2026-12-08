@@ -136,7 +136,7 @@ For a quick answer, use the same metadata followed by the answer, necessary cave
 
 Use descriptive link labels and relative article links that follow nearby examples. Link to the maintained explanation instead of duplicating it. Check anchors after changing section headings.
 
-Put reviewed images in `public/media` and reference them using the site's `/help-center/media/` prefix. Use descriptive, lowercase, hyphenated filenames, useful alternative text, and captions explaining what to notice. Prefer focused screenshots beside the relevant steps, not full-screen captures of unrelated content. Check readability on a narrow screen.
+Put reviewed images in `public/media` and reference them using the site's `/media/` prefix. Use descriptive, lowercase, hyphenated filenames, useful alternative text, and captions explaining what to notice. Prefer focused screenshots beside the relevant steps, not full-screen captures of unrelated content. Check readability on a narrow screen.
 
 Remove personal contact details, private conversations, emergency information, invite links, credentials, and sign-in codes before adding media. Use synthetic examples where possible. Label mockups and illustrations as such; never present them as screenshots of a working application. Keep originals and private source evidence outside Git. When a UI changes, update or remove misleading screenshots.
 
@@ -152,7 +152,7 @@ npm run check:links
 npm run dev -- --host 127.0.0.1 --port 8953 --background
 ```
 
-Open the local help center at `http://127.0.0.1:8953/help-center/`. If the port is occupied, choose another unused port; do not stop someone else's server. Inspect the changed article, related links, headings, tables, images, and mobile layout. Stop only your own dev server with `npm exec astro dev stop` when finished. See the repository README for checking generated full-article search with a production preview.
+Open the local help center at `http://127.0.0.1:8953/`. If the port is occupied, choose another unused port; do not stop someone else's server. Inspect the changed article, related links, headings, tables, images, and mobile layout. Stop only your own dev server with `npm exec astro dev stop` when finished. See the repository README for checking generated full-article search with a production preview.
 
 A successful build and link check do not verify the instructions themselves. Manually check the documented procedure where authorized, or disclose that verification limitation.
 

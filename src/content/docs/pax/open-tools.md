@@ -17,7 +17,7 @@ Your regional Slack workspace puts the Nation App’s tools close at hand. Use t
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/settings-doors.png" alt="Form excerpt illustration: The settings menu separates personal details from regional administration." />
+<img src="/media/settings-doors.png" alt="Form excerpt illustration: The settings menu separates personal details from regional administration." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:52%;width:45%;height:9%"></span>
 </div>
 

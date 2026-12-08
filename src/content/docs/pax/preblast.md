@@ -10,7 +10,7 @@ You've got the Q. Give the PAX a heads-up about what to bring and where to meet.
 
 ## Start with the right workout
 
-1. Open `/f3-calendar`, find the intended AO and date, and [take the Q](/help-center/pax/take-q/) if you have not already.
+1. Open `/f3-calendar`, find the intended AO and date, and [take the Q](/pax/take-q/) if you have not already.
 2. Open the event's **More** or **…** menu and choose **Edit Preblast**.
 3. Confirm the date, time, location, and Q. Add a title and the plan: gear, parking, meeting spot, and anything PAX need to know before they arrive.
 4. Choose **Send now** to publish immediately, or **Send a day before the event** to schedule it for your region's configured **Scheduled Preblast Time**.
@@ -19,7 +19,7 @@ You've got the Q. Give the PAX a heads-up about what to bring and where to meet.
 Keep private information out of the Moleskine; preblast content may appear publicly in other F3 tools.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/preblast-delivery.png" alt="Illustration of the preblast send-now and scheduled-delivery choices." />
+<img src="/media/preblast-delivery.png" alt="Illustration of the preblast send-now and scheduled-delivery choices." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:41%;width:37%;height:19%"></span>
 </div>
 
@@ -44,7 +44,7 @@ When asking for help, include the AO, workout date, chosen send option, expected
 
 ## Next up
 
-After the workout, [submit its backblast](/help-center/pax/backblast/) from the original preblast or the post-Q reminder.
+After the workout, [submit its backblast](/pax/backblast/) from the original preblast or the post-Q reminder.
 
 ## Reference
 

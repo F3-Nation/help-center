@@ -44,7 +44,7 @@ Some features are conditional. For example, Achievement Settings is restricted t
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/settings-doors.png" alt="Form excerpt illustration: Choose the settings area for the task you need to do." />
+<img src="/media/settings-doors.png" alt="Form excerpt illustration: Choose the settings area for the task you need to do." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:25%;width:92%;height:20%"></span>
 </div>
 
@@ -151,7 +151,7 @@ Before deleting a field or changing its meaning, check how your region uses its 
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/custom-field.png" alt="Form excerpt illustration: Choose the entry type before defining dropdown choices." />
+<img src="/media/custom-field.png" alt="Form excerpt illustration: Choose the entry type before defining dropdown choices." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:40%;width:92%;height:16%"></span>
 </div>
 
@@ -165,7 +165,7 @@ After a change, confirm the saved configuration and the next eligible scheduled 
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/reporting-destination.png" alt="Form excerpt illustration: Choose report types and a regional destination channel." />
+<img src="/media/reporting-destination.png" alt="Form excerpt illustration: Choose report types and a regional destination channel." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:54%;width:92%;height:19%"></span>
 </div>
 
@@ -194,7 +194,7 @@ The **Slack invite link** field holds the invitation destination. Obtain and mai
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/downrange-settings.png" alt="Form excerpt illustration: Invitation policy and the saved invitation link are separate controls." />
+<img src="/media/downrange-settings.png" alt="Form excerpt illustration: Invitation policy and the saved invitation link are separate controls." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:21%;width:74%;height:29%"></span>
 </div>
 
@@ -260,7 +260,7 @@ This comparison is based on the event-editor labels, Calendar Home scope/query l
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/event-visibility.png" alt="Form excerpt illustration: Event Tag, privacy, and statistics exclusion are separate choices." />
+<img src="/media/event-visibility.png" alt="Form excerpt illustration: Event Tag, privacy, and statistics exclusion are separate choices." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:24%;width:92%;height:46%"></span>
 </div>
 
@@ -300,7 +300,7 @@ For the **full list**, select admins and/or explicit recipient users. **Group** 
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/kotter-cutoff.png" alt="Form excerpt illustration: The no-post threshold and removal cutoff serve different purposes." />
+<img src="/media/kotter-cutoff.png" alt="Form excerpt illustration: The no-post threshold and removal cutoff serve different purposes." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:25%;width:92%;height:47%"></span>
 </div>
 

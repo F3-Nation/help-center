@@ -42,7 +42,7 @@ Open the event menu for actions on that particular date. Check the event details
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/calendar-filters.png" alt="Form excerpt illustration: Use the calendar filters to narrow the workout list." />
+<img src="/media/calendar-filters.png" alt="Form excerpt illustration: Use the calendar filters to narrow the workout list." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:34%;width:92%;height:17%"></span>
 </div>
 
@@ -95,7 +95,7 @@ A Slack display name and your Nation profile are not interchangeable. Joining an
 
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/user-settings.png" alt="Form excerpt illustration: Find your name, home region, and photo in User Settings." />
+<img src="/media/user-settings.png" alt="Form excerpt illustration: Find your name, home region, and photo in User Settings." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:19%;width:92%;height:55%"></span>
 </div>
 

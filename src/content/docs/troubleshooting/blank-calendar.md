@@ -16,7 +16,7 @@ A quiet calendar does not always mean your workouts are gone. A workspace or fil
 4. If only a generated calendar image is stale, compare it with the interactive calendar. They are separate outputs; an image can lag behind an edit.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/calendar-filters.png" alt="Illustrative calendar showing AO, event-type, date, and optional filters." />
+<img src="/media/calendar-filters.png" alt="Illustrative calendar showing AO, event-type, date, and optional filters." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:45.4%;width:92.08%;height:4.75%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:56.1%;width:92.08%;height:4.5%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:66.5%;width:92.08%;height:4.5%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:77.3%;width:37.3%;height:9.8%"></span>
 </div>
 

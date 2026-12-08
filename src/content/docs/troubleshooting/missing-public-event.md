@@ -17,7 +17,7 @@ An event can be visible in regional tools without being available to public work
 5. Reload the public listing and check again. If it still differs, report the event and the two views you compared.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/nearby-distance.png" alt="F3 Near Me distance choices from 10 to 100 miles." />
+<img src="/media/nearby-distance.png" alt="F3 Near Me distance choices from 10 to 100 miles." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:7.5%;top:24.5%;width:22%;height:65%"></span>
 </div>
 

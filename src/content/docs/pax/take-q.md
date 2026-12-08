@@ -17,7 +17,7 @@ Ready to lead? Find an open spot on the calendar, check the details, and put you
 6. Edit the preblast to explain the workout and required gear.
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/calendar-filters.png" alt="Illustrative calendar filter controls with synthetic example data." />
+<img src="/media/calendar-filters.png" alt="Illustrative calendar filter controls with synthetic example data." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:77.3%;width:37.3%;height:2.38%"></span>
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:66.5%;width:92.08%;height:4.5%"></span>
 </div>
@@ -25,7 +25,7 @@ Ready to lead? Find an open spot on the calendar, check the details, and put you
 *Calendar illustration: use Show only open Q slots to find an available Q, and Start Search Date to look farther ahead.*
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/take-q-menu.png" alt="Illustration of an open workout and its More menu with Take Q." />
+<img src="/media/take-q-menu.png" alt="Illustration of an open workout and its More menu with Take Q." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:91%;top:25.4%;width:5%;height:9%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:63%;top:39.4%;width:33%;height:12%"></span>
 </div>
 

@@ -20,7 +20,7 @@ A public region page is not the Slack Q-signup calendar. Do not assume member di
 :::
 
 <div class="annotated-screenshot">
-<img src="/help-center/media/region-workout-filters.png" alt="Public region page with day and workout-type filters." />
+<img src="/media/region-workout-filters.png" alt="Public region page with day and workout-type filters." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:20.5%;width:79.2%;height:31.7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:69.8%;width:39%;height:14.3%"></span>
 </div>
 

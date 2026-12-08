@@ -6,7 +6,7 @@ export default function externalLinks() {
         const href = node.properties?.href;
         if (typeof href === 'string' && /^https?:\/\//i.test(href)) {
           const url = new URL(href);
-          if (url.hostname !== 'f3-nation.github.io') {
+          if (url.hostname !== 'help.f3nation.com') {
             node.properties.target = '_blank';
             const rel = node.properties.rel || [];
             node.properties.rel = [...new Set([...(Array.isArray(rel) ? rel : rel.split(/\s+/)), 'noopener'])];
