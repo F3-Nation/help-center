@@ -56,6 +56,8 @@ For a regional setup question, look for regional technology leadership. For a cr
 
 Find the listed PAX in your regional Slack or F3 Nation Slack. Mention the region and the problem in your first message. If you cannot find the person or cannot access the workspace, ask your regional leadership for an introduction. Do not assume someone’s personal contact information should be posted in a public support channel.
 
+For Nation-level contacts, see [Nation IT leadership and subject-matter experts](../../troubleshooting/get-help/#nation-it-leadership-and-subject-matter-experts).
+
 ## Who does what?
 
 ### Regional ITQ or technology helper

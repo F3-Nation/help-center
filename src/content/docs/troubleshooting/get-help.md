@@ -24,6 +24,31 @@ If your regional helper can’t resolve it—or you need help with a Nation tool
 
 These channels are in the **F3 Nation** workspace, which is separate from your regional workspace. You’ll need to be a member to open them; your regional ITQ can help you find the right way in.
 
+## Nation IT leadership and subject-matter experts
+
+Start in the relevant support channel so the right people can help and the answer stays available to others. The directory below identifies the Nation IT shared leadership team (SLT) and subject-matter experts (SMEs).
+
+Names link to profiles in **F3 Nation Slack** where available. You must be a member of that workspace and signed in to open them.
+
+### Nation IT SLT
+
+| Role | PAX |
+| --- | --- |
+| Nation ITQ | [Moneyball](https://f3nation.slack.com/team/U026EQM73CK) |
+| Nation IT Weasel Shaker | [Tackle](https://f3nation.slack.com/team/U03AD5RM9U5) |
+| Nation IT CodeQ | [Crash](https://f3nation.slack.com/team/U09726PV9D1) |
+
+### Subject-matter experts
+
+| Tool or area | PAX |
+| --- | --- |
+| F3 Map | [Spuds](https://f3nation.slack.com/team/U03USM5RD89) |
+| F3 Near Me | [Backslash](https://f3nation.slack.com/team/U03HD8TQFE2) |
+| PAX Vault | [Jolt](https://f3nation.slack.com/team/U051QSDSEU8) |
+| Database / Data Import | [Tackle](https://f3nation.slack.com/team/U03AD5RM9U5) |
+
+If an assignment changes, let a maintainer know so this directory stays current.
+
 ## Give helpers a starting point
 
 A short, specific example goes a long way. Include what you know:
