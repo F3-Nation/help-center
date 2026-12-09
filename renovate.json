@@ -14,10 +14,7 @@
   "schedule": [
     "before 9am on Monday"
   ],
-  "dependencyDashboard": {
-    "enabled": true,
-    "autoclose": true
-  },
+  "dependencyDashboard": true,
   "minimumReleaseAge": "7 days",
   "labels": [
     "dependencies"
@@ -33,9 +30,6 @@
     {
       "description": "Group first-party GitHub Actions minor and patch updates; require human review",
       "groupName": "GitHub Actions (first-party)",
-      "matchDatasources": [
-        "github-actions"
-      ],
       "matchPackageNames": [
         "actions/*"
       ],
@@ -43,17 +37,28 @@
       "matchUpdateTypes": [
         "minor",
         "patch"
-      ]
-    },
-    {
-      "description": "Group third-party GitHub Actions; require human review",
-      "groupName": "GitHub Actions (third-party)",
-      "matchDatasources": [
+      ],
+      "matchManagers": [
         "github-actions"
       ],
+      "matchDepTypes": [
+        "action"
+      ],
+      "groupSlug": "github-actions-first-party"
+    },
+    {
+      "description": "Group third-party GitHub Actions across all update types; require human review",
+      "groupName": "GitHub Actions (third-party)",
       "matchPackageNames": [
         "!actions/*"
-      ]
+      ],
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchDepTypes": [
+        "action"
+      ],
+      "groupSlug": "github-actions-third-party"
     },
     {
       "description": "Disable noisy peerDependency update PRs",
@@ -63,5 +68,6 @@
       "enabled": false
     }
   ],
-  "automerge": false
+  "automerge": false,
+  "dependencyDashboardAutoclose": true
 }
