@@ -8,6 +8,12 @@ topic: "Getting started"
 
 Traveling (or travelling) to another region? Posting downrange means working out with another F3 region while you travel. Use the F3 Nation Slack app’s **Downrange** menu to find a Slack invite or request one from the destination’s admins.
 
+## Another option: ask in the Nation Slack
+
+Visit the [F3 Nation Slack workspace](https://f3nation.slack.com/), join the `#downrange` channel, and ask for help getting an invite to the region you plan to visit. Include your F3 name, home region, destination, and visit dates. This is a community-help option, separate from the app’s **Downrange** menu below; a reply is not guaranteed.
+
+If you cannot access the Nation workspace, use the **Nation’s Slack** link on the [F3 Nation PAX page](https://f3nation.com/pax) or ask your home region for help joining.
+
 ## Before you start
 
 Open a Slack workspace where the **F3 Nation** app is installed. You do not need regional admin access just to open Downrange or request an invitation.
