@@ -16,7 +16,7 @@ hard-won answers into guidance the next guy can actually find.
 
 > **Project status:** An actively developing Astro/Starlight prototype. Coverage
 > and screenshots are still growing; this is not a complete migration of the pilot.
-> The workflow validates pull requests and publishes successful main-branch builds to GitHub Pages once hosting is enabled.
+> The workflow validates pull requests and publishes successful main-branch builds to GitHub Pages.
 
 ## Start here
 
@@ -136,7 +136,7 @@ Public document citations do not change the source document’s sharing permissi
 
 **Human maintainers review and merge. AI assistance does not bypass review.**
 
-## Publication is a separate step
+## Publication through GitHub Pages
 
 GitHub Pages hosts the generated static site. Pull requests only build and test;
 successful `main` builds upload `dist` and deploy through the `github-pages`
@@ -148,18 +148,19 @@ succeeded before describing a change as live.
 
 1. In repository **Settings → Pages**, select **GitHub Actions** as the build
    and deployment source.
-2. Set the custom domain to `help.f3nation.com` before adding its DNS record.
+2. In organization **Settings → Pages**, verify `help.f3nation.com` (or confirm
+   its parent domain is already verified). The domain administrator adds and keeps
+   the TXT record GitHub provides. Then set the repository custom domain.
 3. Ask the domain administrator to add a DNS-only CNAME for `help.f3nation.com`
-   pointing to `f3-nation.github.io` (no repository path). Verify domain ownership
-   under the organization's Pages settings where available.
+   pointing to `f3-nation.github.io` (no repository path).
 4. Ensure the `github-pages` environment permits deployments from `main` only,
    and GitHub Actions is enabled with the workflow's actions permitted.
-5. After this workflow is merged, run it on `main`, or let the merge trigger it.
+5. Run the workflow on `main`, or push to `main` to trigger it.
    Once DNS validation and certificate provisioning finish, enable **Enforce HTTPS**.
 6. Open `https://help.f3nation.com`, search for an article, open it in the reader
    and a new tab, and check images and related links on desktop and phone.
 
-The Astro site URL already targets the custom domain with a root base path.
+The Astro site URL targets the custom domain with a root base path.
 The default project URL under `/help-center/` is not an interchangeable preview:
 using it instead requires a matching Astro base-path configuration. Do not
 change DNS or claim the custom domain is live solely because a build passed.
