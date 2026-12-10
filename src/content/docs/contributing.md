@@ -10,7 +10,7 @@ reviewStatus: Contributor workflow; changes require maintainer review
 1. Search the help center for the question, tool, and related terms.
 2. Update the closest existing article, or propose one focused new article.
 3. Verify the answer and write for the person doing the task.
-4. Preview it, check links and privacy, and open a pull request from your fork.
+4. Preview it, check links and privacy, and open a pull request from a focused branch. Contributors without repository write access use a fork.
 5. A human maintainer reviews and merges it. Publishing is a separate step.
 
 These editorial standards apply to people and AI-assisted contributions alike.
@@ -185,7 +185,7 @@ A successful build and link check do not verify the instructions themselves. Man
 
 ## Submit and review
 
-Use a fork and focused branch, including for maintainer contributions. Edit the existing source or add an article under `src/content/docs`, then open a pull request. GitHub's file editor is also an option for small text changes; select a new branch and follow the fork/pull-request flow rather than editing the default branch directly.
+Use a focused branch and a pull request. Maintainers with repository write access may push feature branches directly to this repository; contributors without write access use a fork. Do not push changes directly to the default branch. Edit the existing source or add an article under `src/content/docs`, then open a pull request. GitHub's file editor is also an option for small text changes; select a new branch and follow the branch/pull-request flow rather than editing the default branch directly.
 
 Explain the reader-facing change, existing coverage you checked, supporting verification, and unresolved questions. Include a **How to test** section with checks actually run, reproducible preview steps, expected results, and relevant limitations. A maintainer reviews and merges; contributors and AI agents do not bypass that review.
 
