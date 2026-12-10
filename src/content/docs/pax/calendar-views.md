@@ -27,7 +27,9 @@ The December 2026 calendar update added saved filters and events from other regi
 
 With filters expanded, add **Nearby regions** or search under **Other regions**. Under **Other options**, select **Special events only** if you want that narrower list. Save the view if it will be useful again.
 
-Taking a Q in another region does not necessarily grant permission to edit its preblast or backblast. The rollout discussion said visitors still needed to join the destination Slack workspace to post their backblast; confirm with the host region before leading.
+If you are the event’s Q or Co-Q and the event is open to other regions, you can edit its preblast from your home Slack workspace. The post goes to the event region’s configured destination, not your home region’s channel. Eligibility is checked again when you submit, so changed visibility or Q assignments can prevent saving.
+
+This preblast option does not establish permission to post a backblast from your home workspace. Confirm backblast access with the host region before leading; you may still need to join its Slack workspace.
 
 <div class="annotated-screenshot">
 <img src="/media/calendar-options.png" alt="Special events only option in an illustrative Block Kit preview with synthetic example data." />
