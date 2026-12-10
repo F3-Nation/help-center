@@ -126,9 +126,9 @@ If a scheduled task appears stuck, gather the region, setting, saved value, affe
 
 ### Per-AO lineup options
 
-When **How should they be sent?** is **One Per AO**, **Weeks in each AO lineup** chooses **1 Week** or **2 Weeks**, starting next Monday. **Only post AO lineups with an open Q slot** skips an AO’s entire lineup when every event in that period already has a Q or is closed; it does not filter the message down to open slots. These options do not apply to the combined regional lineup.
+When the region’s **Send Q Lineups** is **Yes** and **How should they be sent?** is **One Per AO**, **Weeks in each AO lineup** chooses **1 Week** or **2 Weeks**, starting next Monday. **Only post AO lineups with an open Q slot** skips an AO’s entire lineup when every event in that period already has a Q or is closed; it does not filter the message down to open slots. These options do not apply to the combined regional lineup.
 
-In **Edit AO**, **Q Lineup settings for this AO** lets you choose **Use the region's settings** or **Use this AO's own settings**. The AO’s own settings control whether to send its lineup, its day and time, **Only post when a Q slot is open**, and **Weeks to show**. They take effect only in **One Per AO** mode.
+In **Edit AO**, **Q Lineup settings for this AO** lets you choose **Use the region's settings** or **Use this AO's own settings**. The AO’s own settings control whether to send its lineup, its day and time, **Only post when a Q slot is open**, and **Weeks to show**. They take effect only when the region enables lineups in **One Per AO** mode. An AO’s own send setting cannot enable lineups when the region has turned them off.
 
 ## Email delivery settings
 
