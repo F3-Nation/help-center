@@ -27,9 +27,9 @@ The December 2026 calendar update added saved filters and events from other regi
 
 With filters expanded, add **Nearby regions** or search under **Other regions**. Under **Other options**, select **Special events only** if you want that narrower list. Save the view if it will be useful again.
 
-From your home Slack calendar, open the event menu and choose **Edit Preblast**. This is available when your linked F3 identity is the event’s planned Q or Co-Q and the event is public (neither it nor its series is private), active, and not closed. Its AO and region must also be active. Eligibility is checked again when you submit, so changed visibility or Q assignments can prevent saving.
+From your home Slack calendar, open the event menu and choose **Edit Preblast**. This is available when your linked F3 identity is the event’s planned Q or Co-Q and the event is public (neither it nor its series is private), active, and not closed. Its region and any associated AO must also be active. Eligibility is checked again when you submit, so changed visibility or Q assignments can prevent saving.
 
-Saving an edit does not always post it: it may be scheduled or saved without posting if the host workspace or channel is unavailable, and posting can fail separately. When posted, it goes to the event region’s Slack, not yours. The host region’s **Take Q from other regions’ calendars** setting controls remote signup, not preblast edits by the event’s existing leaders.
+Saving an edit does not always post it. Schedule it when that option is available. If the host has no Slack workspace or channel, it saves without posting. Posting can also fail separately. When posted, it goes to the event region’s Slack, not yours. The host region’s **Take Q from other regions’ calendars** setting controls remote signup, not preblast edits by the event’s existing leaders.
 
 This preblast option does not establish permission to post a backblast from your home workspace. Confirm backblast access with the host region before leading; you may still need to join its Slack workspace.
 
