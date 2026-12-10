@@ -29,6 +29,12 @@ test('complete local scan reports gaps, preserves unresolved candidates and neve
   assert.ok(result.report.gaps.some(g=>g.includes('unmapped.md')));
   assert.equal(readFileSync(join(root,'maintenance/source-map.json'),'utf8'),original);
   assert.equal(previous.repositories['F3-Nation/f3-nation'].revision,base);
+  assert.equal(result.state.mappingAssessments.length,1);
+  const repeated=await run({...options,state:result.state,output:join(root,'repeated')});
+  assert.equal(repeated.state.mappingAssessments.length,1);
+  assert.ok(repeated.report.gaps.some(g=>g.includes('Unresolved mapping assessment')));
+  const triaged=await run({...options,state:{...repeated.state,mappingAssessments:[]},output:join(root,'triaged')});
+  assert.equal(triaged.report.gaps.some(g=>g.includes('Unresolved mapping assessment')),false);
   await assert.rejects(run({...options,output:join(root,'failed'),fetchRepository:async()=>{throw new Error('read failed');}}));
   assert.equal(existsSync(join(root,'failed/packet.json')),false);
  }finally{rmSync(root,{recursive:true,force:true});rmSync(source,{recursive:true,force:true});}

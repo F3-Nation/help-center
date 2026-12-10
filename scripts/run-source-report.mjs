@@ -29,6 +29,7 @@ export function validateState(state) {
   for(const [repository,checkpoint] of Object.entries(state.repositories)) {
     if(!allowed.has(repository)||!checkpoint||!sha(checkpoint.revision)) throw new Error('Invalid checkpoint');
   }
+  if(state.mappingAssessments!==undefined && (!Array.isArray(state.mappingAssessments)||state.mappingAssessments.some(a=>!a||!/^[a-f0-9]{64}$/.test(a.mappingHash)||!sha(a.kbRevision)||typeof a.observedAt!=='string')))throw new Error('Invalid retained mapping assessments');
   const ids=new Set();
   for(const candidate of state.candidates) {if(!candidate || typeof candidate.id!=='string'||!candidate.id||!allowed.has(candidate.repository)||!sha(candidate.revision)||!Array.isArray(candidate.paths)||!candidate.paths.every(p=>typeof p==='string')||!Array.isArray(candidate.articles)||!['CANDIDATE','UNKNOWN'].includes(candidate.impact)||ids.has(candidate.id))throw new Error('Invalid/duplicate retained candidate');ids.add(candidate.id);}
   return state;
@@ -62,7 +63,10 @@ export async function run({kbRoot='.',state,expectedStateCommit,output='source-r
     report.repositories.push({repository,base,head,commits:result.commits});
     next=advanceState(next,{complete:true,repository,revision:head,kbRevision,candidates:result.candidates});
   }
-  if(state.mappingHash!==report.mappingHash)report.gaps.push('Mapping changed or initial mapping hash unavailable: all mapped articles require baseline/re-mapping assessment; changed-path scan does not retroactively verify new mappings.');
+  const assessments=structuredClone(state.mappingAssessments||[]);
+  if(state.mappingHash!==report.mappingHash && !assessments.some(a=>a.mappingHash===report.mappingHash))assessments.push({mappingHash:report.mappingHash,kbRevision,observedAt:report.observedAt});
+  next.mappingAssessments=assessments;
+  for(const assessment of assessments)report.gaps.push(`Unresolved mapping assessment: ${assessment.mappingHash} at KB ${assessment.kbRevision}. Maintainer baseline/re-mapping triage required; changed-path scans do not retroactively verify new mappings.`);
   next.mappingHash=report.mappingHash;
   next.observedAt=report.observedAt;
   report.candidates=next.candidates;
