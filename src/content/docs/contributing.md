@@ -86,7 +86,7 @@ The version 1 JSON contract is a root object with `schemaVersion: 1` and an `art
 | `status` | `verified`, `provisional`, or `external-only`, as defined below. |
 | `sources` | Array of source objects, each containing `repository`, `paths`, and `accuracyReviewedRevision`. Use one object per repository. |
 | `sources[].repository` | Canonical `owner/repo` identifier, not a local checkout path or URL. |
-| `sources[].paths` | Nonempty array of repository-root-relative, case-sensitive path patterns. `*` matches within one segment, `?` one non-slash character, and `**` as a complete segment matches zero or more segments. No leading slash, `..`, negation, braces, or other glob syntax. Literal paths are allowed. |
+| `sources[].paths` | Nonempty array of repository-root-relative, case-sensitive path patterns. `*` matches zero or more non-slash characters, `?` one non-slash character, and `**` as a complete segment matches zero or more segments. No leading slash, `..`, negation, braces, or other glob syntax. Literal paths are allowed; `src/foo*.ts` matches both `src/foo.ts` and `src/foobar.ts`, but not `src/foo/bar.ts`. |
 | `sources[].accuracyReviewedRevision` | Full immutable Git commit SHA actually inspected for the article's accuracy, or `null` if not inspected. Not the latest fetched or scanned revision. |
 | `accuracyReviewedAt` | UTC calendar date (`YYYY-MM-DD`) of the last substantive article accuracy review, or `null` if none. |
 | `limitations` | Nonempty plain-language description of review scope, missing evidence, and deployment/UI limitations; explicitly say when none are known. Do not include private evidence. |
