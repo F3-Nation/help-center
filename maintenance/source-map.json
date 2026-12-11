@@ -69,7 +69,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified."
+      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified. Automatic profiles/home-regions section checked on 2026-12-11 against F3-Nation/f3-nation d06b0b7a10877996f2e3620d8382e1c1da1b1354 (scripts/hourly_runner.py, scripts/update_slack_users.py, utilities/helper_functions.py and features/fng.py under apps/slackbot). This section-level review does not advance the whole handbook accuracy baseline."
     },
     {
       "article": "src/content/docs/contributing.md",
@@ -488,6 +488,24 @@
       ],
       "accuracyReviewedAt": "2026-12-11",
       "limitations": "Substantive source-code review of the concise FAQ claims and linked onboarding/reminder responsibilities, with independent read-only KB review. Linked handbooks retain their own broader provisional coverage. No live Slack workflow, email delivery, production deployment or job health verified."
+    },
+    {
+      "article": "src/content/docs/admin/slack-profile-home-region.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/scripts/hourly_runner.py",
+            "apps/slackbot/scripts/update_slack_users.py",
+            "apps/slackbot/utilities/helper_functions.py",
+            "apps/slackbot/features/fng.py"
+          ],
+          "accuracyReviewedRevision": "d06b0b7a10877996f2e3620d8382e1c1da1b1354"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-11",
+      "limitations": "Substantive source review of automatic member creation/linking, email prerequisites, missing-home-region precedence and existing-region preservation, and differences from /fng; independently reviewed against the same pinned source. Hourly scheduling is not a completion deadline. No production deployment, job health, live Slack onboarding or email delivery verified. Linked articles retain their own separate review coverage."
     }
   ]
 }
