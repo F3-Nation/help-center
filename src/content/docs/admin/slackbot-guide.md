@@ -144,7 +144,13 @@ A direct join to a connected regional Slack can create or link a Nation profile 
 
 Welcome DMs and welcome channel posts have separate enable/disable controls. The DM has a configurable rich-text template; channel posts have their own channel selector. Use the welcome message to explain local channels, who can help, and how to find the calendar.
 
-The battle-buddy reminder for an FNG who hasn’t joined Slack offers **Every 2 days**, **Every 3 days**, **Weekly**, or **Off**. The form describes up to three reminders to the battle buddy and whoever brought the FNG, for FNGs added with `/fng`. This is different from a workout’s preblast or backblast reminder.
+For new profiles added with `/fng`, the submitter is recorded as the battle buddy; **Who brought him to F3?** records a separate contact when supplied. The battle-buddy reminder offers **Every 2 days**, **Every 3 days**, **Weekly**, or **Off**. The default interval is three days, with reminders due on days **3, 6 and 9** after profile creation. The reminder routine checks at **5 p.m. US Central**, including daylight-saving changes; scheduled execution and delivery can fail or be delayed.
+
+Each contact can receive up to **three Slack DMs** while the FNG has not joined the regional workspace. A person recorded in both roles receives only one DM per reminder. The messages ask the contacts to text or call the FNG and include contact details and a usable invitation link when available. Failed deliveries can be retried during a limited catch-up window; do not promise exact delivery dates.
+
+When the FNG joins, the bot notifies his recorded contacts and stops reminders once his Nation profile has a linked Slack account in that workspace. The welcome channel post and welcome DM use their separate controls above. These follow-ups are not recurring emails to the FNG, attendance tracking, or workout preblast/backblast reminders. Existing profiles are not enrolled by resubmitting `/fng` because that command leaves them unchanged.
+
+See [how to register an FNG and handle invitation problems](../../pax/slackbot-guide/#welcome-an-fng-with-fng).
 
 ## Custom fields: collect consistent regional details
 
