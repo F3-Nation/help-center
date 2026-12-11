@@ -136,6 +136,10 @@ Email is a separate delivery path from a Slack post. **Backblast Email** enables
 
 **Use Postie formatting for categories?** places the AO name in a category and PAX names in tags for that integration. Confirm the receiving website’s configuration before changing this.
 
+## Automatic profiles and home regions
+
+A direct join to a connected regional Slack can create or link a Nation profile through member synchronization; `/fng` and recorded attendance are not prerequisites. See [how Slack joins create Nation profiles and home regions](../slack-profile-home-region/) for regional configuration, email-linking requirements, the missing-home-region fallback, and troubleshooting.
+
 ## Welcome messages and FNG follow-up
 
 Welcome DMs and welcome channel posts have separate enable/disable controls. The DM has a configurable rich-text template; channel posts have their own channel selector. Use the welcome message to explain local channels, who can help, and how to find the calendar.
