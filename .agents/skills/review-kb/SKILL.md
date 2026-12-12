@@ -23,11 +23,17 @@ Example: for a future-date calendar instruction, inspect how the selected date a
 
 Use read-only inspection and safe local tests. Do not change production data, submit real workouts, alter permissions, install integrations, or send messages to verify documentation. Do not copy private code excerpts, private source locations, credentials, contact details, or raw screenshots into public review evidence.
 
+## Review source tracking
+
+Apply the contributor guide’s source-to-article tracking contract. Check changed articles against `maintenance/source-map.json`, including path coverage, status, inspected revisions, review date, and limitations. Missing mappings are coverage gaps. Automated scan progress is not article accuracy review and must not advance its baseline.
+
 ## Review presentation
 
 Apply the shared checklist to the rendered output, not just Markdown. Inspect changed articles at desktop and phone widths, including their embedded homepage reader presentation. For tabbed articles, open the relevant tabs.
 
 Check step order, heading hierarchy, tables, command and UI-label formatting, captions, image readability, alternative text, illustration labels, and highlight alignment. Check that related links lead to maintained coverage rather than duplicate instructions. Screenshots cannot substantiate behavior hidden behind a control.
+
+For new or replacement Slack media, verify compliance with the contributor guide’s [required capture and presentation standard](../../../src/content/docs/contributing.md#standard-slack-preview-capture), including Builder provenance, F3 branding, compact annotated presentation, and responsive highlight alignment. A custom-rendered imitation does not satisfy the Builder requirement. Check that capture-method and synthetic-data disclaimers remain in review evidence, not reader-facing captions, alternative text, or prose, as required by the shared guide.
 
 Run the checks documented in the contributor guide. Run navigation tests when changes affect the reader or site behavior. Report commands actually run separately from suggested or unavailable checks. Existing CI checks structural validity, not factual truth.
 
