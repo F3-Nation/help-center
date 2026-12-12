@@ -94,7 +94,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null."
+      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review."
     },
     {
       "article": "src/content/docs/overview.md",
@@ -228,13 +228,18 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
-            "apps/slackbot/**"
+            "apps/slackbot/**",
+            "apps/slackbot/features/downrange.py",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/app_manifest.json"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: open tools; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: open tools; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Downrange cross-link/policy summary reviewed on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0; unrelated article accuracy baseline unchanged."
     },
     {
       "article": "src/content/docs/pax/organization-and-itqs.md",
@@ -290,13 +295,18 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
-            "apps/slackbot/**"
+            "apps/slackbot/**",
+            "apps/slackbot/features/downrange.py",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/app_manifest.json"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified."
+      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified. Downrange cross-link/policy summary reviewed on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0; unrelated article accuracy baseline unchanged."
     },
     {
       "article": "src/content/docs/pax/take-q.md",
@@ -419,13 +429,17 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
-            "apps/slackbot/features/downrange.py"
+            "apps/slackbot/features/downrange.py",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/app_manifest.json"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: downrange invite; mapped areas: apps/slackbot/features/downrange.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: downrange invite; mapped areas: apps/slackbot/features/downrange.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Downrange cross-link/policy summary reviewed on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0; unrelated article accuracy baseline unchanged."
     },
     {
       "article": "src/content/docs/troubleshooting/get-help.md",
@@ -544,6 +558,25 @@
       ],
       "accuracyReviewedAt": "2026-12-12",
       "limitations": "Read-only source review traced weekday controls, editor scope, Slack edit exclusions and future-instance recreation. No authenticated production save or schedule change performed; deployed UI, sign-in and downstream refresh were not re-tested. Historical UI evidence predates this review. Record upcoming Q assignments before changing the schedule."
+    },
+    {
+      "article": "src/content/docs/pax/downrange-slack-invite.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/features/downrange.py",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/app_manifest.json"
+          ],
+          "accuracyReviewedRevision": "d09ac81698f2036b5f98075b02de658d2b9621e0"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-12",
+      "limitations": "Read-only source review traced settings entry, region search, invitation-policy branches, optional introduction, admin request and approval/broken-link messages. Existing Builder captures compared with current source; no live invitation sent or authenticated Slack workflow tested. The Nation PAX page still links its Slack workspace; community-channel access and replies, third-party Slack joining and identity matching were not verified. Source presence is not deployment evidence."
     }
   ]
 }

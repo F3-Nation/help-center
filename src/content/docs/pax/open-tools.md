@@ -28,6 +28,10 @@ Your regional Slack workspace puts the Nation App’s tools close at hand. Use t
 Typing a partial command can produce different suggestions across Slack clients. Use the full command when suggestions do not help.
 :::
 
+## Visiting another region
+
+For travel or posting downrange, use [Downrange to get a Slack invite](../downrange-slack-invite/).
+
 ## Helpful links
 
 - [F3 Nation Slack App SOP and manual](https://docs.google.com/document/d/16QqF8N9D2jSPk-GuJMlwz0kKqtV3cde8siWqWMB21aY/edit)
