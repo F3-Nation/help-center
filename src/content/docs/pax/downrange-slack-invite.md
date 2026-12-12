@@ -2,7 +2,7 @@
 title: "Posting downrange: get a Slack invite to another region"
 description: "Traveling or travelling? Use the F3 Slackbot’s Downrange menu to join another region’s Slack before your visit."
 audience: "PAX"
-reviewStatus: "Draft; source checked 2026-12-08; Block Kit Builder previews with synthetic data; not live-tested"
+reviewStatus: "Source checked 2026-12-12; invitation delivery not live-tested"
 topic: "Getting started"
 ---
 
@@ -16,7 +16,7 @@ If you cannot access the Nation workspace, use the **Nation’s Slack** link on 
 
 ## Before you start
 
-Open a Slack workspace where the **F3 Nation** app is installed. You do not need regional admin access just to open Downrange or request an invitation.
+Open a Slack workspace connected to an F3 region where the **F3 Nation** app is installed. You do not need regional admin access just to open Downrange or request an invitation.
 
 A request is not a Slack membership. The destination region decides whether to share an invite link, approve requests, or send invitations by email. Joining its Slack is also separate from signing up for a workout or recording attendance.
 
@@ -72,6 +72,7 @@ After accepting the invitation, confirm that you can switch to the destination�
 
 ## If you cannot get in
 
+- **Downrange is missing:** ask your regional ITQ or Nation App admin to check that the workspace is connected to the correct F3 region.
 - **The region is not known to be on Slack:** use the contact information shown, when available, to ask the region how visitors should connect. The app’s message is not proof that the region has no workspace.
 - **No admins can be found:** contact the destination through another available channel rather than repeating the same request.
 - **A shared or approved invite fails:** see [My Downrange Slack invite does not work](../../troubleshooting/downrange-invite/). Use **That link didn’t work** when offered on an approved invite.
