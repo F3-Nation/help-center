@@ -14,7 +14,10 @@
   "schedule": [
     "before 9am on Monday"
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true,
+    "autoclose": true
+  },
   "minimumReleaseAge": "7 days",
   "labels": [
     "dependencies"
@@ -68,6 +71,5 @@
       "enabled": false
     }
   ],
-  "automerge": false,
-  "dependencyDashboardAutoclose": true
+  "automerge": false
 }
