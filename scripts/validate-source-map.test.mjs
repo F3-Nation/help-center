@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { validateSourceMap } from './validate-source-map.mjs';
+const entry = () => ({article:'src/content/docs/pax/example.md',status:'provisional',sources:[{repository:'F3-Nation/f3-nation',paths:['src/**/a?.ts'],accuracyReviewedRevision:null}],accuracyReviewedAt:null,limitations:'Mapping only; accuracy not reviewed.'});
+const check = articles => validateSourceMap({schemaVersion:1,articles}, new Set(['src/content/docs/pax/example.md']));
+test('accepts empty and provisional mappings without claiming accuracy',()=>{check([]);check([entry()]);});
+test('rejects duplicate articles and source repositories',()=>{assert.throws(()=>check([entry(),entry()]));const e=entry();e.sources.push(e.sources[0]);assert.throws(()=>check([e]));});
+test('rejects invalid review claims and dates',()=>{for(const patch of [{status:'verified'},{accuracyReviewedAt:'2026-02-30'},{status:'external-only'}]) assert.throws(()=>check([{...entry(),...patch}]));});
+test('rejects unsafe or unsupported globs and missing articles',()=>{for(const pattern of ['../x','/src/x','!x','{a,b}','a/**b','a/[bc]','a//b']){const e=entry();e.sources[0].paths=[pattern];assert.throws(()=>check([e]));}assert.throws(()=>validateSourceMap({schemaVersion:1,articles:[entry()]},new Set()));});
+test('accepts external-only and fully recorded verified structures',()=>{check([{...entry(),status:'external-only',sources:[]}]);const e=entry();e.status='verified';e.accuracyReviewedAt='2026-12-10';e.sources[0].accuracyReviewedRevision='a'.repeat(40);check([e]);});

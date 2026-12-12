@@ -1,0 +1,67 @@
+name: KB source-change report
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kb-source-report
+  cancel-in-progress: false
+jobs:
+  scan:
+    if: github.repository == 'F3-Nation/help-center' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+      - name: Reject superseded main runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: test "$(gh api repos/F3-Nation/help-center/commits/main --jq .sha)" = "$GITHUB_SHA"
+      - name: Read existing state (never bootstrap implicitly)
+        id: state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          commit=$(gh api repos/F3-Nation/help-center/git/ref/heads/kb-report-state --jq .object.sha)
+          echo "commit=$commit" >> "$GITHUB_OUTPUT"
+          tree=$(gh api "repos/F3-Nation/help-center/git/commits/$commit" --jq .tree.sha)
+          blob=$(gh api "repos/F3-Nation/help-center/git/trees/$tree" --jq '.tree[] | select(.path == "state.json" and .type == "blob") | .sha')
+          test -n "$blob"
+          gh api "repos/F3-Nation/help-center/git/blobs/$blob" --jq .content | base64 --decode > "$RUNNER_TEMP/kb-state.json"
+      - name: Scan pinned source changes
+        run: node scripts/run-source-report.mjs "$RUNNER_TEMP/kb-state.json" '${{ steps.state.outputs.commit }}'
+      - name: Show report
+        run: cat source-report-output/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kb-source-report
+          path: source-report-output/
+          if-no-files-found: error
+  persist:
+    needs: scan
+    if: github.repository == 'F3-Nation/help-center' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '26'
+      - uses: actions/download-artifact@v4
+        with:
+          name: kb-source-report
+          path: source-report-output
+      - name: Persist report and checkpoint atomically
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/persist-source-report.mjs source-report-output/packet.json
