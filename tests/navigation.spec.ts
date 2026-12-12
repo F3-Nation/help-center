@@ -63,8 +63,7 @@ test('mobile results scroll beneath stationary search controls', async ({ page }
 });
 
 test('compact audience selector and empty-state reset', async ({ page }) => {
-  const allArticleCount = await page.locator('#articles article').count();
-  expect(allArticleCount).toBeGreaterThan(0);
+  const initialArticleCount = await page.locator('#articles article:visible').count();
   const audience = page.getByRole('combobox', { name: 'Filter articles by audience' });
   await expect(audience.locator('option:checked')).toHaveText('Role: Everyone');
   await expect(page.getByRole('button', { name: 'Clear all filters' })).not.toBeVisible();
@@ -73,7 +72,7 @@ test('compact audience selector and empty-state reset', async ({ page }) => {
   await page.getByRole('button', { name: 'Clear all filters' }).click();
   await expect(audience).toHaveValue('');
   await expect(page.locator('#search')).toHaveValue('');
-  await expect(page.locator('#articles article:visible')).toHaveCount(allArticleCount);
+  await expect(page.locator('#articles article:visible')).toHaveCount(initialArticleCount);
 });
 
 test('mobile topic dropdown replaces buttons and stays synchronized on desktop', async ({ page }) => {

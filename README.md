@@ -16,7 +16,7 @@ hard-won answers into guidance the next guy can actually find.
 
 > **Project status:** An actively developing Astro/Starlight prototype. Coverage
 > and screenshots are still growing; this is not a complete migration of the pilot.
-> The build workflow validates changes but does not deploy the site.
+> The workflow validates pull requests and publishes successful main-branch builds to GitHub Pages.
 
 ## Start here
 
@@ -53,7 +53,8 @@ For source contributions, the flow is:
 
 **Search → verify → write → preview → pull request → human review**
 
-Use a fork and focused branch, including for maintainer contributions. Update
+Use a focused branch and pull request. Maintainers with write access may use
+repository feature branches; contributors without write access use forks. Update
 existing coverage before creating another article. The
 [shared contributor guide](src/content/docs/contributing.md) covers titles,
 categories, article templates, screenshots, checks, and the review process.
@@ -136,11 +137,34 @@ Public document citations do not change the source document’s sharing permissi
 
 **Human maintainers review and merge. AI assistance does not bypass review.**
 
-## Publication is a separate step
+## Publication through GitHub Pages
 
-GitHub Pages is the proposed public hosting target. Hosting, domains, DNS, and
-deployment settings are separate decisions. A passing build or merged article
-does not, by itself, mean the public website has changed.
+GitHub Pages hosts the generated static site. Pull requests only build and test;
+successful `main` builds upload `dist` and deploy through the `github-pages`
+environment. A failed build, link check, or browser test prevents deployment.
+The workflow can also be run manually from `main`. Confirm the deployment job
+succeeded before describing a change as live.
+
+### Initial hosting setup (repository administrator)
+
+1. In repository **Settings → Pages**, select **GitHub Actions** as the build
+   and deployment source.
+2. In organization **Settings → Pages**, verify `help.f3nation.com` (or confirm
+   its parent domain is already verified). The domain administrator adds and keeps
+   the TXT record GitHub provides. Then set the repository custom domain.
+3. Ask the domain administrator to add a DNS-only CNAME for `help.f3nation.com`
+   pointing to `f3-nation.github.io` (no repository path).
+4. Ensure the `github-pages` environment permits deployments from `main` only,
+   and GitHub Actions is enabled with the workflow's actions permitted.
+5. Run the workflow on `main`, or push to `main` to trigger it.
+   Once DNS validation and certificate provisioning finish, enable **Enforce HTTPS**.
+6. Open `https://help.f3nation.com`, search for an article, open it in the reader
+   and a new tab, and check images and related links on desktop and phone.
+
+The Astro site URL targets the custom domain with a root base path.
+The default project URL under `/help-center/` is not an interchangeable preview:
+using it instead requires a matching Astro base-path configuration. Do not
+change DNS or claim the custom domain is live solely because a build passed.
 
 ---
 

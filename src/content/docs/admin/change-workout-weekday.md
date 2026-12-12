@@ -2,7 +2,7 @@
 title: "Change a recurring workout’s day of the week"
 description: "Move a beatdown to a different weekday using F3 Admin when Slack’s series settings do not offer that field."
 audience: "Editor or admin required"
-reviewStatus: "Draft; source checked 2026-12-08; authenticated production UI and schedule-change behavior need confirmation before publication"
+reviewStatus: "Source checked 2026-12-12; no production schedule change performed"
 topic: "Calendars and Qs"
 ---
 
@@ -23,7 +23,7 @@ Coordinate with your region’s ITQ or Nation App regional admin if upcoming dat
 ## Steps
 
 1. Open the [F3 Admin **Events** page](https://admin.f3nation.com/workouts).
-2. Sign in with your email address and verification code.
+2. Sign in if prompted.
 3. Find the workout using search and the **Region** and **AO** filters. Check that you have the intended recurring workout.
 4. Click the workout’s **row** to open **Edit Event**. Do **not** use the three-dot menu: that menu is for **Deactivate**, not editing the weekday.
 5. Select the new **Day of Week**.

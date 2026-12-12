@@ -81,9 +81,12 @@ Check both settings when one kind of post goes to the right place and the other 
 | Preblast Reminder Time | When Qs receive the day-before reminder to prepare their preblast |
 | Automated Preblast Options: Send for Qs | Generic automated posts for events with a Q |
 | Send even if no Q | Allows generic automated posts without a Q |
+| Send only if no Q | Sends the generic fallback only when the event has no planned Q or Co-Q |
 | Disable | Disables that generic automated fallback |
 | Automated Preblast Time | Day-before time for the generic fallback when the Q has not prepared one |
 | Scheduled Preblast Time | Day-before time for a preblast the Q chose to schedule |
+
+With **Send only if no Q**, a planned Q or Co-Q suppresses the generic fallback, even if that leader has no display name. A prepared preblast can still be sent at the scheduled posting time; this option does not cancel it. The preblast reminder also avoids promising a generic fallback when a planned leader is present.
 
 Set the reminder earlier than the posting times. The form labels times **CST**; check the saved setting and observed behavior around daylight-saving changes rather than assuming your phone’s local timezone controls the job.
 
@@ -121,17 +124,33 @@ If a scheduled task appears stuck, gather the region, setting, saved value, affe
 - **Region Q Lineup Day / Time:** choose the weekly sending day and time; the form labels the time CST.
 - **Post Calendar Image:** enable or disable generated calendar image posting. Check its channel separately from lineup and blast destinations.
 
+### Per-AO lineup options
+
+When the region’s **Send Q Lineups** is **Yes** and **How should they be sent?** is **One Per AO**, **Weeks in each AO lineup** chooses **1 Week** or **2 Weeks**, starting next Monday. **Only post AO lineups with an open Q slot** skips an AO’s entire lineup when every event in that period already has a Q or is closed; it does not filter the message down to open slots. These options do not apply to the combined regional lineup.
+
+In **Edit AO**, **Q Lineup settings for this AO** lets you choose **Use the region's settings** or **Use this AO's own settings**. The AO’s own settings control whether to send its lineup, its day and time, **Only post when a Q slot is open**, and **Weeks to show**. They take effect only when the region enables lineups in **One Per AO** mode. An AO’s own send setting cannot enable lineups when the region has turned them off.
+
 ## Email delivery settings
 
 Email is a separate delivery path from a Slack post. **Backblast Email** enables delivery, while **Show email option in form?** controls whether the choice appears to users. The form also contains server, port, sender, recipient, and password fields. Use a region-owned sending account and your provider’s appropriate application credential; do not paste credentials into support threads or screenshots.
 
 **Use Postie formatting for categories?** places the AO name in a category and PAX names in tags for that integration. Confirm the receiving website’s configuration before changing this.
 
+## Automatic profiles and home regions
+
+A direct join to a connected regional Slack can create or link a Nation profile through member synchronization; `/fng` and recorded attendance are not prerequisites. See [how Slack joins create Nation profiles and home regions](../slack-profile-home-region/) for regional configuration, email-linking requirements, the missing-home-region fallback, and troubleshooting.
+
 ## Welcome messages and FNG follow-up
 
 Welcome DMs and welcome channel posts have separate enable/disable controls. The DM has a configurable rich-text template; channel posts have their own channel selector. Use the welcome message to explain local channels, who can help, and how to find the calendar.
 
-The battle-buddy reminder for an FNG who hasn’t joined Slack offers **Every 2 days**, **Every 3 days**, **Weekly**, or **Off**. The form describes up to three reminders to the battle buddy and whoever brought the FNG, for FNGs added with `/fng`. This is different from a workout’s preblast or backblast reminder.
+For new profiles added with `/fng`, the submitter is recorded as the battle buddy; **Who brought him to F3?** records a separate contact when supplied. The battle-buddy reminder offers **Every 2 days**, **Every 3 days**, **Weekly**, or **Off**. The default interval is three days, with reminders due on days **3, 6 and 9** after profile creation. The reminder routine checks at **5 p.m. US Central**, including daylight-saving changes; scheduled execution and delivery can fail or be delayed.
+
+Each contact can receive up to **three Slack DMs** while the FNG has not joined the regional workspace. A person recorded in both roles receives only one DM per reminder. The messages ask the contacts to text or call the FNG and include contact details and a usable invitation link when available. Failed deliveries can be retried during a limited catch-up window; do not promise exact delivery dates.
+
+When the FNG joins, the bot notifies his recorded contacts and stops reminders once his Nation profile has a linked Slack account in that workspace. The welcome channel post and welcome DM use their separate controls above. These follow-ups are not recurring emails to the FNG, attendance tracking, or workout preblast/backblast reminders. Existing profiles are not enrolled by resubmitting `/fng` because that command leaves them unchanged.
+
+See [how to register an FNG and handle invitation problems](../../pax/slackbot-guide/#welcome-an-fng-with-fng).
 
 ## Custom fields: collect consistent regional details
 
