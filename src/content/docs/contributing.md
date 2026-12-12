@@ -10,7 +10,7 @@ reviewStatus: Contributor workflow; changes require maintainer review
 1. Search the help center for the question, tool, and related terms.
 2. Update the closest existing article, or propose one focused new article.
 3. Verify the answer and write for the person doing the task.
-4. Preview it, check links and privacy, and open a pull request from your fork.
+4. Preview it, check links and privacy, and open a pull request from a focused branch. Contributors without repository write access use a fork.
 5. A human maintainer reviews and merges it. Merging to `main` triggers GitHub Pages publication after successful checks and deployment.
 
 These editorial standards apply to people and AI-assisted contributions alike.
@@ -73,6 +73,33 @@ Check current authoritative guidance, application UI, and relevant implementatio
 Slack questions are useful leads, not automatic proof. Distinguish confirmed behavior, a reported issue, a workaround, and a planned feature. Never invent UI steps, permissions, refresh times, or availability. If you cannot verify a detail, omit unsupported instructions and tell the reviewer what remains uncertain.
 
 Keep detailed private evidence outside the public repository in approved access-controlled storage. Use public citations only when appropriate for readers. Describe implementation behavior directly and use relative links for supporting files in this repository; do not add GitHub URLs to article prose. Do not publish private message links or attribution.
+
+## Maintain source-to-article tracking
+
+Maintain `maintenance/source-map.json` alongside article changes. This is a review aid, not a freshness guarantee or a replacement for the evidence checks above. It stays outside published article content, but is still committed repository data: include only source identifiers approved for public disclosure. Keep sensitive provenance in approved private storage.
+
+The version 1 JSON contract is a root object with `schemaVersion: 1` and an `articles` array. Each article appears at most once. All fields below are required; unknown review values are explicit `null`, never inferred from a scan.
+
+| Field | Meaning |
+| --- | --- |
+| `article` | Exact existing repository-relative article path under `src/content/docs/`, including extension; use `/` separators. |
+| `status` | `verified`, `provisional`, or `external-only`, as defined below. |
+| `sources` | Array of source objects, each containing `repository`, `paths`, and `accuracyReviewedRevision`. Use one object per repository. |
+| `sources[].repository` | Canonical `owner/repo` identifier, not a local checkout path or URL. |
+| `sources[].paths` | Nonempty array of repository-root-relative, case-sensitive path patterns. `*` matches zero or more non-slash characters, `?` one non-slash character, and `**` as a complete segment matches zero or more segments. No leading slash, `..`, negation, braces, or other glob syntax. Literal paths are allowed; `src/foo*.ts` matches both `src/foo.ts` and `src/foobar.ts`, but not `src/foo/bar.ts`. |
+| `sources[].accuracyReviewedRevision` | Full immutable Git commit SHA actually inspected for the article's accuracy, or `null` if not inspected. Not the latest fetched or scanned revision. |
+| `accuracyReviewedAt` | UTC calendar date (`YYYY-MM-DD`) of the last substantive article accuracy review, or `null` if none. |
+| `limitations` | Nonempty plain-language description of review scope, missing evidence, and deployment/UI limitations; explicitly say when none are known. Do not include private evidence. |
+
+**Verified** means a contributor substantively reviewed the article's claims against every listed source at the recorded revisions and disclosed limitations; every source revision and the review date must be non-null, and sources must be nonempty. It does not mean production-tested or permanently current. **Provisional** means the mapping or accuracy evidence is incomplete; list candidate sources where known and explain gaps. Empty sources and null review values are allowed. **External-only** means the article is supported by authoritative non-code evidence rather than mapped application code: use an empty sources array, describe the safe evidence type/date and limitations, and record the accuracy review date only when that review occurred. This status is not itself an accuracy endorsement.
+
+For a new or changed article, add or update its entry, review path coverage, and record only evidence actually checked. Do not advance revisions or dates for formatting-only edits, a successful build, or an automated scan. Preserve the last substantive review baseline when raising a concern; change status to provisional and describe what needs rechecking. Update article paths on approved moves and remove entries for deleted articles. Existing unmapped articles are **unknown coverage**, not verified or unaffected. Backfill is separate work; an empty initial array is intentional and does not claim full coverage.
+
+### Automated scans are separate checkpoints
+
+A future report job must keep its per-repository last-scanned revision and scan time in separate workflow-owned state, not in this mapping. Comparing changed paths with these patterns identifies candidates for human review, not confirmed documentation defects. Missing mappings, inaccessible sources, failed comparisons, and uncertain matches must be reported as coverage gaps, not clean results. A scan checkpoint may advance after successful scanning without advancing any article accuracy-review baseline.
+
+A watcher may report candidates only. It must not automatically edit articles or mappings, mark accuracy reviewed, commit corrections, merge, or publish. Human review remains required. Source repository access is read-only for this contribution workflow; do not change application code, comments, PRs, settings, or deployments to maintain help-center tracking.
 
 ## Article templates
 
@@ -158,7 +185,7 @@ A successful build and link check do not verify the instructions themselves. Man
 
 ## Submit and review
 
-Use a fork and focused branch, including for maintainer contributions. Edit the existing source or add an article under `src/content/docs`, then open a pull request. GitHub's file editor is also an option for small text changes; select a new branch and follow the fork/pull-request flow rather than editing the default branch directly.
+Use a focused branch and a pull request. Maintainers with repository write access may push feature branches directly to this repository; contributors without write access use a fork. Do not push changes directly to the default branch. Edit the existing source or add an article under `src/content/docs`, then open a pull request. GitHub's file editor is also an option for small text changes; select a new branch and follow the branch/pull-request flow rather than editing the default branch directly.
 
 Explain the reader-facing change, existing coverage you checked, supporting verification, and unresolved questions. Include a **How to test** section with checks actually run, reproducible preview steps, expected results, and relevant limitations. A maintainer reviews and merges; contributors and AI agents do not bypass that review.
 
@@ -168,6 +195,7 @@ Explain the reader-facing change, existing coverage you checked, supporting veri
 - [ ] Specific sentence-case title, accurate metadata, existing topic.
 - [ ] Answer first; steps, permissions, and consequences are clear.
 - [ ] Behavior and UI terminology verified, or limitations disclosed.
+- [ ] Source mapping added or updated under the tracking contract; review baseline reflects actual accuracy review, not scan progress.
 - [ ] Links, screenshots, examples, and citations safe for public reading.
 - [ ] Build and link checks pass; changed pages inspected.
 - [ ] Pull request explains verification and remaining questions.
@@ -178,6 +206,7 @@ Use this checklist when reviewing an article or a proposed correction. Apply the
 
 - **Accuracy:** Check changed behavioral claims against authoritative guidance, current UI, and relevant application code where available. Trace a control to its behavior, permissions, and validation—not just its label. Record the source revision or observation date in safe review evidence.
 - **Evidence:** Mark claims as verified, contradicted, or not yet verified. Distinguish code inspection from a live procedure test; implementation does not prove production deployment. Flag missing evidence rather than guessing.
+- **Source tracking:** Check the maintained mapping against the contract above: article path, source coverage, status, inspected revisions, review date, and limitations. Do not accept scan checkpoints as accuracy evidence; flag unmapped coverage.
 - **Clarity and formatting:** Check the answer, step order, headings, tables, exact UI labels, command formatting, audience, and existing coverage against this guide.
 - **Rendered output:** Inspect changed pages on desktop and phone, both standalone and in the homepage reader. Open relevant tabs. Check screenshot readability, highlight alignment, alternative text, captions, and illustration labels.
 - **Privacy:** Inspect text and images for personal information, real invitation links, private conversations, and credentials. Keep private provenance outside public submissions.

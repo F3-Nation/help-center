@@ -53,7 +53,8 @@ For source contributions, the flow is:
 
 **Search → verify → write → preview → pull request → human review**
 
-Use a fork and focused branch, including for maintainer contributions. Update
+Use a focused branch and pull request. Maintainers with write access may use
+repository feature branches; contributors without write access use forks. Update
 existing coverage before creating another article. The
 [shared contributor guide](src/content/docs/contributing.md) covers titles,
 categories, article templates, screenshots, checks, and the review process.
