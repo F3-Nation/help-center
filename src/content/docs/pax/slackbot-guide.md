@@ -139,9 +139,21 @@ If the bot stays on its loading screen, the source form suggests trying again af
 4. Add an **F3 name** if he has been named; leave it blank otherwise. Add optional cell phone information and choose **Who brought him to F3?** if known.
 5. Read the form’s invitation status and select **Create**. Check the outcome before trying again.
 
-The form explains that it ensures a Nation profile and emails the Slack invitation when the region has a usable invite link. Without that link, a profile can still be created but the welcome email is not sent. Ask an admin to check Downrange settings; creating the FNG again is not the remedy.
+### Profile and Slack invitation
 
-Registering the FNG and recording his workout attendance are separate tasks. Include him in the correct backblast as well. Do not paste his email or phone number into a public workout narrative.
+For a new email address, the bot creates a Nation profile with this region as his home region. It records you as his **battle buddy**—the person helping him get connected—and separately records whoever you selected as bringing him. If the email already belongs to a Nation profile, the bot leaves that profile unchanged but can still send the regional Slack invitation.
+
+The invitation asks him to join Slack using the same email so his account can link to his Nation profile. Without a usable regional invite link, a profile can still be created but no welcome email is sent. Ask an admin to check **Downrange** settings; creating the FNG again is not the remedy. If email delivery fails, the bot attempts to DM you the invite link to forward. Check the result before retrying.
+
+### Follow-up until he joins Slack
+
+For a new profile with a recorded battle buddy, the bot sends follow-up Slack DMs to the battle buddy and whoever brought him while he has not joined the regional workspace. If those are the same person, he receives one DM, not two. These messages encourage a personal text or call and include the FNG's contact details and regional invitation link when available. They are not repeated emails to the FNG.
+
+By default, reminders are due after **3, 6 and 9 days**. Regional admins can change the interval or turn reminders off; see [FNG follow-up settings](../../admin/slackbot-guide/#welcome-messages-and-fng-follow-up). Delivery depends on the scheduled job and successful Slack delivery, not an exact-time guarantee.
+
+When he joins, the Slack welcome process handles his welcome and the bot notifies his recorded contacts. Join reminders stop once his Nation profile is linked to a Slack account in that workspace. Joining under a different, unlinked identity can prevent that recognition; ask support to check the linkage privately rather than creating another profile.
+
+Registering the FNG and recording his workout attendance are separate tasks. Include him in the correct backblast as well. Follow-ups track joining Slack, not returning for another workout. Do not paste his email or phone number into a public workout narrative.
 
 ## Strava: connection versus activity
 
