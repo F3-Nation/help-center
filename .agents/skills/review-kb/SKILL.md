@@ -29,6 +29,8 @@ Apply the shared checklist to the rendered output, not just Markdown. Inspect ch
 
 Check step order, heading hierarchy, tables, command and UI-label formatting, captions, image readability, alternative text, illustration labels, and highlight alignment. Check that related links lead to maintained coverage rather than duplicate instructions. Screenshots cannot substantiate behavior hidden behind a control.
 
+For new or replacement Slack media, verify compliance with the contributor guide’s [required capture and presentation standard](../../../src/content/docs/contributing.md#standard-slack-preview-capture), including Builder provenance, F3 branding, compact annotated presentation, and responsive highlight alignment. A custom-rendered imitation does not satisfy the Builder requirement. Check that capture-method and synthetic-data disclaimers remain in review evidence, not reader-facing captions, alternative text, or prose, as required by the shared guide.
+
 Run the checks documented in the contributor guide. Run navigation tests when changes affect the reader or site behavior. Report commands actually run separately from suggested or unavailable checks. Existing CI checks structural validity, not factual truth.
 
 ## Report findings

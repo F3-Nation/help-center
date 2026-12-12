@@ -140,6 +140,20 @@ Put reviewed images in `public/media` and reference them using the site's `/medi
 
 Remove personal contact details, private conversations, emergency information, invite links, credentials, and sign-in codes before adding media. Use synthetic examples where possible. Label mockups and illustrations as such; never present them as screenshots of a working application. Keep originals and private source evidence outside Git. When a UI changes, update or remove misleading screenshots.
 
+For Slack Block Kit screenshots and source-based UI previews, **use Slack’s Block Kit Builder** to render the source-generated payload with synthetic data. Do not substitute a custom HTML/CSS renderer or an AI-generated imitation. Record Builder provenance and verification limitations in review evidence; captures do not verify live interactions, permissions, or deployment. If the Builder is inaccessible, report the blocker and leave the capture pending rather than silently substituting another renderer. An alternative requires explicit maintainer approval.
+
+### Standard Slack preview capture
+
+1. Generate the relevant Block Kit payload from checked application source with synthetic data; record the revision and capture date in private review evidence.
+2. Load it into Slack’s Block Kit Builder using the matching surface and light mode. Compare the rendered controls with the source payload, including optional fields and footer buttons; remove Builder-added defaults that are absent from the source. Disclose any preview-only compatibility adjustments.
+3. Use the existing F3 logo from `public/media/f3-logo.svg` in the preview’s app-icon/header position instead of the Builder’s generic icon. This is a capture-only branding adjustment, not a change to app configuration. Do not redraw the logo.
+4. Capture only the complete form or relevant message, with consistent padding, readable native Slack text, and no Builder editor, toolbar, hover controls, clipped content, or unrelated workspace UI. Match nearby screenshots; do not rebuild the controls in custom HTML/CSS.
+5. Format the capture using the existing `annotated-screenshot` wrapper, as in [My calendar is blank](../troubleshooting/blank-calendar/). This required presentation keeps the form compact and centered (maximum 340px), with the shared rounded border and subtle shadow. Do not stretch it to the article width or add a separate screenshot stylesheet.
+6. Outline the controls explained by the adjacent steps with the existing `screenshot-highlight` overlays: red rounded outlines, positioned using percentages relative to the image. Mark overlays `aria-hidden="true"`; keep the instructions and useful alternative text available without relying on color. Highlight only relevant controls and verify alignment at desktop and phone widths.
+7. Add descriptive alternative text and a useful caption explaining what the reader should notice. Do not include capture-method disclaimers such as “Block Kit Builder preview with synthetic data, not a live Slack screenshot” in article captions, alternative text, or surrounding prose. Keep capture provenance, synthetic-data details, and live-testing limitations in review evidence, not reader-facing instructions. Inspect the image and the article on desktop and phone, standalone and in the homepage reader.
+
+Do not use **Preview in Slack** or send requests merely to capture documentation. Keep source payloads and original captures outside published sources; publish only privacy-reviewed media.
+
 Videos need captions or a transcript. Keep large original recordings in maintained media storage rather than the repository; use approved links or supported embeds.
 
 ## Local setup and checks
@@ -169,7 +183,9 @@ Explain the reader-facing change, existing coverage you checked, supporting veri
 - [ ] Answer first; steps, permissions, and consequences are clear.
 - [ ] Behavior and UI terminology verified, or limitations disclosed.
 - [ ] Links, screenshots, examples, and citations safe for public reading.
+- [ ] Slack media follows the required Builder capture and annotated presentation standard above, including the F3 logo.
 - [ ] Build and link checks pass; changed pages inspected.
+- [ ] Preview links open the full-site homepage with search and navigation, not only an isolated article; changed articles also checked in the homepage reader.
 - [ ] Pull request explains verification and remaining questions.
 
 ## Reviewer checklist
