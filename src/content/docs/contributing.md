@@ -11,7 +11,7 @@ reviewStatus: Contributor workflow; changes require maintainer review
 2. Update the closest existing article, or propose one focused new article.
 3. Verify the answer and write for the person doing the task.
 4. Preview it, check links and privacy, and open a pull request from a focused branch. Contributors without repository write access use a fork.
-5. A human maintainer reviews and merges it. Publishing is a separate step.
+5. A human maintainer reviews and merges it. Merging to `main` triggers GitHub Pages publication after successful checks and deployment.
 
 These editorial standards apply to people and AI-assisted contributions alike.
 
@@ -218,6 +218,6 @@ AI-assisted reviewers follow the repository's KB review skill, referenced in its
 
 ## Publication and maintenance
 
-Edited locally, previewed, submitted for review, merged, and published are different states. The repository build workflow checks changes; it does not itself deploy this prototype. Do not claim a local change is live. Publication requires the maintained hosting process and its authorization.
+Edited locally, previewed, submitted for review, merged, and published are different states. The repository workflow checks pull requests and publishes successful `main` builds through GitHub Pages. Merging triggers that workflow; confirm the deployment job succeeded before calling a change live. Local edits and previews are not publication.
 
 When a tool changes, update affected instructions, screenshots, handbook sections, and cross-links together. Report outdated guidance even if you cannot supply the fix. Use Git history to understand changes and propose a revert when needed; do not rewrite shared history to undo published guidance.
