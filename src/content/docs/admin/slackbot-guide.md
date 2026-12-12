@@ -230,14 +230,16 @@ When someone cannot see a control, identify the tool and role first. Do not gran
 | --- | --- | --- |
 | AO | Title, description, associated Slack channel, default location, logo | The AO’s identity and defaults |
 | Location | Name, description, latitude/longitude, street address, second address line, city, state, ZIP, country | A physical meeting place |
-| Series | AO, default location/type/tag, dates, times, weekdays, interval, weekly/monthly frequency, monthly week, name, description, options | A recurring workout definition |
+| Series | AO, default location/type/tag, times, name, description, options (weekdays, dates, interval, frequency, and monthly week are set when adding; see below) | A recurring workout definition |
 | Event | AO, location, type, tag, date, times, name, options | A particular workout date |
 
 ### Recurring schedule editor
 
 Choose the AO and default location, then its event type and optional tag. Set the start date and, if the schedule is temporary, an end date. A blank end date means it continues indefinitely. The form describes a one-hour default duration when no end time is provided.
 
-Select the weekdays and interval. **Series Frequency** distinguishes Week from Month. **Which week of the month?** only applies to monthly schedules; **Last** means the last occurrence of that weekday, not necessarily a fixed fourth week. A blank series name defaults to the AO name plus event type.
+When adding a series, select the weekdays, interval, and frequency. **Series Frequency** distinguishes Week from Month. **Which week of the month?** only applies to monthly schedules; **Last** means the last occurrence of that weekday, not necessarily a fixed fourth week. A blank series name defaults to the AO name plus event type.
+
+The Slack editor for an existing series does not offer the weekday, frequency, interval, week-of-month, start date, or end date fields. To change an existing workout’s weekday, use [Change a recurring workout’s day of the week](../change-workout-weekday/).
 
 Review these independent options before saving:
 

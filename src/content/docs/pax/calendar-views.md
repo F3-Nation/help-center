@@ -39,3 +39,8 @@ This preblast option does not establish permission to post a backblast from your
 </div>
 
 *Select Special events only under Other options.*
+
+
+## Change a recurring workout’s weekday
+
+Calendar filters change what you see, not the workout’s schedule. To move a beatdown to a different weekday, an authorized editor must use [F3 Admin to change the recurring workout](../../admin/change-workout-weekday/). Slack’s series settings do not currently offer a weekday field when editing an existing series.
