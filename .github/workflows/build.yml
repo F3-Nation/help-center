@@ -19,6 +19,7 @@ jobs:
           node-version: '26'
           cache: npm
       - run: npm ci
+      - run: node --test scripts/source-report.test.mjs scripts/validate-source-map.test.mjs scripts/run-source-report.test.mjs
       - run: npm run build
       - run: npm run check:links
       - run: npx playwright install --with-deps chromium
