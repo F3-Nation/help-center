@@ -81,9 +81,12 @@ Check both settings when one kind of post goes to the right place and the other 
 | Preblast Reminder Time | When Qs receive the day-before reminder to prepare their preblast |
 | Automated Preblast Options: Send for Qs | Generic automated posts for events with a Q |
 | Send even if no Q | Allows generic automated posts without a Q |
+| Send only if no Q | Sends the generic fallback only when the event has no planned Q or Co-Q |
 | Disable | Disables that generic automated fallback |
 | Automated Preblast Time | Day-before time for the generic fallback when the Q has not prepared one |
 | Scheduled Preblast Time | Day-before time for a preblast the Q chose to schedule |
+
+With **Send only if no Q**, a planned Q or Co-Q suppresses the generic fallback, even if that leader has no display name. A prepared preblast can still be sent at the scheduled posting time; this option does not cancel it. The preblast reminder also avoids promising a generic fallback when a planned leader is present.
 
 Set the reminder earlier than the posting times. The form labels times **CST**; check the saved setting and observed behavior around daylight-saving changes rather than assuming your phone’s local timezone controls the job.
 
@@ -120,6 +123,12 @@ If a scheduled task appears stuck, gather the region, setting, saved value, affe
 - **Region Q Lineup Channel:** destination for the combined regional option.
 - **Region Q Lineup Day / Time:** choose the weekly sending day and time; the form labels the time CST.
 - **Post Calendar Image:** enable or disable generated calendar image posting. Check its channel separately from lineup and blast destinations.
+
+### Per-AO lineup options
+
+When the region’s **Send Q Lineups** is **Yes** and **How should they be sent?** is **One Per AO**, **Weeks in each AO lineup** chooses **1 Week** or **2 Weeks**, starting next Monday. **Only post AO lineups with an open Q slot** skips an AO’s entire lineup when every event in that period already has a Q or is closed; it does not filter the message down to open slots. These options do not apply to the combined regional lineup.
+
+In **Edit AO**, **Q Lineup settings for this AO** lets you choose **Use the region's settings** or **Use this AO's own settings**. The AO’s own settings control whether to send its lineup, its day and time, **Only post when a Q slot is open**, and **Weeks to show**. They take effect only when the region enables lineups in **One Per AO** mode. An AO’s own send setting cannot enable lineups when the region has turned them off.
 
 ## Email delivery settings
 

@@ -23,6 +23,10 @@ Example: for a future-date calendar instruction, inspect how the selected date a
 
 Use read-only inspection and safe local tests. Do not change production data, submit real workouts, alter permissions, install integrations, or send messages to verify documentation. Do not copy private code excerpts, private source locations, credentials, contact details, or raw screenshots into public review evidence.
 
+## Review source tracking
+
+Apply the contributor guide’s source-to-article tracking contract. Check changed articles against `maintenance/source-map.json`, including path coverage, status, inspected revisions, review date, and limitations. Missing mappings are coverage gaps. Automated scan progress is not article accuracy review and must not advance its baseline.
+
 ## Review presentation
 
 Apply the shared checklist to the rendered output, not just Markdown. Inspect changed articles at desktop and phone widths, including their embedded homepage reader presentation. For tabbed articles, open the relevant tabs.
