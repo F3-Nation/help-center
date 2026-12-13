@@ -71,13 +71,16 @@
             "packages/api/src/require-editor-on-rescope.ts",
             "packages/api/src/check-has-role-on-org.ts",
             "packages/api/src/lib/cascade-service.ts",
-            "packages/db/drizzle/schema.ts"
+            "packages/db/drizzle/schema.ts",
+            "apps/slackbot/features/fng.py",
+            "apps/slackbot/features/welcome.py",
+            "apps/slackbot/utilities/slack/forms.py"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified. Automatic profiles/home-regions section checked on 2026-12-11 against F3-Nation/f3-nation d06b0b7a10877996f2e3620d8382e1c1da1b1354 (scripts/hourly_runner.py, scripts/update_slack_users.py, utilities/helper_functions.py and features/fng.py under apps/slackbot). This section-level review does not advance the whole handbook accuracy baseline. Recurring-weekday section/cross-link checked on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0 (Slack series editor and Admin event/cascade implementation); this scoped check does not certify the rest of the article."
+      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified. Automatic profiles/home-regions section checked on 2026-12-11 against F3-Nation/f3-nation d06b0b7a10877996f2e3620d8382e1c1da1b1354 (scripts/hourly_runner.py, scripts/update_slack_users.py, utilities/helper_functions.py and features/fng.py under apps/slackbot). This section-level review does not advance the whole handbook accuracy baseline. Recurring-weekday section/cross-link checked on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0 (Slack series editor and Admin event/cascade implementation); this scoped check does not certify the rest of the article. Welcome email-versus-DM distinction reviewed on 2026-12-13 against F3-Nation/f3-nation f905c9147d7b736f1d5e63302e425ca49cabd423; no live delivery/deployment check and no article-wide baseline advancement."
     },
     {
       "article": "src/content/docs/contributing.md",
@@ -577,6 +580,23 @@
       ],
       "accuracyReviewedAt": "2026-12-12",
       "limitations": "Read-only source review traced settings entry, region search, invitation-policy branches, optional introduction, admin request and approval/broken-link messages. Existing Builder captures compared with current source; no live invitation sent or authenticated Slack workflow tested. The Nation PAX page still links its Slack workspace; community-channel access and replies, third-party Slack joining and identity matching were not verified. Source presence is not deployment evidence."
+    },
+    {
+      "article": "src/content/docs/admin/fng-welcome-email.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/features/fng.py",
+            "apps/slackbot/features/welcome.py",
+            "apps/slackbot/utilities/slack/forms.py"
+          ],
+          "accuracyReviewedRevision": "f905c9147d7b736f1d5e63302e425ca49cabd423"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-13",
+      "limitations": "Read-only source inspection of fixed invitation email, configurable welcome DM form/save and team-join delivery. No authenticated UI, live email/Slack delivery or deployed-revision verification. Related links retain their own review scope."
     }
   ]
 }
