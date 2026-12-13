@@ -142,6 +142,8 @@ A direct join to a connected regional Slack can create or link a Nation profile 
 
 ## Welcome messages and FNG follow-up
 
+The `/fng` invitation email has fixed app-defined wording, not a regional template. The customizable welcome DM is a separate message sent after someone joins Slack; it does not replace the invitation email. See [Can I customize the /fng welcome email?](../fng-welcome-email/).
+
 Welcome DMs and welcome channel posts have separate enable/disable controls. The DM has a configurable rich-text template; channel posts have their own channel selector. Use the welcome message to explain local channels, who can help, and how to find the calendar.
 
 For new profiles added with `/fng`, the submitter is recorded as the battle buddy; **Who brought him to F3?** records a separate contact when supplied. The battle-buddy reminder offers **Every 2 days**, **Every 3 days**, **Weekly**, or **Off**. The default interval is three days, with reminders due on days **3, 6 and 9** after profile creation. The reminder routine checks at **5 p.m. US Central**, including daylight-saving changes; scheduled execution and delivery can fail or be delayed.
