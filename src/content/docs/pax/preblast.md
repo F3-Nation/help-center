@@ -57,12 +57,11 @@ The message is posted through the event region’s bot and channel, not your hom
 If you can no longer lead, open that preblast form and choose **Take myself off Q**. This removes your own assignment; it is not **Un-HC** and does not remove another leader’s assignment. Coordinate with the host region about a replacement. Eligibility is checked again when you submit.
 
 <div class="annotated-screenshot">
-<img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor showing Take myself off Q and a notice that posting goes to the event region’s Slack." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:24%;width:47%;height:5%"></span>
-<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:70.5%;width:93%;height:4%"></span>
+<img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor excerpt showing Take myself off Q above the example preblast text." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:47%;width:47%;height:10%"></span>
 </div>
 
-*Use Take myself off Q to leave your own assignment. The notice identifies the region where the preblast will be posted.*
+*Use Take myself off Q to leave your own assignment.*
 
 ## Reference
 

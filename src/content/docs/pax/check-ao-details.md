@@ -16,16 +16,12 @@ The best workout listing gets a new guy to the flag—not just the right parking
 4. Send corrections to your regional map editor or admin. Checking information does not require editing access; applying changes may.
 5. After an approved update, check the public view again. Hand these details to the next Site Q when leadership changes.
 
-<div class="annotated-screenshot">
-<img src="/media/public-workout-details.png" alt="Public workout card showing its time, address, workout type, and parking notes." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:2.8%;top:21.8%;width:64%;height:16%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:2.8%;top:59%;width:61%;height:33%"></span>
-</div>
-
-*Compare the start time, address, and parking notes before heading to the flag.*
 
 For one-time cancellations or location changes, communicate directly with your region and confirm what visitors can see. Do not assume every public listing has updated just because one Slack view changed.
 
 ## Read workout details on the updated Map
+
+Use **Filters** to narrow results, including the **This weekend** quick pick. On a phone, Filters opens its own view; return to the map after choosing your options. Check active filters before assuming a workout was removed.
 
 Prefer a lighter view? Open **Settings**, then choose **Light** under **Theme**. **Dark** and **System** are also available.
 
@@ -47,3 +43,5 @@ Use **Get directions** for the meeting location. **Add to calendar** downloads a
 </div>
 
 *Use Nearby workouts to return to the list, or Get directions and the calendar icon to plan your visit.*
+
+Regional editors can use [the annual-review guide](../../admin/annual-review/) to find records due for review and record completed checks.
