@@ -616,6 +616,50 @@
       ],
       "accuracyReviewedAt": "2026-12-14",
       "limitations": "Local draft. Source router confirms new request and response fields and explicit legacy-field rejection. Historical ADR describes staged compatibility, not proof of current compatibility. Owner notification and announcement screenshots supplied; announcement originally reported staging availability and planned production rollout. Maintainer confirmed production rollout on 2026-12-14; deployed contract was not independently tested. No API calls, credentials or production writes used."
+    },
+    {
+      "article": "src/content/docs/admin/give-regional-access.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/_components/modal/admin-manage-access-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-users-modal.tsx",
+            "apps/admin/src/app/_components/role-assignments-field.tsx",
+            "apps/admin/src/utils/hooks/use-role-grant-orgs.ts",
+            "apps/admin/src/lib/roles.ts",
+            "apps/admin/src/app/users/mine/my-users-table.tsx",
+            "packages/api/src/router/user.ts",
+            "packages/api/src/check-has-role-on-org.ts"
+          ],
+          "accuracyReviewedRevision": "f905c9147d7b736f1d5e63302e425ca49cabd423"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-14",
+      "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access."
+    },
+    {
+      "article": "src/content/docs/admin/remove-regional-access.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/_components/modal/admin-manage-access-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-users-modal.tsx",
+            "apps/admin/src/app/_components/role-assignments-field.tsx",
+            "apps/admin/src/utils/hooks/use-role-grant-orgs.ts",
+            "apps/admin/src/lib/roles.ts",
+            "apps/admin/src/app/users/mine/my-users-table.tsx",
+            "packages/api/src/router/user.ts",
+            "packages/api/src/check-has-role-on-org.ts"
+          ],
+          "accuracyReviewedRevision": "f905c9147d7b736f1d5e63302e425ca49cabd423"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-14",
+      "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access."
     }
   ]
 }
