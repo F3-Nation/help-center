@@ -34,6 +34,13 @@ The displayed deactivation date is a deadline to act on, not confirmation that d
 4. Set **Last Annual Review** to the date you actually checked the record and save the form.
 5. Reopen the record to confirm the saved date, then revisit the public due list. Check the same region and filter settings before interpreting the result.
 
+<div class="annotated-screenshot">
+<img src="/media/admin-annual-review-date.png" alt="Last Annual Review date field in F3 Admin showing an example completed review date." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:20%;width:94%;height:68%"></span>
+</div>
+
+*Record the date you checked the record in Last Annual Review.*
+
 Once a location or event has a review date, it cannot be cleared to blank; choose a corrected date instead. Saving other fields without editing the review date leaves it unchanged. Viewing the public list does not grant editing permission.
 
 If saving is refused, check your organization scope and the validation message. Do not request broader access merely to bypass a restriction or set a review date without checking the record.
