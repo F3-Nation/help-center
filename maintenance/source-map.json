@@ -615,7 +615,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-14",
-      "limitations": "Local draft. Source router confirms new request and response fields and explicit legacy-field rejection. Historical ADR describes staged compatibility, not proof of current compatibility. Owner notification and announcement screenshots supplied; announcement reports staging availability and planned production rollout, but current deployed contract and rollout timing are not confirmed. No API calls, credentials or production writes used."
+      "limitations": "Local draft. Source router confirms new request and response fields and explicit legacy-field rejection. Historical ADR describes staged compatibility, not proof of current compatibility. Owner notification and announcement screenshots supplied; announcement originally reported staging availability and planned production rollout. Maintainer confirmed production rollout on 2026-12-14; deployed contract was not independently tested. No API calls, credentials or production writes used."
     },
     {
       "article": "src/content/docs/admin/give-regional-access.md",
