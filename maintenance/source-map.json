@@ -474,7 +474,7 @@
       "status": "external-only",
       "sources": [],
       "accuracyReviewedAt": null,
-      "limitations": "Non-code evidence identified in the pinned article: operations support guidance underlying the editorial troubleshooting checklist; guidance observation date unknown. Current Slack channel ownership, role holders and support routing were not independently reverified in this mapping backfill. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history."
+      "limitations": "Non-code evidence identified in the pinned article: operations support guidance underlying the editorial troubleshooting checklist; guidance observation date unknown. Current Slack channel ownership, role holders and support routing were not independently reverified in this mapping backfill."
     },
     {
       "article": "src/content/docs/troubleshooting/missing-public-event.md",
