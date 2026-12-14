@@ -21,3 +21,16 @@
 .header starlight-theme-select{color:white}
 .content-panel h1{font-weight:850;letter-spacing:-.035em;line-height:1.15;font-size:clamp(1.8rem,4vw,2.5rem)}
 .sl-markdown-content{--guide-line:var(--sl-color-hairline);--guide-paper:var(--sl-color-bg-sidebar);--guide-accent:var(--sl-color-accent)}
+
+/* Standalone guides share the homepage brand and reading palette. */
+:root{--sl-nav-height:6rem;--sl-content-width:55rem;--sl-color-text-accent:#ff9999}
+:root[data-theme="light"]{--sl-color-text-accent:#a31c20}
+header.header{border-bottom:3px solid #b52324}
+header .header{border-bottom:0}
+.sl-markdown-content{font-family:Arial,Helvetica,sans-serif;line-height:1.8}
+.sl-markdown-content a{text-underline-offset:3px}
+.theme-picker{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #72777b;border-radius:7px;color:white;cursor:pointer}
+.theme-picker select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.theme-picker:focus-within{outline:3px solid #ff8585;outline-offset:3px}
+.theme-picker:hover{background:#303033}
+@media(max-width:700px){:root{--sl-nav-height:5rem}}

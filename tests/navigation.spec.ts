@@ -169,3 +169,39 @@ test('notice is compact on a phone and does not overflow', async ({ page }) => {
   expect(box!.x + box!.width).toBeLessThanOrEqual(390);
   await expect(selectedNotice.locator('.notice-detail')).toBeHidden();
 });
+
+test('standalone articles share the homepage brand and selected theme', async ({ page }) => {
+  await page.getByLabel('Color theme').selectOption('dark');
+  const brand = page.getByRole('link', { name: 'F3 Tech Help home' });
+  const homeFont = await brand.evaluate(el => getComputedStyle(el).fontFamily);
+  await page.locator('[data-reader-link][href$="/pax/slackbot-guide/"]').click();
+  const articleUrl = await page.locator('#reader-new-tab').getAttribute('href');
+  await page.goto(articleUrl!);
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(page.getByRole('link', { name: 'F3 Tech Help home' })).toBeVisible();
+  expect(await page.getByRole('link', { name: 'F3 Tech Help home' }).evaluate(el => getComputedStyle(el).fontFamily)).toBe(homeFont);
+  await page.getByLabel('Color theme').first().selectOption('light');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  await page.getByRole('link', { name: 'F3 Tech Help home' }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'light');
+  await expect(page.locator('#search')).toBeVisible();
+});
+
+test('copy article link follows reader navigation and reports clipboard failures', async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, 'clipboard', { configurable: true, value: { writeText: async (text: string) => { (window as any).copiedArticle = text; } } });
+  });
+  await page.reload();
+  await page.locator('[data-reader-link][href$="/pax/slackbot-guide/"]').click();
+  await page.getByRole('button', { name: 'Copy link to article', exact: true }).click();
+  expect(await page.evaluate(() => (window as any).copiedArticle)).toBe(new URL('/pax/slackbot-guide/', page.url()).href);
+  await expect(page.locator('#reader-copy-status')).toHaveText('Link copied');
+  await page.getByRole('link', { name: 'Calendar views and filters', exact: true }).click();
+  await expect(page.locator('#reader-copy-status')).toBeEmpty();
+  await page.getByRole('button', { name: 'Copy link to article', exact: true }).click();
+  expect(await page.evaluate(() => (window as any).copiedArticle)).toBe(new URL('/pax/calendar-views/', page.url()).href);
+  await page.evaluate(() => { Object.defineProperty(navigator, 'clipboard', { value: undefined }); });
+  await page.getByRole('button', { name: 'Copy link to article', exact: true }).click();
+  await expect(page.getByLabel('Article link to copy')).toBeVisible();
+  await expect(page.getByLabel('Article link to copy')).toHaveValue(new URL('/pax/calendar-views/', page.url()).href);
+});

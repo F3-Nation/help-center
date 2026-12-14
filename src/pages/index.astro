@@ -1,4 +1,5 @@
 ---
+import SiteBrand from '../components/SiteBrand.astro';
 import ThemePicker from '../components/ThemePicker.astro';
 import Notices from '../components/Notices.astro';
 import { getCollection, render as renderEntry } from 'astro:content';
@@ -15,7 +16,7 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 ---
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>F3 Tech Help</title><link rel="icon" type="image/svg+xml" href={`${base}/media/f3-logo.svg`}/><link rel="stylesheet" href={`${base}/pilot.css`}/><style>.article-card{padding:20px}.article-card h3{font-size:1.14rem;line-height:1.4;margin:9px 0}.article-card h3 a{color:var(--ink);text-decoration:none}.article-card h3 a:hover{text-decoration:underline}.article-card p{color:var(--muted);margin:0;font-size:.94rem}.article-card .review-status{margin-top:12px;font-size:.8rem}@media(max-width:700px){.article-card{padding:16px}}.demo-label{font-size:.8rem;color:#50616b}</style></head>
-<body><a class="skip" href="#results">Skip to articles</a><header><a class="brand" href={`${base}/`}><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="56" height="56"/> <span>TECH HELP</span></a><ThemePicker /></header>
+<body><a class="skip" href="#results">Skip to articles</a><header><SiteBrand /><ThemePicker /></header>
 <div class="homepage-notices"><Notices articleIds={new Set(docs.map(e=>e.id.replace(/\.(md|mdx)$/, '')))} base={base} /></div>
 <style>.homepage-notices{background:rgb(12, 12, 12);padding:12px 28px 1px}.homepage-notices:has(#notices[hidden]){display:none}@media(max-width:600px){.homepage-notices{padding:8px 16px 1px}}</style>
 <section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
@@ -24,7 +25,7 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p><div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p>{r.audience !== 'PAX' && <div class="card-permissions"><span class="permission-pill">{r.audience === 'Admin' ? 'Admin required' : r.audience}</span></div>}</div></article>)}</div></section></main>
 <footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
 <dialog id="reader" aria-labelledby="reader-title">
-<div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a></div>
+<div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><div class="reader-share"><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a><button id="reader-copy" type="button">Copy link to article</button><span id="reader-copy-status" role="status"></span><input id="reader-copy-fallback" aria-label="Article link to copy" readonly hidden /></div></div>
 <div class="reader-heading"><div class="reader-brand"><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="44" height="44"/><span class="eyebrow">TECH HELP · GUIDE</span></div><h2 id="reader-title"></h2></div>
 <div id="reader-content">{rendered.map(({entry, Content}) => <section class="reader-article" data-href={`${base}/${entry.id.replace(/\.(md|mdx)$/, '')}/`} hidden><Content /></section>)}</div>
 </dialog>
@@ -39,6 +40,26 @@ for (const section of sections) {
   link.href = new URL(href, articleUrl).href;
  });
 }
+const copyStatus = document.querySelector<HTMLElement>('#reader-copy-status')!;
+const copyFallback = document.querySelector<HTMLInputElement>('#reader-copy-fallback')!;
+let copyAttempt = 0;
+document.querySelector('#reader-copy')!.addEventListener('click', async () => {
+ const attempt = ++copyAttempt;
+ const url = document.querySelector<HTMLAnchorElement>('#reader-new-tab')!.href;
+ copyStatus.textContent = '';
+ copyFallback.hidden = true;
+ try {
+  await navigator.clipboard.writeText(url);
+  if (attempt === copyAttempt) copyStatus.textContent = 'Link copied';
+ } catch {
+  if (attempt !== copyAttempt) return;
+  copyStatus.textContent = 'Copy unavailable. Select and copy the link below.';
+  copyFallback.value = url;
+  copyFallback.hidden = false;
+  copyFallback.focus();
+  copyFallback.select();
+ }
+});
 let opener: HTMLAnchorElement | null = null;
 document.addEventListener('click', event => {
  const link=(event.target as Element).closest<HTMLAnchorElement>('a');
@@ -48,6 +69,7 @@ document.addEventListener('click', event => {
  const section=sections.find(item=>item.dataset.href===url.pathname);
  if(!section) return;
  event.preventDefault();
+ ++copyAttempt; copyStatus.textContent = ''; copyFallback.hidden = true;
  if(!reader.open) opener=link;
  sections.forEach(item=>item.hidden=item!==section);
  const titleLink=[...document.querySelectorAll<HTMLAnchorElement>('#articles [data-reader-link]')].find(item=>new URL(item.href).pathname===url.pathname);
@@ -170,6 +192,11 @@ input.addEventListener('input',render);audience.addEventListener('change',render
 .reader-toolbar{position:sticky;top:0;z-index:2;background:var(--ink);color:white;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 28px}
 .reader-toolbar button{border:1px solid #6c818b;background:transparent;color:white;padding:8px 12px;border-radius:5px}
 .reader-toolbar a{color:white;font-size:.9rem}
+.reader-share{display:flex;flex-direction:column;align-items:flex-end;gap:4px;min-width:0}
+.reader-share #reader-copy{border:0;padding:4px 0;text-decoration:underline;font-size:.85rem;min-height:32px}
+#reader-copy-status{font-size:.8rem;max-width:240px;text-align:right}
+#reader-copy-status:empty{display:none}
+#reader-copy-fallback{max-width:100%;width:240px;font-size:.85rem;padding:6px;color:#181818;background:white}
 .reader-heading{padding:32px 36px 16px;border-bottom:1px solid var(--line)}
 .reader-heading h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.025em;margin:12px 0}
 #reader-content{padding:24px 36px 50px;line-height:1.8}
