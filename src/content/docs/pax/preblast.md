@@ -46,6 +46,14 @@ When asking for help, include the AO, workout date, chosen send option, expected
 
 After the workout, [submit its backblast](/pax/backblast/) from the original preblast or the post-Q reminder.
 
+## Write a preblast for a Q in another region
+
+From your own regional Slack, open the other region’s event in `/f3-calendar` and choose **Edit Preblast**. You must be its planned Q or Co-Q, with a linked Nation identity; the event must remain eligible, public, active, and open. You can also use `/preblast` to select an upcoming eligible Q in another region when no preblast has been posted yet.
+
+The message is posted through the event region’s bot and channel, not your home workspace. Check the result: saving can succeed even when posting fails, and a host with no Slack destination can save without posting. Schedule delivery only when the form offers it.
+
+If you can no longer lead, open that preblast form and choose **Take myself off Q**. This removes your own assignment; it is not **Un-HC** and does not remove another leader’s assignment. Coordinate with the host region about a replacement. Eligibility is checked again when you submit.
+
 ## Reference
 
 - [F3 Nation Slack App SOP — Posting a Preblast and Backblast & Preblast Settings](https://docs.google.com/document/d/1e7tmuY3irKDt9oy1URQVcxPwxyet1ZY_bVZhGvhESEw/edit)

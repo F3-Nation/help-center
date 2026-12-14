@@ -10,20 +10,22 @@
           "paths": [
             "apps/admin/**",
             "packages/api/**",
-            "apps/slackbot/features/config.py"
+            "apps/slackbot/features/config.py",
+            "apps/admin/src/app/_components/modal/admin-users-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-event-instances-modal.tsx"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: admin quick guide; mapped areas: apps/admin/**, packages/api/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Slackbot config.py is a candidate for step 6 channel, welcome and posting settings; settings behavior not accuracy-reviewed."
+      "limitations": "Candidate responsibility: admin quick guide; mapped areas: apps/admin/**, packages/api/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Slackbot config.py is a candidate for step 6 channel, welcome and posting settings; settings behavior not accuracy-reviewed. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published."
     },
     {
       "article": "src/content/docs/admin/custom-reporting.md",
       "status": "external-only",
       "sources": [],
       "accuracyReviewedAt": null,
-      "limitations": "Non-code evidence identified in the pinned article: supplied December 2026 data-access support discussion; exact discussion day unknown. Only the article evidence description was checked on 2026-12-10, not the underlying discussion or current BigQuery access policy. Access approval remains external; accuracy review not performed."
+      "limitations": "Non-code evidence identified in the pinned article: supplied December 2026 data-access support discussion; exact discussion day unknown. Only the article evidence description was checked on 2026-12-10, not the underlying discussion or current BigQuery access policy. Access approval remains external; accuracy review not performed. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published."
     },
     {
       "article": "src/content/docs/admin/fng-invite-setup.md",
@@ -74,13 +76,15 @@
             "packages/db/drizzle/schema.ts",
             "apps/slackbot/features/fng.py",
             "apps/slackbot/features/welcome.py",
-            "apps/slackbot/utilities/slack/forms.py"
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/features/calendar/ao.py",
+            "apps/slackbot/utilities/weather.py"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified. Automatic profiles/home-regions section checked on 2026-12-11 against F3-Nation/f3-nation d06b0b7a10877996f2e3620d8382e1c1da1b1354 (scripts/hourly_runner.py, scripts/update_slack_users.py, utilities/helper_functions.py and features/fng.py under apps/slackbot). This section-level review does not advance the whole handbook accuracy baseline. Recurring-weekday section/cross-link checked on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0 (Slack series editor and Admin event/cascade implementation); this scoped check does not certify the rest of the article. Welcome email-versus-DM distinction reviewed on 2026-12-13 against F3-Nation/f3-nation f905c9147d7b736f1d5e63302e425ca49cabd423; no live delivery/deployment check and no article-wide baseline advancement."
+      "limitations": "Candidate responsibility: slackbot guide; mapped areas: apps/slackbot/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Separate correction work owns pending handbook/calendar factual findings; no prose corrected here. Open downrange PR may change coverage; baseline excludes unmerged additions. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. FNG onboarding/follow-up sections substantively checked on 2026-12-11 against F3-Nation/f3-nation 5c33f33e6c8312bd6ff58d62e5b82fd43cd27e10 (features/fng.py, scripts/fng_reminders.py and scripts/hourly_runner.py under apps/slackbot). The broader handbook was not re-audited: article-wide accuracy fields remain null and status provisional. No live Slack delivery or production deployment verified. Automatic profiles/home-regions section checked on 2026-12-11 against F3-Nation/f3-nation d06b0b7a10877996f2e3620d8382e1c1da1b1354 (scripts/hourly_runner.py, scripts/update_slack_users.py, utilities/helper_functions.py and features/fng.py under apps/slackbot). This section-level review does not advance the whole handbook accuracy baseline. Recurring-weekday section/cross-link checked on 2026-12-12 against F3-Nation/f3-nation d09ac81698f2036b5f98075b02de658d2b9621e0 (Slack series editor and Admin event/cascade implementation); this scoped check does not certify the rest of the article. Welcome email-versus-DM distinction reviewed on 2026-12-13 against F3-Nation/f3-nation f905c9147d7b736f1d5e63302e425ca49cabd423; no live delivery/deployment check and no article-wide baseline advancement. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published."
     },
     {
       "article": "src/content/docs/contributing.md",
@@ -165,13 +169,16 @@
           "repository": "F3-Nation/f3-nation",
           "paths": [
             "apps/map/**",
-            "apps/region-pages/**"
+            "apps/region-pages/**",
+            "apps/map/src/app/_components/map/desktop-location-panel-content.tsx",
+            "apps/map/src/app/_components/workout/workout-details-content.tsx",
+            "apps/map/src/app/_components/modal/settings-modal.tsx"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: check ao details; mapped areas: apps/map/**, apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: check ao details; mapped areas: apps/map/**, apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published."
     },
     {
       "article": "src/content/docs/pax/duplicate-profile.md",
@@ -271,13 +278,15 @@
           "repository": "F3-Nation/f3-nation",
           "paths": [
             "apps/slackbot/features/calendar/event_preblast.py",
-            "apps/slackbot/application/preblast/**"
+            "apps/slackbot/application/preblast/**",
+            "apps/slackbot/features/calendar/other_region_preblast.py",
+            "docs/specs/slack-calendar-home-other-regions.md"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: preblast; mapped areas: apps/slackbot/features/calendar/event_preblast.py, apps/slackbot/application/preblast/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: preblast; mapped areas: apps/slackbot/features/calendar/event_preblast.py, apps/slackbot/application/preblast/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published."
     },
     {
       "article": "src/content/docs/pax/region-pages-quick-guide.md",

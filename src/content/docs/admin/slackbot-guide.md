@@ -356,6 +356,14 @@ Where enabled, reporting can be Enabled or Disabled, with a reporting channel an
 An achievement definition includes name, description, image URL, award mode, period, metric, threshold, and inclusion/exclusion filters for categories, event types, and event tags. The threshold is the minimum value to earn it. Review the combination rather than assuming its title fully defines eligibility. The manual-award screen selects an achievement, PAX, and achievement date.
 
 
+## Turn off one AO’s monthly summary
+
+In **Edit AO**, under **Monthly Summary**, select **Do not post the monthly summary to this AO's channel** to opt that AO out. This is separate from its Q lineup settings; disabling a monthly summary does not itself turn off Q lineups.
+
+## Understand the Gloom Misery Index
+
+When the displayed feels-like temperature is below 32°F, the Gloom Misery Index adds the degrees below freezing to the PAX count: `(32 − feels-like °F) + PAX count`. For example, 19°F feels-like and 8 PAX gives `13 + 8 = 21`. The calculation uses the whole-degree temperature shown on the backblast; it is not displayed at or above freezing.
+
 ## Source notes
 
 This reference was checked against Nation application source revision `b6564da4`. The settings menu and blast/email/welcome form definitions are in `apps/slackbot/utilities/slack/forms.py`; access checks and initial values are in `apps/slackbot/features/config.py`; calendar configuration is in `apps/slackbot/features/calendar/config.py`. The revision describes inspected source, not a verified production deployment.

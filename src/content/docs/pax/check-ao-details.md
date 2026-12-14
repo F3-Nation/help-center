@@ -24,3 +24,11 @@ The best workout listing gets a new guy to the flag—not just the right parking
 *Compare the start time, address, and parking notes before heading to the flag.*
 
 For one-time cancellations or location changes, communicate directly with your region and confirm what visitors can see. Do not assume every public listing has updated just because one Slack view changed.
+
+## Read workout details on the updated Map
+
+Prefer a lighter view? Open **Settings**, then choose **Light** under **Theme**. **Dark** and **System** are also available.
+
+On desktop, workout details open in the left panel. Use **Nearby workouts** to return to the list. Nearby entries summarize each AO’s meeting days and usual start time, with a separate line for exceptions. Read text tags for closed or changed dates as well as the pin color; zooming in can reveal day labels on pins.
+
+Use **Get directions** for the meeting location. **Add to calendar** downloads a calendar file: selecting a specific workout date adds that date at its own time and place, while the recurring-workout view follows its schedule and known exceptions. Check which view you selected before importing the file. Confirm later changes with the region rather than assuming an imported file stays synchronized.

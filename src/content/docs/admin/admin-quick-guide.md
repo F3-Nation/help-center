@@ -23,6 +23,12 @@ Need to update regional records? Start with the right screen, check your scope, 
 Available screens and editable records depend on role and organization. Never grant broader access just to work around a locked field.
 :::
 
+## Read-only profiles and single-date locations
+
+A read-only user profile shows an explanation at the top of the form. Read that explanation before requesting access: profile editing follows the user’s home-region scope, not simply the region whose Admin screen you opened. Locked text fields can still be selected and copied; that does not make them editable.
+
+When selecting a location for one **Event instance**, use its displayed address to distinguish locations with the same name. Confirm you are editing the individual workout date rather than moving its entire recurring schedule.
+
 ## Helpful links
 
 - [F3 Nation Admin](https://admin.f3nation.com/)
