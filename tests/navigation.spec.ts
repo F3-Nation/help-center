@@ -1,4 +1,6 @@
 import { test, expect } from '@playwright/test';
+import { readFileSync } from 'node:fs';
+const noticeFixture = JSON.parse(readFileSync(new URL('../src/data/notices.json', import.meta.url), 'utf8')).find((notice: { status: string }) => notice.status === 'active');
 
 test.beforeEach(async ({ page }) => { await page.goto('./'); });
 
@@ -130,4 +132,40 @@ test('visitor attendance is listed under Backblasts', async ({ page }) => {
   await expect(article).toBeVisible();
   await page.getByRole('button', { name: 'F3 websites', exact: true }).click();
   await expect(article).toBeHidden();
+});
+
+test('temporary notices activate and expire without a rebuild; guide remains searchable', async ({ page }) => {
+  if (!noticeFixture) { await expect(page.locator('#notices')).toBeHidden(); return; }
+  const selectedNotice = page.locator(`[data-notice-id="${noticeFixture.id}"]`);
+  await page.clock.install({ time: new Date(Date.parse(noticeFixture.startsAt) - 1000) });
+  await page.goto('./');
+  await expect(selectedNotice).toBeHidden();
+  await page.clock.runFor(1000);
+  await expect(selectedNotice).toBeVisible();
+  await selectedNotice.locator('a').click();
+  const articleLink = page.locator(`#articles a[data-reader-link][href$="/${noticeFixture.article}/"]`);
+  const articleTitle = await articleLink.innerText();
+  await expect(page.locator('#reader-title')).toHaveText(articleTitle);
+  await page.keyboard.press('Escape');
+  await page.clock.fastForward(Date.parse(noticeFixture.expiresAt) - Date.parse(noticeFixture.startsAt));
+  await expect(selectedNotice).toBeHidden();
+  await page.locator('#search').fill(articleTitle);
+  await expect(page.locator(`#articles article:visible a[data-reader-link][href$="/${noticeFixture.article}/"]`)).toBeVisible();
+});
+
+test('notice is compact on a phone and does not overflow', async ({ page }) => {
+  if (!noticeFixture) { await expect(page.locator('#notices')).toBeHidden(); return; }
+  const selectedNotice = page.locator(`[data-notice-id="${noticeFixture.id}"]`);
+  await page.clock.install({ time: new Date(Date.parse(noticeFixture.startsAt) + 1000) });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto('./');
+  await expect(selectedNotice).toBeVisible();
+  const box = await selectedNotice.boundingBox();
+  const header = await page.locator('body > header').boundingBox();
+  const hero = await page.locator('.hero').boundingBox();
+  expect(box!.y).toBeGreaterThanOrEqual(header!.y + header!.height);
+  expect(box!.y + box!.height).toBeLessThanOrEqual(hero!.y);
+  expect(box!.height).toBeLessThan(100);
+  expect(box!.x + box!.width).toBeLessThanOrEqual(390);
+  await expect(selectedNotice.locator('.notice-detail')).toBeHidden();
 });

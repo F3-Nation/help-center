@@ -101,6 +101,20 @@ A future report job must keep its per-repository last-scanned revision and scan 
 
 A watcher may report candidates only. It must not automatically edit articles or mappings, mark accuracy reviewed, commit corrections, merge, or publish. Human review remains required. Source repository access is read-only for this contribution workflow; do not change application code, comments, PRs, settings, or deployments to maintain help-center tracking.
 
+## Maintain homepage notices
+
+Use `src/data/notices.json` for short, temporary homepage notices. Keep detailed, lasting guidance in a linked article; do not copy the full article into the notice. Changes use the normal focused branch, review and PR process. Do not add a notice solely because a source scan found a candidate.
+
+Each notice needs a unique lowercase hyphenated `id`, `severity` (`action-required` or `known-issue`), short `subject`, reader-friendly `title`, one-sentence `summary`, existing browsable `article` ID without a slash prefix or extension, responsible `owner`, `reviewedAt` date, `status` (`active`, `resolved`, `withdrawn`), and explicit UTC `startsAt`/`expiresAt` timestamps such as `2026-12-14T00:00:00Z`. Start must precede expiry. Build validation rejects malformed windows, missing owners, duplicate IDs and missing article destinations.
+
+Use **Action required** when readers need to take a concrete step; use **Known issue** for awareness or a workaround. Explain who is affected without assuming technical knowledge. Verify the notice and article against current evidence; record code dependencies in the article’s source mapping. Do not infer deployment or resolution from a merged source change.
+
+The display window includes its start and excludes its expiry. Active records are included in the static page, including future notices, and the browser checks visibility at load, at the next start/expiry boundary (or within a minute), and when the tab becomes visible. This allows activation and expiry without another deployment. Visibility depends on the visitor’s device clock and JavaScript; with JavaScript unavailable notices remain hidden. This is a help-center notice area, not a guaranteed emergency-notification service.
+
+The owner should review each notice before its expiry, update `reviewedAt` only after actual review, and extend the window through a reviewed PR if still needed. Expiry means **stop featuring**, not **resolved**. Mark a confirmed resolution `resolved`, or an incorrect/retracted notice `withdrawn`, to remove promotion on the next deployment. Keep the article available and update any resolved/completed wording separately; do not automatically delete or mark it resolved. Remove old notice records when no longer useful; Git history retains their changes.
+
+Run `node --test scripts/notices.test.mjs`, the documentation checks below and `npm run test:e2e`. Inspect desktop and phone presentation, both severity labels, article links and expiry behavior. Do not publish example alerts as real incidents.
+
 ## Article templates
 
 Copy the metadata below into a new Markdown article. Replace every example value, choose an existing topic, and describe the actual review state—do not mark an unreviewed draft as verified. The title metadata supplies the page heading; start body sections at `##`.
