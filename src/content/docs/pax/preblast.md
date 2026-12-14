@@ -33,6 +33,8 @@ For a workout that is not already on the calendar, follow [the unscheduled-worko
 
 Your admin configures two different features: **Scheduled Preblasts** deliver a Q-authored message; **Automated Preblasts** can supply a basic message when a Q has not posted one. Do not assume an automatic message will be enabled in every region.
 
+When you choose **Send a day before**, a preblast written with Slack’s rich-text formatting still follows the region’s **Scheduled Preblast Time**, not **Automated Preblast Time**. Ask an admin to check the scheduled time when your written preblast has not appeared.
+
 ## Saved, but not in the channel?
 
 - Check whether you chose scheduled delivery rather than **Send now**.
