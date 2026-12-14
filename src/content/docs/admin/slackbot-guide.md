@@ -236,6 +236,8 @@ A Slack workspace admin manages Slack membership and workspace controls. A Natio
 When someone cannot see a control, identify the tool and role first. Do not grant broad administration just to make a button appear. Conditional features, regional configuration, and record scope can also explain missing options.
 
 
+For regional app roles, see [Give someone regional admin or editor access](../give-regional-access/) and [Remove someone’s regional app access](../remove-regional-access/).
+
 ## AO, location, series, or event: edit the right object
 
 | Object | Fields to review | Scope |
