@@ -684,7 +684,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-14",
-      "limitations": "Targeted source inspection of cycle rules, public listing, form field handling and save contract. Public due-list headings and controls observed on 2026-12-14; no authenticated saves, deactivation procedure or production writes tested. Source/spec permissions checked; no live permission test. No new screenshots or real records published."
+      "limitations": "Targeted source inspection of cycle rules, public listing, form field handling and save contract. Public due-list headings and controls observed on 2026-12-14; no authenticated saves, deactivation procedure or production writes tested. Source/spec permissions checked; no live permission test. No new screenshots or real records published. Public due-list capture on 2026-12-14 uses actual apps.f3nation.com UI with browser-local API response interception: three synthetic Example records, no server writes. No production record text captured in published media. Filters highlighted and checked in article layouts. Authenticated Last Annual Review field capture remains pending sign-in."
     }
   ]
 }

@@ -19,6 +19,13 @@ An active record is due when its review date is missing or earlier than the cycl
 
 The displayed deactivation date is a deadline to act on, not confirmation that deactivation has already occurred. Ask your regional leadership about records that should no longer be active.
 
+<div class="annotated-screenshot">
+<img src="/media/annual-review-due-list.png" alt="Annual-review due list with Org, Include sub-orgs and Hide inactive branches filters above three example records." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:2%;top:27%;width:96%;height:21%"></span>
+</div>
+
+*Select your organization and check both scope filters before working through the due records.*
+
 ## Record a completed location or event review
 
 1. Sign in to [F3 Admin](https://admin.f3nation.com/) using an account authorized to edit the record’s owning organization.
