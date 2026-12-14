@@ -161,6 +161,10 @@ test('notice is compact on a phone and does not overflow', async ({ page }) => {
   await page.goto('./');
   await expect(selectedNotice).toBeVisible();
   const box = await selectedNotice.boundingBox();
+  const header = await page.locator('body > header').boundingBox();
+  const hero = await page.locator('.hero').boundingBox();
+  expect(box!.y).toBeGreaterThanOrEqual(header!.y + header!.height);
+  expect(box!.y + box!.height).toBeLessThanOrEqual(hero!.y);
   expect(box!.height).toBeLessThan(100);
   expect(box!.x + box!.width).toBeLessThanOrEqual(390);
   await expect(selectedNotice.locator('.notice-detail')).toBeHidden();
