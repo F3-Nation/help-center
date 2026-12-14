@@ -165,13 +165,15 @@
           "repository": "F3-Nation/f3-nation",
           "paths": [
             "apps/map/**",
-            "apps/region-pages/**"
+            "apps/region-pages/**",
+            "apps/map/src/app/_components/map/filters-all.tsx",
+            "apps/map/src/app/_components/sidebar/sidebar.tsx"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: check ao details; mapped areas: apps/map/**, apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: check ao details; mapped areas: apps/map/**, apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted Map 7.13 follow-up at f905c9147d7b736f1d5e63302e425ca49cabd423 on 2026-12-14: filter quick picks and desktop left-panel rendering inspected. No live Map interaction or replacement image captured. Existing whole-article baseline retained."
     },
     {
       "article": "src/content/docs/pax/duplicate-profile.md",
@@ -462,13 +464,15 @@
           "repository": "F3-Nation/f3-nation",
           "paths": [
             "apps/map/**",
-            "apps/api/**"
+            "apps/api/**",
+            "apps/map/src/app/_components/map/filters-all.tsx",
+            "apps/map/src/app/_components/sidebar/sidebar.tsx"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: missing public event; mapped areas: apps/map/**, apps/api/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: missing public event; mapped areas: apps/map/**, apps/api/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted Map 7.13 follow-up at f905c9147d7b736f1d5e63302e425ca49cabd423 on 2026-12-14: filter quick picks and desktop left-panel rendering inspected. No live Map interaction or replacement image captured. Existing whole-article baseline retained."
     },
     {
       "article": "src/content/docs/troubleshooting/missing-stats.md",
@@ -660,6 +664,27 @@
       ],
       "accuracyReviewedAt": "2026-12-14",
       "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access."
+    },
+    {
+      "article": "src/content/docs/admin/annual-review.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/shared/src/app/annual-review.ts",
+            "docs/specs/last-reviewed-deactivation.md",
+            "apps/homepage/src/app/last-reviewed/**",
+            "apps/admin/src/app/_components/modal/admin-locations-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
+            "packages/api/src/router/location.ts",
+            "packages/api/src/router/event.ts"
+          ],
+          "accuracyReviewedRevision": "f905c9147d7b736f1d5e63302e425ca49cabd423"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-14",
+      "limitations": "Targeted source inspection of cycle rules, public listing, form field handling and save contract. Public due-list headings and controls observed on 2026-12-14; no authenticated saves, deactivation procedure or production writes tested. Source/spec permissions checked; no live permission test. No new screenshots or real records published."
     }
   ]
 }

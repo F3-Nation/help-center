@@ -23,6 +23,10 @@ Need to update regional records? Start with the right screen, check your scope, 
 Available screens and editable records depend on role and organization. Never grant broader access just to work around a locked field.
 :::
 
+## Annual review
+
+Use [the annual-review guide](../annual-review/) to find records due for review and record **Last Annual Review** dates on locations and events. The public due list does not require sign-in; editing records still requires the appropriate organization scope.
+
 ## Helpful links
 
 - [F3 Nation Admin](https://admin.f3nation.com/)
