@@ -23,3 +23,9 @@ Do not post service-account keys, tokens, or private PAX records in Slack or put
 A suggested future tracker feature mentioned in a discussion is not an available feature until it is released and verified. This guide does not promise a built-in challenge tracker or prescribe unverified BigQuery setup steps.
 
 For built-in re-engagement reporting instead, see [Kotter reports in the admin handbook](../slackbot-guide/#kotter-reports-who-receives-what).
+
+## Show your region’s public schedule
+
+A website maintainer can use the public Calendar Home schedule endpoint to show upcoming workouts and Qs without an API key: `GET /v1/event-instance/calendar-home-schedule`. The request requires `regionOrgId`; optional filters include `aoOrgIds`, `startDate`, `eventTypeIds`, and `openQOnly`. Ask your regional ITQ or website maintainer to confirm the region’s numeric ID and the current API contract before building the connection.
+
+Anonymous requests return only eligible active, non-private workouts under active organizations, series, and locations. They do not provide personalized attendance: `userId` is ignored without a session, and internal `meta` is not returned. This read-only schedule API does not authorize attendance writes or expose private workouts. It is separate from [the attendance request-format change](../attendance-api-migration/).

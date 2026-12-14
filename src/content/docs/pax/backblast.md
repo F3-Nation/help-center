@@ -38,6 +38,10 @@ Open the original backblast's edit action and confirm the event before saving. I
 
 A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same record, stop and ask support to check their event linkage. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
 
+## Weather on your backblast
+
+The bot captures weather for the workout and can display it on the backblast, including a below-freezing Gloom Misery Index. Missing weather is not a reason to submit a duplicate backblast. Your region controls display through [the admin weather setting](../../admin/slackbot-guide/#weather).
+
 ## Reference
 
 - [F3 Nation Slack App SOP — Submitting a Backblast](https://docs.google.com/document/d/1e7tmuY3irKDt9oy1URQVcxPwxyet1ZY_bVZhGvhESEw/edit)

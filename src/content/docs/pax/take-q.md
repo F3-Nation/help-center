@@ -36,6 +36,14 @@ Ready to lead? Find an open spot on the calendar, check the details, and put you
 A slot disappearing from the open-slot list is expected after you claim it.
 :::
 
+## HC and Q assignments are different
+
+If you are already the Q or a Co-Q, **Un-HC** does not remove that assignment. Ask an authorized event editor to change the leader assignment if you can no longer lead; do not assume removing an HC makes the Q slot available.
+
+## If someone else takes the Q first
+
+Another PAX may claim an open slot while you are viewing it. If signup reports that the Q is already taken, reopen the event to check its current assignment; do not assume your signup succeeded or keep retrying the old button. Coordinate with the assigned Q if you want to help.
+
 ## Helpful links
 
 - [F3 Nation Slack App SOP and manual](https://docs.google.com/document/d/16QqF8N9D2jSPk-GuJMlwz0kKqtV3cde8siWqWMB21aY/edit)

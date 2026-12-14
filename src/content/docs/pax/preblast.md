@@ -33,6 +33,8 @@ For a workout that is not already on the calendar, follow [the unscheduled-worko
 
 Your admin configures two different features: **Scheduled Preblasts** deliver a Q-authored message; **Automated Preblasts** can supply a basic message when a Q has not posted one. Do not assume an automatic message will be enabled in every region.
 
+When you choose **Send a day before**, a preblast written with Slack’s rich-text formatting still follows the region’s **Scheduled Preblast Time**, not **Automated Preblast Time**. Ask an admin to check the scheduled time when your written preblast has not appeared.
+
 ## Saved, but not in the channel?
 
 - Check whether you chose scheduled delivery rather than **Send now**.
@@ -45,6 +47,21 @@ When asking for help, include the AO, workout date, chosen send option, expected
 ## Next up
 
 After the workout, [submit its backblast](/pax/backblast/) from the original preblast or the post-Q reminder.
+
+## Write a preblast for a Q in another region
+
+From your own regional Slack, open the other region’s event in `/f3-calendar` and choose **Edit Preblast**. You must be its planned Q or Co-Q, with a linked Nation identity; the event must remain eligible, public, active, and open. You can also use `/preblast` to select an upcoming eligible Q in another region when no preblast has been posted yet.
+
+The message is posted through the event region’s bot and channel, not your home workspace. Check the result: saving can succeed even when posting fails, and a host with no Slack destination can save without posting. Schedule delivery only when the form offers it.
+
+If you can no longer lead, open that preblast form and choose **Take myself off Q**. This removes your own assignment; it is not **Un-HC** and does not remove another leader’s assignment. Coordinate with the host region about a replacement. Eligibility is checked again when you submit.
+
+<div class="annotated-screenshot">
+<img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor excerpt showing Take myself off Q above the example preblast text." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:47%;width:47%;height:10%"></span>
+</div>
+
+*Use Take myself off Q to leave your own assignment.*
 
 ## Reference
 
