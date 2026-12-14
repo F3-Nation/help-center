@@ -27,7 +27,22 @@ Available screens and editable records depend on role and organization. Never gr
 
 A read-only user profile shows an explanation at the top of the form. Read that explanation before requesting access: profile editing follows the user’s home-region scope, not simply the region whose Admin screen you opened. Locked text fields can still be selected and copied; that does not make them editable.
 
+<div class="annotated-screenshot">
+<img src="/media/admin-readonly-profile.png" alt="View User form with a read-only profile explanation and example name fields." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:23%;width:94%;height:23%"></span>
+<span aria-hidden="true" class="screenshot-highlight" style="left:51%;top:51%;width:44%;height:21%"></span>
+</div>
+
+*Read the access explanation first. Locked text fields can still be selected and copied.*
+
 When selecting a location for one **Event instance**, use its displayed address to distinguish locations with the same name. Confirm you are editing the individual workout date rather than moving its entire recurring schedule.
+
+<div class="annotated-screenshot">
+<img src="/media/admin-location-address-picker.png" alt="Location picker excerpt showing two Example Park choices with different example street addresses." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:2%;top:33%;width:96%;height:64%"></span>
+</div>
+
+*Use the address to distinguish locations with the same name.*
 
 ## Helpful links
 
