@@ -37,6 +37,7 @@ Names link to profiles in **F3 Nation Slack** where available. You must be a mem
 | Nation ITQ | [Moneyball](https://f3nation.slack.com/team/U026EQM73CK) |
 | Nation IT Weasel Shaker | [Tackle](https://f3nation.slack.com/team/U03AD5RM9U5) |
 | Nation IT CodeQ | [Crash](https://f3nation.slack.com/team/U09726PV9D1) |
+| Nation IT Clown | Chubbs |
 
 ### Subject-matter experts
 
