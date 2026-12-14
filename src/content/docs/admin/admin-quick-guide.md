@@ -48,6 +48,18 @@ When selecting a location for one **Event instance**, use its displayed address 
 
 Use [the annual-review guide](../annual-review/) to find records due for review and record **Last Annual Review** dates on locations and events. The public due list does not require sign-in; editing records still requires the appropriate organization scope.
 
+## Keep the place and the workout distinct
+
+An **AO** is the workout organization, a **Location** is the physical meeting place, and an **Event** describes the workout. Before adding records, check whether the AO or location already exists. Another meeting day does not necessarily mean another physical venue.
+
+Use the location’s **Description** for arrival instructions: the entrance, parking area, and exact meeting point. For example: “Meet at the east entrance, beside the playing field.” Check the coordinates as well as the street address; a campus address alone may lead visitors to the wrong entrance.
+
+Keep workout expectations in the event information: the activity and equipment a visitor should bring. Write for someone new to F3, without unexplained local shorthand. Keep times in the schedule fields rather than repeating them in notes that can become outdated.
+
+For a one-date move, use **Event instances**, not a change to the whole recurring workout. For a different regular weekday, follow [Change a recurring workout’s weekday](../change-workout-weekday/). Do not assume changing an AO’s region safely transfers every associated event and location; confirm the affected records and organization scope before planning a move.
+
+Application access is separate from leadership titles. See [Give someone regional admin or editor access](../give-regional-access/) rather than following an older Map access screen.
+
 ## Helpful links
 
 - [F3 Nation Admin](https://admin.f3nation.com/)
