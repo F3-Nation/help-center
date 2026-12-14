@@ -91,13 +91,16 @@
           "paths": [
             "src/content/docs/contributing.md",
             "AGENTS.md",
-            "README.md"
+            "README.md",
+            "src/components/Notices.astro",
+            "src/lib/notices.mjs",
+            "src/data/notices.json"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review."
+      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review. Homepage notice maintenance instructions added with expiry semantics; independent implementation review completed with no remaining actionable findings; no application-wide accuracy baseline advanced."
     },
     {
       "article": "src/content/docs/overview.md",
@@ -597,6 +600,22 @@
       ],
       "accuracyReviewedAt": "2026-12-13",
       "limitations": "Read-only source inspection of fixed invitation email, configurable welcome DM form/save and team-join delivery. No authenticated UI, live email/Slack delivery or deployed-revision verification. Related links retain their own review scope."
+    },
+    {
+      "article": "src/content/docs/admin/attendance-api-migration.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/api/src/router/attendance.ts",
+            "docs/adr/0007-attendance-type-as-a-column.md"
+          ],
+          "accuracyReviewedRevision": "f905c9147d7b736f1d5e63302e425ca49cabd423"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-14",
+      "limitations": "Local draft. Source router confirms new request and response fields and explicit legacy-field rejection. Historical ADR describes staged compatibility, not proof of current compatibility. Owner notification and announcement screenshots supplied; announcement reports staging availability and planned production rollout, but current deployed contract and rollout timing are not confirmed. No API calls, credentials or production writes used."
     }
   ]
 }

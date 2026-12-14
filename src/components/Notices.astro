@@ -1,0 +1,37 @@
+---
+import records from '../data/notices.json';
+import { validateNotices } from '../lib/notices.mjs';
+const { articleIds, base = '' } = Astro.props;
+const notices = validateNotices(records, articleIds).filter(n=>n.status==='active').sort((a,b)=>Number(b.severity==='action-required')-Number(a.severity==='action-required'));
+---
+<section id="notices" aria-label="Important notices" hidden>
+{notices.map(n=><div class:list={['notice',n.severity]} data-notice data-notice-id={n.id} data-starts-at={n.startsAt} data-expires-at={n.expiresAt} data-status={n.status} hidden>
+<span class="notice-label">{n.severity==='action-required'?'Action required':'Known issue'} · {n.subject}</span>
+<a data-reader-link href={`${base}/${n.article}/`}>{n.title} <span aria-hidden="true">→</span></a>
+<span class="notice-detail">{n.summary}</span>
+<small>Updated <time datetime={n.reviewedAt}>{n.reviewedAt}</time></small>
+</div>)}
+</section>
+<style>
+#notices{margin-bottom:16px}#notices[hidden],.notice[hidden]{display:none}.notice{display:flex;align-items:center;flex-wrap:wrap;gap:5px 14px;padding:10px 12px;border:1px solid #e6b6b6;border-left:3px solid #b62330;border-radius:6px;background:#fff7f7;color:#252525}.notice+.notice{margin-top:8px}.notice-label{font-size:11px;letter-spacing:.06em;font-weight:800;color:#a71927;text-transform:uppercase}.notice a{font-size:15px;font-weight:700;color:#a71927;line-height:1.35}.notice-detail{font-size:13px;color:#555}.notice small{font-size:10px;color:#666;margin-left:auto}.known-issue{border-color:#e6d4a5;border-left-color:#b78017;background:#fffbf1}.known-issue .notice-label,.known-issue a{color:#79520a}@media(max-width:600px){#notices{margin-bottom:12px}.notice{display:grid;grid-template-columns:1fr;gap:3px;padding:8px 10px}.notice-label{font-size:10px}.notice a{font-size:14px}.notice-detail,.notice small{display:none}}
+</style>
+<script>
+import { isNoticeActive } from '../lib/notices.mjs';
+const container=document.querySelector<HTMLElement>('#notices')!;
+const items=[...container.querySelectorAll<HTMLElement>('[data-notice]')];
+let timer: ReturnType<typeof setTimeout>;
+function updateNotices(){
+ clearTimeout(timer);
+ const now=Date.now();let next=now+60000;
+ for(const el of items){
+  const notice={status:el.dataset.status,startsAt:el.dataset.startsAt,expiresAt:el.dataset.expiresAt};
+  el.hidden=!isNoticeActive(notice,now);
+  for(const value of [notice.startsAt,notice.expiresAt]){const time=Date.parse(value!);if(time>now)next=Math.min(next,time);}
+ }
+ container.hidden=items.every(el=>el.hidden);
+ timer=setTimeout(updateNotices,Math.max(1,next-now));
+}
+updateNotices();
+document.addEventListener('visibilitychange',updateNotices);
+window.addEventListener('pageshow',updateNotices);
+</script>
