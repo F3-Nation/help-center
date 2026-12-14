@@ -1,0 +1,9 @@
+---
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+<a class="brand site-brand" href={`${base}/`} aria-label="F3 Tech Help home"><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="56" height="56"/><span>TECH HELP</span></a>
+<style>
+.site-brand{display:inline-flex;align-items:center;gap:16px;color:white;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:1rem;font-weight:800;letter-spacing:.09em;white-space:nowrap}
+.site-brand img{width:56px;height:56px;filter:invert(1)}
+@media(max-width:700px){.site-brand{gap:12px;font-size:.85rem}.site-brand img{width:44px;height:44px}}
+</style>
