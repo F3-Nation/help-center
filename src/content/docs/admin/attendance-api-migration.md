@@ -1,16 +1,16 @@
 ---
-title: "Does your website show F3 attendance? Check this upcoming change"
+title: "Does your website show F3 attendance? The API change is live"
 description: "Find out whether your website or custom tool needs an update, and what to share with its maintainer."
 audience: "Website and integration owners"
-reviewStatus: "Local draft; source and supplied announcement reviewed; production rollout timing unconfirmed"
+reviewStatus: "Local draft; source and supplied announcement reviewed; production rollout confirmed by maintainer on 2026-12-14"
 topic: "Regional administration"
 ---
 
-If your website or custom tool gets attendance information directly from F3 Nation, an upcoming change may require an update. **Share this guide with the person who built or maintains that connection.** You do not need to understand the code examples yourself.
+If your website or custom tool gets attendance information directly from F3 Nation, the attendance API change is now live and may require an update. **Share this guide with the person who built or maintains that connection.** You do not need to understand the code examples yourself.
 
 This does not mean every regional website needs changing. The notice concerns custom connections that use the affected attendance API—the service applications use to exchange information with F3 Nation.
 
-The supplied announcement says the change is available for testing on staging and planned for production. Confirm the rollout timing with the Nation API maintainers before switching your live website.
+The attendance API change is now live in production. If your integration still uses the old request or response format, ask its maintainer to check and update it.
 
 ## What website owners should do
 
@@ -57,9 +57,9 @@ For event-instance attendance reads, consume the record’s single `attendanceTy
 
 ## Verify before switching
 
-1. Confirm rollout timing and the supported contract with the Nation API maintainers.
+1. Confirm your integration uses the supported contract described above; ask the Nation API maintainers if anything is unclear.
 2. Test your integration in an authorized nonproduction environment for PAX, Q and Co-Q records, planned and actual attendance, and response parsing.
 3. Check how your application handles validation failures. Do not blindly retry a rejected legacy request or remove its type field just to make it succeed: that could record `pax` instead of the intended leader role.
-4. Coordinate deployment with the API change and monitor errors afterward. Do not create test attendance in production.
+4. Deploy any needed integration update and monitor errors afterward. Do not create test attendance in production.
 
 If you need help, provide the endpoint, error/status, approximate time and a redacted request example to the API maintainers. Never share your API key, authorization header or personal attendance data in public posts. Replacing an API key does not fix an incompatible request body.
