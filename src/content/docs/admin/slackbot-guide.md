@@ -360,6 +360,13 @@ An achievement definition includes name, description, image URL, award mode, per
 
 In **Edit AO**, under **Monthly Summary**, select **Do not post the monthly summary to this AO's channel** to opt that AO out. This is separate from its Q lineup settings; disabling a monthly summary does not itself turn off Q lineups.
 
+<div class="annotated-screenshot">
+<img src="/media/ao-monthly-summary.png" alt="Monthly Summary setting in Edit AO with Do not post the monthly summary to this AO's channel selected." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:32%;width:94%;height:26%"></span>
+</div>
+
+*Select this checkbox to stop the monthly summary in this AO’s channel.*
+
 ## Understand the Gloom Misery Index
 
 When the displayed feels-like temperature is below 32°F, the Gloom Misery Index adds the degrees below freezing to the PAX count: `(32 − feels-like °F) + PAX count`. For example, 19°F feels-like and 8 PAX gives `13 + 8 = 21`. The calculation uses the whole-degree temperature shown on the backblast; it is not displayed at or above freezing.

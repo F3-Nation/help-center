@@ -32,3 +32,18 @@ Prefer a lighter view? Open **Settings**, then choose **Light** under **Theme**.
 On desktop, workout details open in the left panel. Use **Nearby workouts** to return to the list. Nearby entries summarize each AO’s meeting days and usual start time, with a separate line for exceptions. Read text tags for closed or changed dates as well as the pin color; zooming in can reveal day labels on pins.
 
 Use **Get directions** for the meeting location. **Add to calendar** downloads a calendar file: selecting a specific workout date adds that date at its own time and place, while the recurring-workout view follows its schedule and known exceptions. Check which view you selected before importing the file. Confirm later changes with the region rather than assuming an imported file stays synchronized.
+
+<div class="annotated-screenshot">
+<img src="/media/map-filter-controls.png" alt="F3 Map filter controls with Today, Tomorrow, This weekend, day, time, and workout-type choices." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:2%;width:94%;height:13%"></span>
+</div>
+
+*Open Filters to find the quick picks, including This weekend.*
+
+<div class="annotated-screenshot">
+<img src="/media/map-workout-details.png" alt="Workout details panel with Nearby workouts, an example meeting address, Get directions, and the calendar-download icon." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:1%;width:51%;height:4%"></span>
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:34.5%;width:82%;height:7%"></span>
+</div>
+
+*Use Nearby workouts to return to the list, or Get directions and the calendar icon to plan your visit.*
