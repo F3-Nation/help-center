@@ -25,7 +25,21 @@ The December 2026 calendar update added saved filters and events from other regi
 
 ## Find nearby special events
 
+For the calendar-channel view, open **Calendar Images** from `/f3-calendar`, then choose **Nearby Special Events**. This list includes special events in your own region as well as eligible events from other regions. Adjust its distance and sort controls to explore the list.
+
+<div class="annotated-screenshot">
+<img src="/media/nearby-special-events.png" alt="Nearby Special Events with Max distance set to 50 miles, Sort by Distance, and an empty-results message." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:20%;width:94%;height:20%"></span>
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:42%;width:94%;height:20%"></span>
+</div>
+
+*Adjust Max distance and Sort by to explore special events. If no events match, try a larger distance.*
+
+You can also find special events in the interactive calendar:
+
 With filters expanded, add **Nearby regions** or search under **Other regions**. Under **Other options**, select **Special events only** if you want that narrower list. Save the view if it will be useful again.
+
+## Edit a preblast for another region
 
 From your home Slack calendar, open the event menu and choose **Edit Preblast**. This is available when your linked F3 identity is the event’s planned Q or Co-Q and the event is public (neither it nor its series is private), active, and not closed. Its region and any associated AO must also be active. Eligibility is checked again when you submit, so changed visibility or Q assignments can prevent saving.
 

@@ -124,6 +124,20 @@ If a scheduled task appears stuck, gather the region, setting, saved value, affe
 - **Region Q Lineup Day / Time:** choose the weekly sending day and time; the form labels the time CST.
 - **Post Calendar Image:** enable or disable generated calendar image posting. Check its channel separately from lineup and blast destinations.
 
+### Repost changed calendar images
+
+In **General Calendar Settings**, **Repost Calendar Image on Changes** applies only when **Post Calendar Image** is **Yes**. Choose **Yes** to post a changed calendar as a new message, at most once an hour. The bot removes the previous calendar post; this is not a promise that every change appears immediately. **No (default)** updates the image in the existing post.
+
+Check the calendar posting channel separately from Q lineup and preblast destinations. This setting changes how calendar messages are posted, not how attendance is recorded.
+
+<div class="annotated-screenshot">
+<img src="/media/calendar-image-repost-settings.png" alt="Calendar posting options with Post Calendar Image enabled and Repost Calendar Image on Changes set to No (default)." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:9.5%;width:93%;height:11%"></span>
+<span aria-hidden="true" class="screenshot-highlight" style="left:3%;top:23.5%;width:93%;height:21%"></span>
+</div>
+
+*Enable calendar image posting, then choose whether changed images update the original post or appear as a new message.*
+
 ### Per-AO lineup options
 
 When the region’s **Send Q Lineups** is **Yes** and **How should they be sent?** is **One Per AO**, **Weeks in each AO lineup** chooses **1 Week** or **2 Weeks**, starting next Monday. **Only post AO lineups with an open Q slot** skips an AO’s entire lineup when every event in that period already has a Q or is closed; it does not filter the message down to open slots. These options do not apply to the combined regional lineup.
@@ -370,6 +384,10 @@ In **Edit AO**, under **Monthly Summary**, select **Do not post the monthly summ
 ## Understand the Gloom Misery Index
 
 When the displayed feels-like temperature is below 32°F, the Gloom Misery Index adds the degrees below freezing to the PAX count: `(32 − feels-like °F) + PAX count`. For example, 19°F feels-like and 8 PAX gives `13 + 8 = 21`. The calculation uses the whole-degree temperature shown on the backblast; it is not displayed at or above freezing.
+
+## Closed workouts and missing backblasts
+
+**Missing Backblasts** excludes closed workouts. If a workout is closed after you opened the list, its **Notify Q** action skips the reminder and refreshes the list with a notice. Do not reopen a legitimately closed workout just to make it appear in the report.
 
 ## Source notes
 
