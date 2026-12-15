@@ -1,5 +1,5 @@
 ---
-title: "Close or reopen one workout date"
+title: "Close or Reopen an AO Event"
 description: "Cancel one scheduled workout in Slack, explain the closure publicly, and check what changes."
 audience: "Admin required"
 reviewStatus: "Source-reviewed draft; Slack Builder capture; live closure not tested"
