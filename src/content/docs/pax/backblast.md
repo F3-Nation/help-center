@@ -41,7 +41,7 @@ A Slack message's posting date is not necessarily the workout date. If two posts
 
 ## Weather on your backblast
 
-The bot captures weather for the workout and can display it on the backblast, including a below-freezing Gloom Misery Index. Missing weather is not a reason to submit a duplicate backblast. Your region controls display through [the admin weather setting](../../admin/slackbot-guide/#weather).
+The bot captures weather for the workout and can display it on the backblast, including a below-freezing Gloom Misery Index. Your region controls display through [the admin weather setting](../../admin/slackbot-guide/#weather).
 
 ## Reference
 
