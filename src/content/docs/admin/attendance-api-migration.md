@@ -1,5 +1,5 @@
 ---
-title: "Does your website show F3 attendance? The API change is live"
+title: "Does your region’s website show attendance and related data? Check here for important updates to the attendance API endpoint."
 description: "Find out whether your website or custom tool needs an update, and what to share with its maintainer."
 audience: "Website and integration owners"
 reviewStatus: "Local draft; source and supplied announcement reviewed; production rollout confirmed by maintainer on 2026-12-14"
