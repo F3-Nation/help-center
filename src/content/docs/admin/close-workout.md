@@ -28,7 +28,7 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 *Find the date and AO, open the workout’s three-dot menu, and choose Close Event.*
 
-4. Enter a useful **Reason for Closing**. The field is optional. Use a short explanation suitable for the public Map. For example: “Icy conditions.” Leave out personal or private information.
+4. Enter a reason for closing the event. Information in this field will be shown publicly on the F3 Nation Map.
 5. Select **Close Event** to submit. **Cancel** leaves the form without submitting the closure.
 6. Check the refreshed calendar for **Closed** on the intended date.
 7. It's a good idea to communicate the closure using the Slack App (or other app) in the AO channel.
