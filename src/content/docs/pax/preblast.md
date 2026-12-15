@@ -6,11 +6,11 @@ reviewStatus: "Current Slack App SOP reviewed 2026-12-06; authenticated flow not
 topic: "Calendars and Qs"
 ---
 
-You've got the Q. Give the PAX a heads-up about what to bring and where to meet.
+Write a preblast to tell PAX where to meet, what to bring, and what you have planned.
 
 ## Start with the right workout
 
-1. Open `/f3-calendar`, find the intended AO and date, and [take the Q](/pax/take-q/) if you have not already.
+1. In any channel in your region’s Slack workspace, type `/f3-calendar` and press **Send**. Find the AO and date, and [take the Q](../take-q/) if needed.
 2. Open the event's **More** or **…** menu and choose **Edit Preblast**.
 3. Confirm the date, time, location, and Q. Add a title and the plan: gear, parking, meeting spot, and anything PAX need to know before they arrive.
 4. Choose **Send now** to publish immediately, or **Send a day before the event** to schedule it for your region's configured **Scheduled Preblast Time**.
@@ -27,19 +27,19 @@ Keep private information out of the Moleskine; preblast content may appear publi
 
 For a workout that is not already on the calendar, follow [the unscheduled-workout guide](../track-preruns/).
 
-## Scheduled is not the same as an unscheduled draft
+## Choose when to send
 
-**Send a day before** schedules delivery—it does not keep the preblast private indefinitely. If you only need to add a VQ tag, ask an authorized helper to edit the single event's tag through calendar settings rather than changing the preblast's delivery options.
+- **Send now:** posts the preblast immediately.
+- **Send a day before the event:** schedules your message for the region’s **Scheduled Preblast Time**, including messages with rich-text formatting. It is not an unscheduled draft.
+- **Automated Preblasts:** a separate regional setting that can send a basic message when the Q has not posted one.
 
-Your admin configures two different features: **Scheduled Preblasts** deliver a Q-authored message; **Automated Preblasts** can supply a basic message when a Q has not posted one. Do not assume an automatic message will be enabled in every region.
-
-When you choose **Send a day before**, a preblast written with Slack’s rich-text formatting still follows the region’s **Scheduled Preblast Time**, not **Automated Preblast Time**. Ask an admin to check the scheduled time when your written preblast has not appeared.
+To change only an event tag, such as VQ, ask your Regional ITQ for help with [single-event settings](../../admin/manage-single-events/).
 
 ## Saved, but not in the channel?
 
 - Check whether you chose scheduled delivery rather than **Send now**.
-- Ask an admin to confirm the configured delivery time and destination. Posts may go to the AO's channel or a shared regional channel.
-- If neither preblasts nor backblasts appear, ask the admin to check the AO's channel association and **Backblast & Preblast Settings**.
+- Ask your Regional ITQ to check the delivery time and destination. Posts may go to the AO's channel or a shared regional channel.
+- If neither preblasts nor backblasts appear, ask your Regional ITQ to check the AO's channel association and **Backblast & Preblast Settings**.
 - If a saved time or location looks wrong, reopen the event and verify what actually saved. Report the affected event and the expected value; do not create another series to force an update.
 
 When asking for help, include the AO, workout date, chosen send option, expected channel, and when you checked. Share screenshots without private profile details.
@@ -50,11 +50,26 @@ After the workout, [submit its backblast](/pax/backblast/) from the original pre
 
 ## Write a preblast for a Q in another region
 
-From your own regional Slack, open the other region’s event in `/f3-calendar` and choose **Edit Preblast**. You must be its planned Q or Co-Q, with a linked Nation identity; the event must remain eligible, public, active, and open. You can also use `/preblast` to select an upcoming eligible Q in another region when no preblast has been posted yet.
+Before editing from your home region’s Slack:
 
-The message is posted through the event region’s bot and channel, not your home workspace. Check the result: saving can succeed even when posting fails, and a host with no Slack destination can save without posting. Schedule delivery only when the form offers it.
+- You must be the planned Q or Co-Q with a linked Nation identity.
+- The workout must be active and open; neither it nor its series can be private.
+- The host region and any associated AO must be active.
 
-If you can no longer lead, open that preblast form and choose **Take myself off Q**. This removes your own assignment; it is not **Un-HC** and does not remove another leader’s assignment. Coordinate with the host region about a replacement. Eligibility is checked again when you submit.
+Access is checked again when you save. The host’s **Take Q from other regions’ calendars** setting controls signup, not preblast edits by existing Qs.
+
+1. Open `/f3-calendar`, select the other region, and find the workout.
+2. Open its **…** menu and select **Edit Preblast**.
+3. Write or edit the plan, choose a delivery option when offered, and save.
+4. Check the host region’s channel after sending, or when scheduled delivery is due.
+
+You can also use `/preblast` to select an eligible upcoming Q in another region if no preblast has been posted yet.
+
+The message goes to the host region’s Slack, not your home workspace. Saving and posting are separate: the edit can save even if delivery fails or the host has no Slack destination.
+
+If you can no longer lead, select **Take myself off Q** in that form. It removes only your assignment. Coordinate with the host region about a replacement.
+
+Remote preblast access does not grant backblast access. You may still need to join the host region’s Slack to submit the backblast.
 
 <div class="annotated-screenshot">
 <img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor excerpt showing Take myself off Q above the example preblast text." />
@@ -66,3 +81,5 @@ If you can no longer lead, open that preblast form and choose **Take myself off 
 ## Reference
 
 - [F3 Nation Slack App SOP — Posting a Preblast and Backblast & Preblast Settings](https://docs.google.com/document/d/1e7tmuY3irKDt9oy1URQVcxPwxyet1ZY_bVZhGvhESEw/edit)
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).

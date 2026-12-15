@@ -6,11 +6,11 @@ reviewStatus: "Current Slack App SOP reviewed 2026-12-06; authenticated flow not
 topic: "Backblasts"
 ---
 
-The workout is done. Now capture who posted and what went down—without creating a duplicate event.
+Record who attended and what happened using the workout’s existing event.
 
 ## Get started
 
-1. Use Fill Backblast on the event's original preblast or the bot's post-Q reminder. You can also use `/backblast` and select your past Q.
+1. Select **Fill Backblast** on the original preblast or post-Q reminder. Or type `/backblast` in your region’s Slack workspace, press **Send**, and select your past Q.
 2. Confirm the event, date, AO, Q, and any co-Qs.
 3. Review attendance: remove no-shows and add walk-ups, Downrange PAX, and FNGs.
 4. Add the title, group photo if appropriate, and Moleskine.
@@ -24,7 +24,7 @@ The workout is done. Now capture who posted and what went down—without creatin
 
 *Form excerpt illustration: review attendance, then choose Send now or Save and send later.*
 
-## Keep your work—and the right record
+## Save a draft and review attendance
 
 Writing a long recap on your phone? Save a draft before switching apps or locking the screen. You can also write the narrative in your notes app and paste it into the form.
 
@@ -34,9 +34,9 @@ Keep private COT details out of the Moleskine: that text can appear publicly in 
 
 ## Need to correct something?
 
-Open the original backblast's edit action and confirm the event before saving. If editing is locked, ask your regional admin. For an older event, move the calendar search start date backward. Date and event-tag corrections may require an authorized helper to use **Settings → Manage Schedules & Events → Manage Single Events** instead of the backblast form.
+Open the original backblast's edit action and confirm the event before saving. If editing is locked, ask your Regional ITQ. For an older event, move the calendar search start date backward. For date or event-tag corrections, ask your Regional ITQ for help with [single-event settings](../../admin/manage-single-events/).
 
-A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same record, stop and ask support to check their event linkage. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
+A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same workout, ask your Regional ITQ to check the linked event. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
 
 ## Weather on your backblast
 
@@ -45,3 +45,5 @@ The bot captures weather for the workout and can display it on the backblast, in
 ## Reference
 
 - [F3 Nation Slack App SOP — Submitting a Backblast](https://docs.google.com/document/d/1e7tmuY3irKDt9oy1URQVcxPwxyet1ZY_bVZhGvhESEw/edit)
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
