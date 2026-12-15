@@ -3,6 +3,7 @@ import externalLinks from './scripts/external-links.mjs';
 import starlight from '@astrojs/starlight';
 export default defineConfig({
   site: 'https://help.f3nation.com',
+  redirects: { '/admin/change-workout-weekday/': '/admin/edit-recurring-event/' },
   markdown: { rehypePlugins: [externalLinks] },
   integrations: [starlight({
     title: 'F3 Tech Help',

@@ -56,7 +56,7 @@ Use the location’s **Description** for arrival instructions: the entrance, par
 
 Keep workout expectations in the event information: the activity and equipment a visitor should bring. Write for someone new to F3, without unexplained local shorthand. Keep times in the schedule fields rather than repeating them in notes that can become outdated.
 
-For a one-date move, use **Event instances**, not a change to the whole recurring workout. For a different regular weekday, follow [Change a recurring workout’s weekday](../change-workout-weekday/). Do not assume changing an AO’s region safely transfers every associated event and location; confirm the affected records and organization scope before planning a move.
+For a one-date move, use **Event instances**, not a change to the whole recurring workout. For a different regular weekday, follow [Change a recurring workout’s weekday](../edit-recurring-event/). Do not assume changing an AO’s region safely transfers every associated event and location; confirm the affected records and organization scope before planning a move.
 
 Application access is separate from leadership titles. See [Give someone regional admin or editor access](../give-regional-access/) rather than following an older Map access screen.
 

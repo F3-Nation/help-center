@@ -122,6 +122,6 @@ For a repeating workout, use [Create a recurring AO event](../create-recurring-e
 
 To create a repeating workout, use [Create a recurring AO event](../create-recurring-event/).
 
-For changes to the regular time, location, weekday, or other recurring settings, use [Edit a recurring AO event](../change-workout-weekday/).
+For changes to the regular time, location, weekday, or other recurring settings, use [Edit a recurring AO event](../edit-recurring-event/).
 
 Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

@@ -568,7 +568,7 @@
       "limitations": "Substantive source review of automatic member creation/linking, email prerequisites, missing-home-region precedence and existing-region preservation, and differences from /fng; independently reviewed against the same pinned source. Hourly scheduling is not a completion deadline. No production deployment, job health, live Slack onboarding or email delivery verified. Linked articles retain their own separate review coverage."
     },
     {
-      "article": "src/content/docs/admin/change-workout-weekday.md",
+      "article": "src/content/docs/admin/edit-recurring-event.md",
       "status": "provisional",
       "sources": [
         {
@@ -589,7 +589,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-12",
-      "limitations": "Read-only source review traced weekday controls, editor scope, Slack edit exclusions and future-instance recreation. No authenticated production save or schedule change performed; deployed UI, sign-in and downstream refresh were not re-tested. Historical UI evidence predates this review. Record upcoming Q assignments before changing the schedule. Expanded 2026-12-15 UTC into recurring-event guide, preserving URL and weekday subsection. Targeted source review at 4a710665211445dc2cf63085eabfcdce6cff6e5b: admin-workouts-modal, Slack series editor, config permission gate and API cascade-service structural fields. No live edit or save. Prior baseline retained."
+      "limitations": "Read-only source review traced weekday controls, editor scope, Slack edit exclusions and future-instance recreation. No authenticated production save or schedule change performed; deployed UI, sign-in and downstream refresh were not re-tested. Historical UI evidence predates this review. Record upcoming Q assignments before changing the schedule. Expanded 2026-12-15 UTC into recurring-event guide, preserving URL and weekday subsection. Targeted source review at 4a710665211445dc2cf63085eabfcdce6cff6e5b: admin-workouts-modal, Slack series editor, config permission gate and API cascade-service structural fields. No live edit or save. Prior baseline retained. Renamed 2026-12-15 with a redirect from the former weekday URL. Reused schedule/save field captures from the creation guide; no new live edit or save verification and no accuracy baseline advance. Reused existing Builder settings entry and calendar-menu screenshots for the Slack editing route; highlights identify Manage Schedules & Events and Edit or Deactivate Series. No creation-form screenshot is presented as an existing-series editor."
     },
     {
       "article": "src/content/docs/pax/downrange-slack-invite.md",

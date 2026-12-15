@@ -77,6 +77,6 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 ## Use this process for one-off closures
 
-Close or reopen an individual event when a change applies to just one date. To change a series of events—for example, its regular time, location, or weekday—use [Edit a recurring AO event](../change-workout-weekday/).
+Close or reopen an individual event when a change applies to just one date. To change a series of events—for example, its regular time, location, or weekday—use [Edit a recurring AO event](../edit-recurring-event/).
 
 Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
