@@ -3,6 +3,7 @@ title: Contributing to the help center
 description: How to propose, write, verify, and maintain useful F3 technology guidance.
 audience: Contributors
 reviewStatus: Contributor workflow; changes require maintainer review
+apps: []
 ---
 
 ## Quick start
@@ -85,6 +86,29 @@ rg '^topic:' src/content/docs
 
 Use `Handbooks` for the broad handbooks, not every short how-to. Propose a new topic to a maintainer only when existing topics do not fit a meaningful group of content. Topic metadata feeds the homepage filters; spelling variations can create unintended categories.
 
+## App labels
+
+Audience describes **who** an article is for; topic describes **what** it covers; `apps` describes **which products** its guidance applies to. App labels appear directly below the title separator in an opened article, in the homepage reader and on standalone articles. Editor/admin requirements follow the app labels in the same wrapping row; use audience metadata instead of adding a separate leading permission pill. Keep app and permission pills off the main article cards. App pills use distinct colors, with Region pages retaining its purple label color; permission pills use black with white text. Always retain the text labels so meaning does not depend on color. The App filter combines with the role filter and search; only apps assigned to browsable articles appear as choices.
+
+Use an explicit list in every article's frontmatter, for example `apps: [slackbot]` or `apps: [me, slackbot]`. Use the exact IDs below; unknown IDs and duplicate labels fail the build.
+
+| App ID | Display label |
+| --- | --- |
+| `slackbot` | Slackbot |
+| `me` | F3 Me |
+| `map` | Map |
+| `admin` | Admin portal |
+| `auth` | Sign-in |
+| `region-pages` | Region pages |
+| `homepage` | F3 Nation website |
+| `api` | API |
+
+Choose labels from the article's substantive instructions or explanation, not incidental links or hidden backend dependencies. A guide showing profile updates on both F3 Me and Slack gets both labels. A direct API integration guide gets `api`; an ordinary Slack procedure does not get `api` just because the bot calls an API. Use `auth` for guidance about the sign-in service itself, not every article that requires signing in.
+
+Use `apps: []` for general guidance or tools outside this list; an empty list means no specific app classification, not support for every app. Do not force PAX Vault or the organization directory into an unrelated category. Propose additional app IDs to a maintainer when needed. F3 Me means me.f3nation.com; it is separate from the future standalone app. Add that product only when its identity and guidance are established.
+
+Preserve existing article URLs when adding labels. Labels do not establish deployment, permissions, or accuracy review; metadata-only classification must not advance source accuracy-review revisions or dates.
+
 ## Verify the answer
 
 Check current authoritative guidance, application UI, and relevant implementation where available. Record the source revision or observation date and what was actually checked in the review evidence. Code inspection confirms implementation, not necessarily what is deployed in production.
@@ -145,6 +169,7 @@ description: "One sentence explaining what the reader will learn."
 audience: "PAX"
 reviewStatus: "Draft; awaiting maintainer review"
 topic: "Troubleshooting"
+apps: [slackbot]
 ---
 ```
 
@@ -239,7 +264,7 @@ Explain the reader-facing change, existing coverage you checked, supporting veri
 ### Submission checklist
 
 - [ ] Existing coverage checked; no competing copy of the answer.
-- [ ] Specific sentence-case title, accurate metadata, existing topic.
+- [ ] Specific sentence-case title, accurate metadata, existing topic, applicable app labels.
 - [ ] Answer first; steps, permissions, and consequences are clear.
 - [ ] Behavior and UI terminology verified, or limitations disclosed.
 - [ ] Source mapping added or updated under the tracking contract; review baseline reflects actual accuracy review, not scan progress.

@@ -4,6 +4,7 @@ description: "Use Slack’s Manage Single Events to add a workout, change its da
 audience: Admin required
 reviewStatus: Source-reviewed; live save not tested
 topic: Calendars and Qs
+apps: [slackbot]
 ---
 
 Use **Manage Single Events** for a one-off reschedule or other change to one workout. It does not change the recurring schedule.

@@ -4,6 +4,7 @@ description: "Traveling or travelling? Use the F3 Slackbot’s Downrange menu to
 audience: "PAX"
 reviewStatus: "Source checked 2026-12-12; invitation delivery not live-tested"
 topic: "Getting started"
+apps: [slackbot]
 ---
 
 Traveling (or travelling) to another region? Posting downrange means working out with another F3 region while you travel. Use the F3 Nation Slack app’s **Downrange** menu to find a Slack invite or request one from the destination’s admins.

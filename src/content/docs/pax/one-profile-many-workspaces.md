@@ -4,6 +4,7 @@ description: "Understand which settings travel with you when you join another re
 audience: "PAX"
 reviewStatus: "Slack thread guidance reviewed 2026-12-06; not a live procedure test"
 topic: "Profiles and stats"
+apps: [me, slackbot]
 ---
 
 Your regional Slack accounts are separate workspace memberships. Nation tools can connect those accounts to the same Nation profile through the established email address.

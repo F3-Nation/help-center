@@ -4,6 +4,7 @@ description: "Tell a saved change from an old screen, a posted message, or a sch
 audience: "PAX"
 reviewStatus: "Source-reviewed draft; production UI and deployment timing not fully verified"
 topic: "Troubleshooting"
+apps: [slackbot, me]
 ---
 
 Saving a change does not necessarily redraw every place that displays it. Start by identifying **what you changed** and **where you’re looking**.

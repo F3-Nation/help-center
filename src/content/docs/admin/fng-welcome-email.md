@@ -4,6 +4,7 @@ description: "Understand the fixed FNG invitation email and the separate customi
 audience: "Admin required"
 reviewStatus: "Source reviewed; awaiting maintainer review; live delivery not tested"
 topic: "Getting started"
+apps: [slackbot]
 ---
 
 The `/fng` welcome email does **not** have a regional message-template setting. Its wording is defined by the app; it inserts the greeting, region name, and the region’s saved Slack invitation link. Changing the Slack welcome-message template does not change this email.

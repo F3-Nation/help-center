@@ -4,9 +4,9 @@ description: "Connect your regional Slack workspace to the Nation App."
 audience: "Admin"
 reviewStatus: "Document guidance reviewed; live flow not tested"
 topic: "Regional administration"
+apps: [slackbot]
 ---
 
-<span class="permission-pill">Admin required</span>
 
 Give your region a connected home for calendars, preblasts, and backblasts. Follow the installation SOP linked below for the current installation link and connection process.
 

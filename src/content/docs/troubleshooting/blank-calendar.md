@@ -4,6 +4,7 @@ description: "Check the workspace, filters, and event details before changing re
 audience: "PAX"
 reviewStatus: "Operations calendar incident summaries reviewed; current live behavior not tested"
 topic: "Troubleshooting"
+apps: [slackbot]
 ---
 
 A quiet calendar does not always mean your workouts are gone. A workspace or filter mismatch is a good place to start.

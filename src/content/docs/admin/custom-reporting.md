@@ -4,6 +4,7 @@ description: Where to ask about data access for a regional dashboard or challeng
 audience: Admin required
 reviewStatus: Support routing based on supplied December 2026 discussion; access details require confirmation
 topic: Regional administration
+apps: [api]
 ---
 
 ## Start with the question you want to answer

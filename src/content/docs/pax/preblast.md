@@ -4,6 +4,7 @@ description: "Share the plan, gear, and meeting details—now or the day before 
 audience: "PAX"
 reviewStatus: "Current Slack App SOP reviewed 2026-12-06; authenticated flow not tested"
 topic: "Calendars and Qs"
+apps: [slackbot]
 ---
 
 You've got the Q. Give the PAX a heads-up about what to bring and where to meet.

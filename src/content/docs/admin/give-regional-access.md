@@ -4,6 +4,7 @@ description: "Choose the correct person, region and application role without cha
 audience: "Admin required"
 reviewStatus: "Local source-reviewed draft; authenticated workflow not tested"
 topic: "Regional administration"
+apps: [admin]
 ---
 
 Use **Manage Access** in F3 Admin to give an existing Nation user an application role for your region. To make someone another regional admin, assign **Admin** to the **region**, not just an AO.

@@ -1,4 +1,6 @@
 ---
+import AppBadges from '../components/AppBadges.astro';
+import { appLabels, appIds } from '../data/apps';
 import SiteBrand from '../components/SiteBrand.astro';
 import ThemePicker from '../components/ThemePicker.astro';
 import Notices from '../components/Notices.astro';
@@ -7,27 +9,28 @@ const docs = (await getCollection('docs')).filter(e => e.id.startsWith('pax/') |
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const rows = docs.map(e => ({
  title: e.data.title, summary: e.data.description || '', audience: e.data.audience,
- topic: e.data.topic!,
+ topic: e.data.topic!, apps: e.data.apps,
  href: `${base}/${e.id.replace(/\.(md|mdx)$/, '')}/`, text: e.body || '', status: e.data.reviewStatus,
 }));
 const rendered = await Promise.all(docs.map(async (entry) => ({ entry, ...(await renderEntry(entry)) })));
+const availableApps = appIds.filter(app => rows.some(row => row.apps.includes(app)));
 const normalized = (text: string) => text.toLowerCase().replace(/[.!?]+$/g, '').trim();
 const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'Handbooks') - Number(a === 'Handbooks'));
 ---
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>F3 Tech Help</title><link rel="icon" type="image/svg+xml" href={`${base}/media/f3-logo.svg`}/><link rel="stylesheet" href={`${base}/pilot.css`}/><style>.article-card{padding:20px}.article-card h3{font-size:1.14rem;line-height:1.4;margin:9px 0}.article-card h3 a{color:var(--ink);text-decoration:none}.article-card h3 a:hover{text-decoration:underline}.article-card p{color:var(--muted);margin:0;font-size:.94rem}.article-card .review-status{margin-top:12px;font-size:.8rem}@media(max-width:700px){.article-card{padding:16px}}.demo-label{font-size:.8rem;color:#50616b}</style></head>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>F3 Tech Help</title><link rel="icon" type="image/svg+xml" href={`${base}/media/f3-logo.svg`}/><link rel="stylesheet" href={`${base}/pilot.css`}/><style>.article-card{padding:14px 16px}.article-card h3{font-size:1.14rem;line-height:1.4;margin:0 0 6px}.article-card h3 a{color:var(--ink);text-decoration:none}.article-card h3 a:hover{text-decoration:underline}.article-card p{color:var(--muted);margin:0;font-size:.94rem}.article-card .review-status{margin-top:12px;font-size:.8rem}@media(max-width:700px){.article-card{padding:12px}}.demo-label{font-size:.8rem;color:#50616b}</style></head>
 <body><a class="skip" href="#results">Skip to articles</a><header><SiteBrand /><ThemePicker /></header>
 <div class="homepage-notices"><Notices articleIds={new Set(docs.map(e=>e.id.replace(/\.(md|mdx)$/, '')))} base={base} /></div>
 <style>.homepage-notices{background:rgb(12, 12, 12);padding:12px 28px 1px}.homepage-notices:has(#notices[hidden]){display:none}@media(max-width:600px){.homepage-notices{padding:8px 16px 1px}}</style>
 <section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
-<main><aside><select id="audience" aria-label="Filter articles by audience"><option value="">Role: Everyone</option><option value="PAX">Role: PAX</option><option value="admin">Role: Regional admins</option></select><select id="topic-select" aria-label="Filter articles by topic"><option value="">Topic: All topics</option>{topics.map(t=><option value={t}>Topic: {t}</option>)}</select><h2>Browse topics</h2><nav id="topics" aria-label="Topics"><button data-topic="" aria-pressed="true">All topics</button>{topics.map(t=><button data-topic={t} aria-pressed="false">{t}</button>)}</nav></aside>
+<main><aside><select id="audience" aria-label="Filter articles by audience"><option value="">Role: Everyone</option><option value="PAX">Role: PAX</option><option value="admin">Role: Regional admins</option></select><select id="topic-select" aria-label="Filter articles by topic"><option value="">Topic: All topics</option>{topics.map(t=><option value={t}>Topic: {t}</option>)}</select><select id="app-select" aria-label="Filter articles by app"><option value="">App: All apps</option>{availableApps.map(app => <option value={app}>App: {appLabels[app]}</option>)}</select><h2>Browse topics</h2><nav id="topics" aria-label="Topics"><button data-topic="" aria-pressed="true">All topics</button>{topics.map(t=><button data-topic={t} aria-pressed="false">{t}</button>)}</nav></aside>
 <section id="results" tabindex="-1">
-<div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p><div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p>{r.audience !== 'PAX' && <div class="card-permissions"><span class="permission-pill">{r.audience === 'Admin' ? 'Admin required' : r.audience}</span></div>}</div></article>)}</div></section></main>
+<div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p><div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
 <footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
 <dialog id="reader" aria-labelledby="reader-title">
 <div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><div class="reader-share"><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a><button id="reader-copy" type="button">Copy link to article</button><span id="reader-copy-status" role="status"></span><input id="reader-copy-fallback" aria-label="Article link to copy" readonly hidden /></div></div>
 <div class="reader-heading"><div class="reader-brand"><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="44" height="44"/><span class="eyebrow">TECH HELP · GUIDE</span></div><h2 id="reader-title"></h2></div>
-<div id="reader-content">{rendered.map(({entry, Content}) => <section class="reader-article" data-href={`${base}/${entry.id.replace(/\.(md|mdx)$/, '')}/`} hidden><Content /></section>)}</div>
+<div id="reader-content">{rendered.map(({entry, Content}) => <section class="reader-article" data-href={`${base}/${entry.id.replace(/\.(md|mdx)$/, '')}/`} hidden><AppBadges apps={entry.data.apps} audience={entry.data.audience} /><Content /></section>)}</div>
 </dialog>
 <script>
 const reader = document.querySelector<HTMLDialogElement>('#reader')!;
@@ -93,6 +96,8 @@ reader.addEventListener('keydown', event => { if(event.key === 'Escape'){ event.
 reader.addEventListener('close', () => {document.body.style.overflow = ''; opener?.focus({preventScroll:true});});
 
 const input=document.querySelector('#search') as HTMLInputElement;
+const appSelect=document.querySelector<HTMLSelectElement>('#app-select')!;
+appSelect.addEventListener('change', render);
 const audience=document.querySelector('#audience') as HTMLSelectElement;
 const phoneLayout = matchMedia('(max-width: 700px)');
 function fitSearchViewport() {
@@ -153,11 +158,11 @@ function highlighted(target:HTMLElement,text:string,words:string[]) {
 function render(){
  topicSelect.value=topic;
  const words=queryWords(input.value);
- const matchesAudience=(item: typeof index[number])=>!audience.value||(audience.value==='PAX'?item.card.dataset.audience==='PAX':item.card.dataset.audience!=='PAX');
- const completeMatch=index.some(item=>matchesAudience(item)&&words.every(w=>(item.title+' '+item.text).toLowerCase().includes(w)));
+ const matchesFilters=(item: typeof index[number])=>(!appSelect.value||item.card.dataset.apps?.split(' ').includes(appSelect.value))&&(!audience.value||(audience.value==='PAX'?item.card.dataset.audience==='PAX':item.card.dataset.audience!=='PAX'));
+ const completeMatch=index.some(item=>matchesFilters(item)&&words.every(w=>(item.title+' '+item.text).toLowerCase().includes(w)));
  const scored=index.map(item=>{
   const lower=(item.title+' '+item.text).toLowerCase();
-  const show=matchesAudience(item)&&(words.length?(completeMatch?words.every(w=>lower.includes(w)):words.filter(w=>lower.includes(w)).length>=Math.max(1,Math.min(words.length-1,Math.ceil(words.length*0.65)))):(!topic||item.card.dataset.topic===topic));
+  const show=matchesFilters(item)&&(words.length?(completeMatch?words.every(w=>lower.includes(w)):words.filter(w=>lower.includes(w)).length>=Math.max(1,Math.min(words.length-1,Math.ceil(words.length*0.65)))):(!topic||item.card.dataset.topic===topic));
   let best=item.passages[0],bestScore=-1;
   for(const passage of item.passages){
    const timingBonus=/\b(often|when|frequency)\b/i.test(input.value)&&/\b(hourly|daily|weekly|minutes?|scheduled)\b/i.test(passage.text)?12:0;
@@ -183,7 +188,7 @@ function render(){
  (document.querySelector('#empty') as HTMLElement).hidden=count>0;
  document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic===topic)));
 }
-input.addEventListener('input',render);audience.addEventListener('change',render);document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.onclick=()=>{topic=b.dataset.topic||'';input.value='';render();});(document.querySelector('#clear') as HTMLButtonElement).onclick=()=>{input.value='';render();};(document.querySelector('#reset') as HTMLButtonElement).onclick=()=>{topic='';input.value='';audience.value='';render();};
+input.addEventListener('input',render);audience.addEventListener('change',render);document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.onclick=()=>{topic=b.dataset.topic||'';input.value='';render();});(document.querySelector('#clear') as HTMLButtonElement).onclick=()=>{input.value='';render();};(document.querySelector('#reset') as HTMLButtonElement).onclick=()=>{topic='';input.value='';audience.value='';appSelect.value='';render();};
 </script></body></html>
 
 <style is:global>
@@ -279,4 +284,12 @@ input.addEventListener('input',render);audience.addEventListener('change',render
  #audience{margin-bottom:8px}
  main>aside{margin-bottom:20px}
 }
+</style>
+
+<style>#app-select{width:100%;margin:8px 0 16px;padding:10px;border:1px solid var(--line);border-radius:4px;background:var(--surface, transparent);color:var(--ink)}</style>
+
+<style>.reader-heading{padding-bottom:8px}.reader-heading h2{margin-bottom:4px}#reader-content{padding-top:10px}.reader-article>p:first-of-type{margin-top:0}@media(max-width:700px){.reader-heading{padding-bottom:8px}#reader-content{padding-top:10px}}</style>
+
+<style>
+.article-card:has(.search-match:not([hidden])) > p{display:none}
 </style>
