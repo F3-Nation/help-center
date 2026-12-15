@@ -16,7 +16,7 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 ## Close one date from the Slack calendar
 
-1. In your region’s Slack workspace, open the Nation App’s calendar by typing `/f3-calendar` and pressing **Send**.
+1. In any channel in your region's Slack Workspace, type `/f3-calendar` and press send to open the region's calendar.
 2. Select the date and AO, and verify the workout’s time and place. Be particularly careful if similarly named workouts appear.
 3. Open that workout’s action menu and choose **Close Event**.
 
@@ -66,7 +66,7 @@ Refresh the site and check the affected date. Updates may appear at different ti
 
 ## Reopen the same date
 
-1. In your region’s Slack workspace, type `/f3-calendar` and press **Send**.
+1. In any channel in your region's Slack Workspace, type `/f3-calendar` and press send to open the region's calendar.
 2. Select the date and AO, and find the closed workout.
 3. Confirm that the workout is going ahead at the listed time and location.
 4. Open its menu and select **Reopen Event**. This action does not use the closing-reason confirmation form.
