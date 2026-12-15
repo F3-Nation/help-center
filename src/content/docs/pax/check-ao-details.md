@@ -21,6 +21,8 @@ For one-time cancellations or location changes, communicate directly with your r
 
 ## Read workout details on the updated Map
 
+When reporting a correction, separate **where to meet** from **what to expect**. Meeting-point notes should explain the entrance, parking, and where to find the group. Workout notes should explain the activity and any equipment to bring. Use plain language a first-time visitor can understand, and avoid copying a schedule into notes that may not be maintained with it.
+
 Use **Filters** to narrow results, including the **This weekend** quick pick. On a phone, Filters opens its own view; return to the map after choosing your options. Check active filters before assuming a workout was removed.
 
 Prefer a lighter view? Open **Settings**, then choose **Light** under **Theme**. **Dark** and **System** are also available.
