@@ -74,8 +74,6 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 *Open the same calendar and date, then choose Reopen Event from the closed workout’s menu.*
 
-Reopening keeps the same event. Check its time, location, Q, and attendance details afterward.
-
 ## Use this process for one-off closures
 
 Close or reopen an individual event when a change applies to just one date. To change a series of events—for example, its regular time, location, or weekday—use [Edit a recurring AO event](../change-workout-weekday/).
