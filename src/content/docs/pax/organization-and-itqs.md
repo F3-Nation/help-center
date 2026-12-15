@@ -13,8 +13,13 @@ Need help with F3 technology, but not sure who handles it? Start with your regio
 1. Open the [F3 organization directory](https://apps.f3nation.com/org/). The older org.f3nation.com address redirects here.
 2. Search for your region and check that you have the right organization—not an AO with a similar name.
 3. Review its listed leadership for an **ITQ** or technology role.
-4. If nobody is listed, ask your regional leadership who currently handles technology. The role may be vacant or the directory may need updating.
-5. If regional help is unavailable or the problem needs wider support, find your region’s parent organizations in the directory and look for the **Sector ITQ**.
+4. Find the listed Regional ITQ in your regional Slack or F3 Nation Slack and explain what you need help with.
+
+### If your Regional ITQ is not listed or available
+
+1. Ask your regional leadership who currently handles technology.
+2. If regional help is unavailable, follow your region’s parent organizations in the directory to its sector and look for the **Sector ITQ**.
+3. If you cannot find or reach the Sector ITQ, use [Nation technology support](../../troubleshooting/get-help/#nation-it-leadership-and-subject-matter-experts).
 
 <div class="annotated-screenshot">
 <img src="/media/organization-search.png" alt="F3 Geographic Directory search field beneath the Nation breadcrumb" />

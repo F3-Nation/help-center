@@ -48,6 +48,10 @@ Make titles specific and searchable. “An event is missing from a Slack calenda
 
 Start with the answer or outcome. Use short paragraphs, direct language, and numbered steps for sequences. Explain unfamiliar terms on first use. Match actual UI labels exactly and put button or field names in **bold**; format commands with backticks. Separate PAX actions from administrator actions. Explain consequences before a consequential step, and do not imply a role automatically grants application permissions.
 
+Write like a helpful person explaining the task to another PAX. Say what to do, what happens, and what to check. Avoid stiff, abstract, or scolding language. Do not invent regional approval rules or add generic warnings just because an action changes something. Include a caution when it explains a specific, verified consequence—for example, “Changing the weekday can clear future Q assignments. Record them before saving.”
+
+Prefer “Confirm the correct AO and date before closing the event” over “Having a control available is not a substitute for your region’s decision about whether the workout should run.” Keep implementation and review-process details out of reader instructions unless they help the reader complete the task.
+
 ## Audience, topic, and location
 
 Use the existing article metadata and nearby articles as your reference:

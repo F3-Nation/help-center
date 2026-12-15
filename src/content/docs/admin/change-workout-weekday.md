@@ -1,14 +1,58 @@
 ---
-title: "Change a recurring workout’s day of the week"
-description: "Move a beatdown to a different weekday using F3 Admin when Slack’s series settings do not offer that field."
+title: "Edit a recurring AO event"
+description: "Change a recurring workout’s time, location, weekday, and other series settings."
 audience: "Editor or admin required"
-reviewStatus: "Source checked 2026-12-12; no production schedule change performed"
+reviewStatus: "Expanded source review 2026-12-15 UTC; no production schedule change performed"
 topic: "Calendars and Qs"
 ---
 
-Use **F3 Admin** to change the weekday of an existing recurring workout. The Slack app does not currently expose a weekday field when editing an existing series. If you want to **move a beatdown**, change its weekday in F3 Admin, then check the upcoming dates in the Slack calendar.
+Edit a recurring event when a change should apply to its repeating workout schedule, rather than one date. Check the AO and series before saving. For a weather cancellation on one date, use [Close or Reopen an AO Event](../close-workout/).
 
-## Before you start
+## Before editing a series
+
+F3 Admin requires **Editor permission or higher for the workout’s AO**, directly or through its parent organizations. Slack’s settings route requires a **regional Nation App admin**. Assigned Site Qs can close a single date through the calendar, but that does not automatically grant access to the series settings menu.
+
+**Record upcoming Q commitments before changing the weekday, Start Date, or End Date.** These structural changes can rebuild future dates and clear future Q assignments. Coordinate with your regional helper about HCs, preblasts, and single-date exceptions before saving; do not assume they are preserved or moved.
+
+## Choose the editing route
+
+| Change | Route |
+| --- | --- |
+| Regular weekday, start/end date | F3 Admin **Events** |
+| Regular time or location | F3 Admin **Events**, or Slack’s **Manage Series** editor |
+| Series name, description, event type | F3 Admin **Events**, or Slack’s **Manage Series** editor |
+| Auto-preblasts, PAX Vault exclusion, special-event highlighting | Slack’s **Manage Series** editor |
+| Only one workout date | Edit the individual event, not its series |
+
+## Edit in F3 Admin
+
+1. Open [F3 Admin Events](https://admin.f3nation.com/workouts) and sign in.
+2. Find the recurring workout using search and the **Region** and **AO** filters.
+3. Click its row to open **Edit Event**. The three-dot **Deactivate** action is not the edit form.
+4. Review the fields you intend to change: **Name**, **AO**, **Location**, **Day of Week**, **Event Types**, **Start Time**, **End Time**, **Start Date**, **End Date**, and **Description**. Leave unrelated fields alone.
+5. Review the upcoming Q commitments and any single-date exceptions with your regional helper before saving a schedule change.
+6. Select **Save Changes**, reopen the record, and check upcoming dates in Slack and your public listings.
+
+## Edit a series in Slack
+
+Open `/f3-nation-settings`, then **Calendar Management** → **Manage Series**. Select the intended series to edit. Available fields include **AO**, **Default Location**, **Default Event Type**, **Default Event Tag**, **Start Time**, **End Time**, **Series Name**, and **Description**.
+
+The existing-series editor does not expose weekdays, frequency, interval, week-of-month, start date, or end date. For those changes, use F3 Admin or ask your regional helper.
+
+Review **Options** separately:
+
+- **Make event private** hides the series from Maps and Region Pages; other tools may still have access to its data.
+- **Exclude stats from PAX Vault** changes that product’s reporting; the data can still be queried in BigQuery or custom dashboards.
+- **Do not send auto-preblasts** opts this series out of automated preblasts.
+- **Highlight on Special Events List** highlights the series in the calendar image channel when enabled.
+
+Save the intended change and inspect upcoming dates. Previously posted images and messages may still show the old schedule. Check tags before saving: the checked API-backed series editor cannot preload saved event tags, so an empty tag field is not proof the series never had one.
+
+## Change a recurring workout’s day of the week
+
+To change a workout weekday or move a beatdown to a different day, use the following F3 Admin procedure.
+
+### Before you start
 
 You need **Editor permission or higher for the workout’s AO** (Area of Operations), either directly or through region permissions. Being a Slack workspace admin alone does not grant this access.
 
@@ -20,7 +64,7 @@ This changes the recurring schedule, not just one workout date.
 
 Coordinate with your region’s ITQ or Nation App regional admin if upcoming dates have HCs or preblasts. Do not assume those details will be preserved or moved to the new weekday.
 
-## Steps
+### Steps
 
 1. Open the [F3 Admin **Events** page](https://admin.f3nation.com/workouts).
 2. Sign in if prompted.
@@ -30,7 +74,7 @@ Coordinate with your region’s ITQ or Nation App regional admin if upcoming dat
 6. Confirm you have recorded the future Q schedule and notified affected PAX. Leave the other settings unchanged and click **Save Changes**.
 7. Reopen the workout to confirm the weekday saved, then check the upcoming dates in [Slack’s calendar](../../pax/calendar-views/).
 
-## Check the result
+### Check the result
 
 Confirm both the saved **Day of Week** in F3 Admin and the upcoming workout dates in Slack’s calendar. Check the selected region, AO, and calendar filters so you are looking at the same workout.
 
@@ -38,7 +82,7 @@ Check future Q assignments against the schedule you recorded and coordinate any 
 
 This guide does not confirm what happens to HCs, preblasts, or historical dates when the weekday changes. Ask your region’s ITQ or Nation App regional admin to help check any affected records; do not assume they are preserved or automatically moved.
 
-## If it does not work
+### If it does not work
 
 If you cannot open or save the workout, ask your region’s ITQ or Nation App regional admin to check your AO or region permissions. If the saved weekday and upcoming Slack dates do not match, report the workout, AO, old and new weekday, and the dates you checked.
 
