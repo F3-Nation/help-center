@@ -1,5 +1,5 @@
 ---
-title: "Post a preblast or backblast for an unscheduled workout"
+title: "Create a one-off event with a preblast or backblast"
 description: "Announce or record a one-off workout that is not already on the calendar."
 audience: "PAX"
 reviewStatus: "Application source reviewed 2026-12-07; authenticated flows not tested"
@@ -42,7 +42,7 @@ This creates an individual event. After the workout, use that same event for its
 
 ## For a repeating workout
 
-Ask an authorized calendar manager to set up a recurring event series at the appropriate AO and location. Do not repeatedly create unscheduled entries as a replacement for a regular schedule.
+Ask an authorized calendar manager to [create a recurring AO event](../../admin/create-recurring-event/) at the appropriate AO and location. Do not repeatedly create unscheduled entries as a replacement for a regular schedule.
 
 ## Related guides
 

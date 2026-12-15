@@ -61,6 +61,6 @@ Already the Q or Co-Q? Follow [Write a preblast for a Q in another region](../pr
 
 ## Change a recurring workout’s weekday
 
-Calendar filters change what you see, not the workout’s schedule. For a regular time, location, or weekday change, see [Edit a recurring AO event](../../admin/change-workout-weekday/).
+Calendar filters change what you see, not the workout’s schedule. For a regular time, location, or weekday change, see [Edit a recurring AO event](../../admin/edit-recurring-event/).
 
 Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
