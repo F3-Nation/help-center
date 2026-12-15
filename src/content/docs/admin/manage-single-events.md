@@ -1,5 +1,5 @@
 ---
-title: Manage or reschedule a single AO event
+title: Create, edit, or reschedule a single AO event
 description: "Use Slack’s Manage Single Events to add a workout, change its date or time, or move it to another location for one day."
 audience: Admin required
 reviewStatus: Source-reviewed; live save not tested
@@ -7,7 +7,7 @@ topic: Calendars and Qs
 apps: [slackbot]
 ---
 
-Use **Manage Single Events** for a one-off reschedule or other change to one workout. It does not change the recurring schedule.
+Use **Manage Single Events** to create an event, reschedule a workout, or edit one date. It does not change the recurring schedule.
 
 ## Before you start
 
@@ -59,7 +59,9 @@ Use **Manage Single Events** for a one-off reschedule or other change to one wor
 
 *The location, date, and time fields for a one-day change.*
 
-## Add a single event
+<span id="add-a-single-event"></span>
+
+## Create a single event
 
 1. Open **Manage Single Events** and select **Add Single Event**.
 2. Choose the **AO**, **Location**, and **Event Type**.
@@ -81,6 +83,8 @@ Use **Manage Single Events** for a one-off reschedule or other change to one wor
 
 - To cancel one date or restore a cancelled workout, use [Close or Reopen an AO Event](../close-workout/). Site Qs can use that calendar route too.
 - **Delete** deactivates the event. Use **Close** for a cancellation instead.
+
+To create a repeating workout, use [Create a recurring AO event](../create-recurring-event/).
 
 For changes to the regular time, location, weekday, or other recurring settings, use [Edit a recurring AO event](../change-workout-weekday/).
 
