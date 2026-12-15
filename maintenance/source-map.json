@@ -758,13 +758,17 @@
             "apps/slackbot/scripts/auto_preblast_send.py",
             "apps/slackbot/scripts/monthly_reporting.py",
             "apps/slackbot/scripts/calendar_images.py",
-            "apps/slackbot/app_manifest.json"
+            "apps/slackbot/app_manifest.json",
+            "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-event-instances-modal.tsx",
+            "packages/api/src/router/event.ts",
+            "packages/api/src/check-has-role-on-org.ts"
           ],
           "accuracyReviewedRevision": "4a710665211445dc2cf63085eabfcdce6cff6e5b"
         }
       ],
       "accuracyReviewedAt": "2026-12-15",
-      "limitations": "Source-reviewed settings access, menu path, event filters, single-instance create/update, options, and API deactivation. Screenshots are native Slack Block Kit Builder renders of source-derived excerpts with synthetic data and capture-only F3 branding; the edit excerpt omits unrelated AO, type, tag, name, and options fields. No live save, production deployment, or downstream public-site refresh was tested. Creation discoverability titles/cross-links updated 2026-12-15; existing accuracy baseline retained."
+      "limitations": "Source-reviewed settings access, menu path, event filters, single-instance create/update, options, and API deactivation. Screenshots are native Slack Block Kit Builder renders of source-derived excerpts with synthetic data and capture-only F3 branding; the edit excerpt omits unrelated AO, type, tag, name, and options fields. No live save, production deployment, or downstream public-site refresh was tested. Creation discoverability titles/cross-links updated 2026-12-15; existing accuracy baseline retained. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity."
     },
     {
       "article": "src/content/docs/admin/create-recurring-event.md",
@@ -775,13 +779,22 @@
           "paths": [
             "apps/slackbot/features/calendar/series.py",
             "apps/slackbot/features/calendar/config.py",
-            "apps/slackbot/utilities/slack/forms.py"
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-event-instances-modal.tsx",
+            "packages/api/src/router/event.ts",
+            "packages/api/src/router/event-instance.ts",
+            "packages/api/src/check-has-role-on-org.ts",
+            "apps/slackbot/utilities/constants.py",
+            "apps/slackbot/infrastructure/api_client/series_repository.py",
+            "packages/api/src/lib/cascade-service.ts",
+            "packages/shared/src/app/series-schedule.ts"
           ],
           "accuracyReviewedRevision": "4a710665211445dc2cf63085eabfcdce6cff6e5b"
         }
       ],
       "accuracyReviewedAt": "2026-12-15",
-      "limitations": "Creation form, menu routing, and series submission source inspected. No authenticated creation, production deployment confirmation, or end-to-end permission/API validation performed. No new UI captures."
+      "limitations": "Creation form, menu routing, and series submission source inspected. No authenticated creation, production deployment confirmation, or live end-to-end permission/API validation performed. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity."
     }
   ]
 }
