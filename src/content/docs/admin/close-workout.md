@@ -10,13 +10,11 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 ## Before you start
 
-Confirm the correct AO and date before closing the event.
-
-In the home-region Slack calendar, closure controls are offered to regional Nation App admins and users assigned a **Site Q** position on an AO under that region. The Site Q assignment must exist in Nation records and your Slack identity must be linked to that profile. Merely using “Site Q” in your Slack display name, being the planned Q for that date, or being a Slack workspace admin is not the same assignment.
-
-Assigned Site Qs can see these controls for events across their region. To close an event in another region, ask that region’s Site Q or admin.
-
-If the option is missing, ask your regional ITQ or Nation App administrator to check your linked profile and Site Q or admin assignment. [Regional application access](../give-regional-access/) and leadership position assignments are separate records.
+- Check the AO and date.
+- You need a regional Nation App admin role or an assigned **Site Q** position in that region.
+- Use the Slack account linked to your Nation profile. Being the workout’s Q or a Slack workspace admin does not grant this access.
+- Site Qs can access these controls across their region.
+- Need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
 
 ## Close one date from the Slack calendar
 
