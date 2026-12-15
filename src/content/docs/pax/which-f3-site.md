@@ -4,6 +4,7 @@ description: "Choose the right F3 tool for the task."
 audience: "PAX"
 reviewStatus: "Public pages and/or repository reviewed; authenticated flows not tested"
 topic: "F3 websites"
+apps: [map, me, region-pages, admin]
 ---
 
 Looking for a workout, updating your profile, or planning your next Q? Start with what you want to do—not a list of app names.

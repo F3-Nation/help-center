@@ -4,6 +4,7 @@ description: "Some entries are shortcuts; slash commands need to be sent."
 audience: "PAX"
 reviewStatus: "Slack thread guidance reviewed 2026-12-06; not a live procedure test"
 topic: "Troubleshooting"
+apps: [slackbot]
 ---
 
 A tappable shortcut and a slash command can look similar in Slack, but they do not always open the same way.

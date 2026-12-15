@@ -4,6 +4,7 @@ description: "Announce or record a one-off workout that is not already on the ca
 audience: "PAX"
 reviewStatus: "Application source reviewed 2026-12-07; authenticated flows not tested"
 topic: "Backblasts"
+apps: [slackbot]
 ---
 
 Use **New Unscheduled Event** for a workout that is not already on the calendar, such as an occasional pre-run. You can announce it with a preblast before it happens or record it with a backblast afterward.

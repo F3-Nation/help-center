@@ -4,6 +4,7 @@ description: "Find the right Nation profile, even when a visitor is not in your 
 audience: "PAX"
 reviewStatus: "Operations cross-workspace attendance guidance reviewed"
 topic: "Backblasts"
+apps: [slackbot]
 ---
 
 A visiting PAX should not need a second attendance record just because he is not in your workspace.

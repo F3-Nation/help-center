@@ -4,6 +4,7 @@ description: "Find calendars, settings, and workout posts in your regional Slack
 audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
 topic: "Getting started"
+apps: [slackbot]
 ---
 
 Use these commands in your region’s Slack workspace to open the F3 Nation App’s tools.

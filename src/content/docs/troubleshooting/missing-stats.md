@@ -4,6 +4,7 @@ description: "Check the backblast and profile before posting anything twice."
 audience: "PAX"
 reviewStatus: "Operations data-lifecycle guidance reviewed; refresh timing not independently verified"
 topic: "Troubleshooting"
+apps: [slackbot]
 ---
 
 Posted this morning but not seeing credit yet? Check the source backblast first. Slack and the statistics site do not necessarily update together.

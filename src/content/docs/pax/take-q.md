@@ -4,6 +4,7 @@ description: "Find your date, take the Q, and confirm you’re on the calendar."
 audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
 topic: "Calendars and Qs"
+apps: [slackbot]
 ---
 
 Use the Slack calendar to sign up to lead a workout.

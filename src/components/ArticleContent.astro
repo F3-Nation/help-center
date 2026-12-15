@@ -1,0 +1,6 @@
+---
+import DefaultMarkdownContent from '@astrojs/starlight/components/MarkdownContent.astro';
+import AppBadges from './AppBadges.astro';
+---
+<AppBadges apps={Astro.locals.starlightRoute.entry.data.apps ?? []} audience={Astro.locals.starlightRoute.entry.data.audience} />
+<DefaultMarkdownContent><slot /></DefaultMarkdownContent>

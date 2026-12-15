@@ -4,6 +4,7 @@ description: "Find out whether your website or custom tool needs an update, and 
 audience: "Website and integration owners"
 reviewStatus: "Local draft; source and supplied announcement reviewed; production rollout confirmed by maintainer on 2026-12-14"
 topic: "Regional administration"
+apps: [api]
 ---
 
 If your website or custom tool gets attendance information directly from F3 Nation, the attendance API change is now live and may require an update. **Share this guide with the person who built or maintains that connection.** You do not need to understand the code examples yourself.

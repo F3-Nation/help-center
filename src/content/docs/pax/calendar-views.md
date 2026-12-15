@@ -4,6 +4,7 @@ description: "Save your usual filters or explore workouts in nearby regions."
 audience: "PAX"
 reviewStatus: "Slack thread guidance reviewed 2026-12-06; not a live procedure test"
 topic: "Calendars and Qs"
+apps: [slackbot]
 ---
 
 The December 2026 calendar update added saved filters and events from other regions. Set up the view you reach for most often.

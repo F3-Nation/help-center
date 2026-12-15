@@ -4,6 +4,7 @@ description: "Treat a blank list as a display problem\u2014not proof your histor
 audience: "PAX"
 reviewStatus: "Slack thread guidance reviewed 2026-12-06; not a live procedure test"
 topic: "Troubleshooting"
+apps: []
 ---
 
 The reviewed support threads reported **Load All** making event lists disappear on both desktop and phone. They did not establish a verified final fix.

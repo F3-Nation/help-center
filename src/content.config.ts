@@ -1,10 +1,11 @@
 import { defineCollection, z } from 'astro:content';
 import { docsLoader } from '@astrojs/starlight/loaders';
 import { docsSchema } from '@astrojs/starlight/schema';
+import { appIds } from './data/apps';
 export const collections = {
   docs: defineCollection({
     loader: docsLoader(),
-    schema: docsSchema({ extend: z.object({ audience: z.string(), reviewStatus: z.string(), topic: z.string().min(1).optional() }).superRefine((data, ctx) => {
+    schema: docsSchema({ extend: z.object({ apps: z.array(z.enum(appIds)).refine(apps => new Set(apps).size === apps.length, 'App labels must be unique.'), audience: z.string(), reviewStatus: z.string(), topic: z.string().min(1).optional() }).superRefine((data, ctx) => {
       if (data.audience !== 'Everyone' && data.audience !== 'Contributors' && !data.topic) {
         ctx.addIssue({ code: 'custom', path: ['topic'], message: 'Browsable articles require a topic.' });
       }

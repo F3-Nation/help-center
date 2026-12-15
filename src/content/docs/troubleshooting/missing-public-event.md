@@ -4,6 +4,7 @@ description: "Check visibility before changing the distance filter."
 audience: "PAX"
 reviewStatus: "Slack support resolution reviewed; current live flow not tested"
 topic: "Troubleshooting"
+apps: [map]
 ---
 
 An event can be visible in regional tools without being available to public workout finders. Start with the event itself—not a second copy of it.

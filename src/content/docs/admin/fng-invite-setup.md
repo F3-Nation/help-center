@@ -4,9 +4,9 @@ description: "Check the regional invitation setting before sending new PAX in ci
 audience: "Admin"
 reviewStatus: "Slack Help checked 2026-12-07; regional setup guidance reviewed; not a live procedure test"
 topic: "Regional administration"
+apps: [slackbot]
 ---
 
-<span class="permission-pill">Admin required</span>
 
 If the FNG workflow cannot provide a usable Slack invitation, check the region’s saved invite link.
 

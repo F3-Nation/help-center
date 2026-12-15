@@ -4,6 +4,7 @@ description: "Remove or reduce an application role while preserving the personâ€
 audience: "Admin required"
 reviewStatus: "Local source-reviewed draft; authenticated workflow not tested"
 topic: "Regional administration"
+apps: [admin]
 ---
 
 Use **Manage Access** in F3 Admin to remove an organization role. **Do not delete the personâ€™s Nation profile** to revoke regional administration access.

@@ -4,6 +4,7 @@ description: "Understand the settings menu, posting controls, reminders, and reg
 audience: "Admin required"
 reviewStatus: "Source-reviewed draft; production UI and deployment timing not fully verified"
 topic: "Handbooks"
+apps: [slackbot]
 ---
 
 Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). Slack workspace administration and Nation App regional administration are separate permissions; being a Slack admin does not by itself explain which Nation settings you can edit.

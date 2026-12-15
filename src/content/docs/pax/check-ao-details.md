@@ -4,6 +4,7 @@ description: "Help FNGs and visitors reach the right flag at the right time."
 audience: "PAX"
 reviewStatus: "December 2026 Slack discussion and operations map guidance reviewed"
 topic: "Getting started"
+apps: [map, region-pages]
 ---
 
 The best workout listing gets a new guy to the flag—not just the right parking lot.

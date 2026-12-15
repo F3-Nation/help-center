@@ -9,7 +9,7 @@ export default defineConfig({
     logo: { src: './src/assets-f3-logo.svg', alt: 'F3 Nation', replacesTitle: false },
     description: 'Practical guidance for F3 Nation technology.',
     customCss: ['./src/styles/custom.css'],
-    components: { SiteTitle: './src/components/SiteBrand.astro', ThemeSelect: './src/components/ThemePicker.astro' },
+    components: { MarkdownContent: './src/components/ArticleContent.astro', SiteTitle: './src/components/SiteBrand.astro', ThemeSelect: './src/components/ThemePicker.astro' },
     sidebar: [
       { label: 'Help center', link: '/' },
       { label: 'About this help center', slug: 'overview' },

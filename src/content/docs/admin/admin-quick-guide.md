@@ -4,9 +4,9 @@ description: "Choose the right screen for users, workouts, locations, and region
 audience: "Editor or admin required"
 reviewStatus: "Public pages and/or repository reviewed; authenticated flows not tested"
 topic: "Regional administration"
+apps: [admin]
 ---
 
-<span class="permission-pill">Editor or admin required</span>
 
 Need to update regional records? Start with the right screen, check your scope, and confirm the record before making changes.
 
