@@ -20,13 +20,22 @@ If the option is missing, ask your regional ITQ or Nation App administrator to c
 
 ## Close one date from the Slack calendar
 
-1. In your region’s Slack workspace, open the Nation App’s calendar using `/f3`.
+1. In your region’s Slack workspace, open the Nation App’s calendar by typing `/f3-calendar` and pressing **Send**.
 2. Select the date and AO, and verify the workout’s time and place. Be particularly careful if similarly named workouts appear.
 3. Open that workout’s action menu and choose **Close Event**.
-4. Enter a useful **Reason for Closing**. The field is optional, but treat its text as public-facing: the form says it will be shown to Map users. For example: “Closed today because of icy conditions. Check regional updates before travelling.” Keep personal details, private conversations, and internal operational notes out of it.
+
+<div class="annotated-screenshot">
+<img src="/media/close-event-menu.png" alt="Calendar Home excerpt with an example workout’s three-dot menu open and Close Event available." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:86%;top:39%;width:9%;height:10%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:39%;top:78%;width:60%;height:11%"></span>
+</div>
+
+*Find the date and AO, open the workout’s three-dot menu, and choose Close Event.*
+
+4. Enter a useful **Reason for Closing**. The field is optional, but treat its text as public-facing: the form says it will be shown to Map users. For example: “Icy conditions.” Keep personal details, private conversations, and internal operational notes out of it.
 5. Select **Close Event** to submit. **Cancel** leaves the form without submitting the closure.
-6. Check the refreshed calendar for **Closed** on the intended date. Check a different upcoming date to confirm you did not intend a wider schedule change.
-7. Communicate the cancellation through your region’s usual channels, especially to the assigned Q and PAX who planned to attend. Verify the public Map view too; an old screen or previously posted image is not proof of the current saved state.
+6. Check the refreshed calendar for **Closed** on the intended date.
+7. It's a good idea to communicate the closure using the Slack App (or other app) in the AO channel.
 
 <div class="annotated-screenshot">
 <img src="/media/close-event-reason.png" alt="Close Event form with an optional Reason for Closing, public-facing information hint, Cancel, and Close Event buttons." />
@@ -51,20 +60,33 @@ If the option is missing, ask your regional ITQ or Nation App administrator to c
 | Q assignments and attendance | Closing is not a Q step-down or an attendance-deletion action. Do not assume assignments, HCs, or existing history have been erased. |
 | Existing posts and external copies | Do not rely on a universal cancellation announcement, immediate message edit, or recalled calendar download. Communicate and check the surfaces your region uses. |
 
-Different entry points have different update paths. In particular, do not assume submitting the closing-reason form edits an existing preblast; another calendar action may use a different update path. See [Missing data and delayed updates](../../troubleshooting/changes-not-showing/) for saved records versus older messages and images.
+## How the closure appears on public workout sites
+
+On [map.f3nation.com](https://map.f3nation.com/), a closed occurrence has a **Closed** status. The workout’s details can list that date under **upcoming changes**, and dated status tags distinguish the closure from the regular weekly schedule. A closed selected date does not offer the calendar download. Check the date in the label: closing Saturday does not mean the AO is permanently closed.
+
+On [f3near.me](https://f3near.me/), date-specific nearby results label the occurrence **Closed this day**. Workout details show the closed date in the changes list and use a **Closed** badge in upcoming dates instead of inviting visitors to attend at the usual time. The next-workout calculation skips closed occurrences, so a next-workout summary may point to a later open date rather than the cancelled date.
+
+These sites read the saved event through their own data-loading and refresh paths. Reopen or refresh the relevant view and check the intended date; do not assume an old browser tab has already refreshed. The closing form’s public-information hint is a reason to keep its text safe to share, not a guarantee that both sites display the reason itself.
 
 ## Reopen the same date
 
-1. Open the home-region calendar and find the closed date.
-2. Confirm with local leadership that the workout is going ahead, including its time and location.
-3. Open its menu and select **Reopen Event**. This action does not use the closing-reason confirmation form.
-4. Check that the date is no longer shown as **Closed**, and verify the Q, location, and time before announcing that it is back on.
-5. Tell the same audience that received the cancellation. Do not assume a reopening notification reaches everyone or that a skipped scheduled message will be sent retroactively.
+1. In your region’s Slack workspace, type `/f3-calendar` and press **Send**.
+2. Select the date and AO, and find the closed workout.
+3. Confirm with local leadership that the workout is going ahead, including its time and location.
+4. Open its menu and select **Reopen Event**. This action does not use the closing-reason confirmation form.
+5. Check that the date is no longer shown as **Closed**, and verify the Q, location, and time before announcing that it is back on.
+6. Tell the same audience that received the cancellation. Do not assume a reopening notification reaches everyone or that a skipped scheduled message will be sent retroactively.
+
+<div class="annotated-screenshot">
+<img src="/media/reopen-event-menu.png" alt="Calendar Home excerpt showing the example workout marked Closed and its menu offering Reopen Event." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:56%;width:25%;height:11%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:39%;top:62%;width:60%;height:19%"></span>
+</div>
+
+*Open the same calendar and date, then choose Reopen Event from the closed workout’s menu.*
 
 Reopening changes the closed state; it is not a new workout or a replacement attendance record. Check the resulting event rather than assuming a prior reason or other edited details have been reset.
 
-## Ending a workout permanently is a different task
+## Use this process for one-off closures
 
-Do not close one date expecting every future workout to disappear. Ask the regional administrator to review the recurring definition, future dates, Q commitments, and public listings before retiring a regular workout. Do not deactivate an entire AO or shared location to remove just one schedule.
-
-For a different regular weekday, use [Change a recurring workout’s day of the week](../change-workout-weekday/), including its warning about future Q assignments. For a single-date location change rather than cancellation, use the individual date’s location controls and [check the meeting details](../../pax/check-ao-details/).
+Close or reopen an individual event when a change applies to just one date. To change a series of events—for example, its regular time, location, or weekday—use [Edit a recurring AO event](../change-workout-weekday/).
