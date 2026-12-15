@@ -55,11 +55,8 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 ## How the closure appears on public workout sites
 
-On [map.f3nation.com](https://map.f3nation.com/), a closed occurrence has a **Closed** status. The workout’s details can list that date under **upcoming changes**, and dated status tags distinguish the closure from the regular weekly schedule. A closed selected date does not offer the calendar download. Check the date in the label: closing Saturday does not mean the AO is permanently closed.
-
-On [f3near.me](https://f3near.me/), date-specific nearby results label the occurrence **Closed this day**. Workout details show the closed date in the changes list and use a **Closed** badge in upcoming dates instead of inviting visitors to attend at the usual time. The next-workout calculation skips closed occurrences, so a next-workout summary may point to a later open date rather than the cancelled date.
-
-Refresh the site and check the affected date. Updates may appear at different times on each site. The closing reason may not be displayed.
+- [F3 Nation Map](https://map.f3nation.com/): the event is marked **Closed** for that date.
+- [f3near.me](https://f3near.me/): the event is marked **Closed** or **Closed this day**.
 
 ## Reopen the same date
 
