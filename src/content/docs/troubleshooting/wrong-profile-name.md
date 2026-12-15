@@ -4,6 +4,7 @@ description: "Fix the Nation profile\u2014not just your Slack display name."
 audience: "PAX"
 reviewStatus: "Operations profile guidance reviewed; current authenticated flow not tested"
 topic: "Troubleshooting"
+apps: [me]
 ---
 
 Your Slack display name and Nation profile are not the same setting. If a calendar or attendance record shows the wrong name or home region, check the Nation profile first.

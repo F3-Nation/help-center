@@ -4,6 +4,7 @@ description: "Ask the destination region for a fresh invite before making anothe
 audience: "PAX"
 reviewStatus: "Operations Downrange incident reviewed; invite flow not tested"
 topic: "Troubleshooting"
+apps: [slackbot]
 ---
 
 An approved Downrange request and a working Slack invitation are two different things. The invitation itself can still be unusable.

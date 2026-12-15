@@ -4,6 +4,7 @@ description: "Bring split attendance and history back into one profile."
 audience: "PAX"
 reviewStatus: "Form instructions reviewed; merge process not performed"
 topic: "Profiles and stats"
+apps: [me]
 ---
 
 Two profiles, one PAX? Choose the account you want to keep, then ask authorized support to bring your history together.

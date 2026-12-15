@@ -4,6 +4,7 @@ description: "Cancel one scheduled workout in Slack, explain the closure publicl
 audience: "Admin required"
 reviewStatus: "Source-reviewed draft; Slack Builder capture; live closure not tested"
 topic: "Calendars and Qs"
+apps: [slackbot, map]
 ---
 
 Use **Close Event** for a cancelled workout on one date. It marks that date closed; it does not retire the AO or end its repeating schedule. Use **Reopen Event** if that same workout will go ahead again.

@@ -4,6 +4,7 @@ description: "From your first calendar visit to taking the Q, posting blasts, an
 audience: "PAX"
 reviewStatus: "Source-reviewed draft; production UI and deployment timing not fully verified"
 topic: "Handbooks"
+apps: [slackbot]
 ---
 
 The Nation App brings workout planning and attendance into your regional Slack. Start here, then follow the detailed guides for the task in front of you.

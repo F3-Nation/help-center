@@ -4,6 +4,7 @@ description: "Capture the workout and give every PAX credit for posting."
 audience: "PAX"
 reviewStatus: "Current Slack App SOP reviewed 2026-12-06; authenticated flow not tested"
 topic: "Backblasts"
+apps: [slackbot]
 ---
 
 Record who attended and what happened using the workout’s existing event.

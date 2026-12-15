@@ -4,6 +4,7 @@ description: "Use the F3 organization directory to understand your region and fi
 audience: "PAX"
 topic: "F3 organization"
 reviewStatus: "Source-reviewed organization and support guidance"
+apps: []
 ---
 
 Need help with F3 technology, but not sure who handles it? Start with your region, then use the organization directory to find the people serving the wider organization.

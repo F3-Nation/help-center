@@ -4,6 +4,7 @@ description: "Change a recurring workout’s time, location, weekday, and other 
 audience: "Editor or admin required"
 reviewStatus: "Expanded source review 2026-12-15 UTC; no production schedule change performed"
 topic: "Calendars and Qs"
+apps: [admin, slackbot]
 ---
 
 Edit a recurring event when a change should apply to its repeating workout schedule, rather than one date. Check the AO and series before saving. For a weather cancellation on one date, use [Close or Reopen an AO Event](../close-workout/).

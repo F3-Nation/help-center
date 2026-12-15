@@ -3,6 +3,7 @@ title: F3 Tech Help
 description: Practical answers for PAX and regional administrators.
 audience: Everyone
 reviewStatus: Maintainer review required
+apps: []
 ---
 
 :::note[About this guidance]

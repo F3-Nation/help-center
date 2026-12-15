@@ -4,6 +4,7 @@ description: "Understand automatic Slack member sync, missing home regions, and 
 audience: "Admin"
 reviewStatus: "Source-reviewed draft; production execution not verified"
 topic: "Regional administration"
+apps: [slackbot]
 ---
 
 A PAX who joins a connected regional Slack workspace directly can receive an F3 Nation profile and home region without `/fng` or a recorded workout. This depends on the workspace being connected to the correct region, a usable member email, and successful synchronization. Joining Slack, creating a Nation profile, and recording workout attendance are separate actions.

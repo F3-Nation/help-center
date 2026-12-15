@@ -4,6 +4,7 @@ description: "Save your usual filters or explore workouts in nearby regions."
 audience: "PAX"
 reviewStatus: "Slack thread guidance reviewed 2026-12-06; not a live procedure test"
 topic: "Calendars and Qs"
+apps: [slackbot]
 ---
 
 Use filters to find workouts, save your usual view, or explore events in other regions.

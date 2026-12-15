@@ -1,0 +1,20 @@
+---
+import { appLabels, type AppId } from '../data/apps';
+interface Props { apps: AppId[]; audience?: string }
+const { apps, audience = '' } = Astro.props;
+const permission = /admin|editor/i.test(audience) ? (audience === 'Admin' ? 'Admin required' : audience) : '';
+---
+{(apps.length > 0 || permission) && <div class="app-badges" aria-label="Applies to">{apps.map(app => <span class="app-badge" data-app={app}>{appLabels[app]}</span>)}{permission && <span class="permission-pill">{permission}</span>}</div>}
+<style>
+.app-badges{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 12px}
+.app-badge{display:inline-block;border:1px solid currentColor;border-radius:7px;padding:3px 11px;font-size:.78rem;font-weight:650;font-variant-caps:all-small-caps;letter-spacing:.055em;line-height:1.5;color:#fff;background:var(--app-color);border-color:var(--app-color)}
+
+.app-badge[data-app="slackbot"]{--app-color:#176b72}
+.app-badge[data-app="me"]{--app-color:#1d4ed8}
+.app-badge[data-app="map"]{--app-color:#267238}
+.app-badge[data-app="admin"]{--app-color:#9a3412}
+.app-badge[data-app="auth"]{--app-color:#9d174d}
+.app-badge[data-app="region-pages"]{--app-color:#5319e7}
+.app-badge[data-app="homepage"]{--app-color:#475569}
+.app-badge[data-app="api"]{--app-color:#854d0e}
+</style>

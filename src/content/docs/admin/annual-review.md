@@ -4,6 +4,7 @@ description: "Find records due for review and record checked location and event 
 audience: "Editor or admin required"
 reviewStatus: "Targeted source review and public due-list observation; authenticated saves not tested"
 topic: "Regional administration"
+apps: [admin]
 ---
 
 Check that your region’s records are still accurate, then record when you reviewed them. Opening a record or changing another field does not itself complete an annual review.
