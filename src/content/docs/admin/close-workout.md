@@ -12,8 +12,7 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 - Check the AO and date.
 - Regional F3 Nation App admins and PAX assigned as Site Q can close events. Being the workout’s Q or a Slack workspace admin does not grant this access.
-- Site Qs can access these controls across their region.
-- Need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
+- Site Qs can close events for any AO
 
 ## Close one date from the Slack calendar
 
@@ -87,3 +86,5 @@ Reopening keeps the same event. Check its time, location, Q, and attendance deta
 ## Use this process for one-off closures
 
 Close or reopen an individual event when a change applies to just one date. To change a series of events—for example, its regular time, location, or weekday—use [Edit a recurring AO event](../change-workout-weekday/).
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
