@@ -128,6 +128,6 @@ Give the series a useful name and description. Review whether it should be priva
 
 Open `/f3-calendar` and check upcoming workout dates, times, and locations. Check more than the first date to confirm the repeating pattern.
 
-To change the schedule later, use [Edit a recurring AO event](../change-workout-weekday/). To move just one date, use [Create, edit, or reschedule a single AO event](../manage-single-events/).
+To change the schedule later, use [Edit a recurring AO event](../edit-recurring-event/). To move just one date, use [Create, edit, or reschedule a single AO event](../manage-single-events/).
 
 Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

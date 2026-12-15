@@ -18,7 +18,7 @@ Each batch needs source checks for changed behavioral claims, maintained source 
 | [admin-quick-guide](../src/content/docs/admin/admin-quick-guide.md) | admin | 647 | Inventory only; review pending |
 | [annual-review](../src/content/docs/admin/annual-review.md) | admin | 519 | Inventory only; review pending |
 | [attendance-api-migration](../src/content/docs/admin/attendance-api-migration.md) | admin | 584 | Inventory only; review pending |
-| [change-workout-weekday](../src/content/docs/admin/change-workout-weekday.md) | admin | 1000 | Inventory only; review pending |
+| [edit-recurring-event](../src/content/docs/admin/edit-recurring-event.md) | admin | 1000 | Inventory only; review pending |
 | [close-workout](../src/content/docs/admin/close-workout.md) | admin | 717 | Recent reference; reassess only if needed |
 | [custom-reporting](../src/content/docs/admin/custom-reporting.md) | admin | 412 | Inventory only; review pending |
 | [fng-invite-setup](../src/content/docs/admin/fng-invite-setup.md) | admin | 459 | Inventory only; review pending |
