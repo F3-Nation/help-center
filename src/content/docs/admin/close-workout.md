@@ -63,9 +63,8 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 1. In any channel in your region's Slack Workspace, type `/f3-calendar` and press send to open the region's calendar.
 2. Select the date and AO, and find the closed workout.
 3. Confirm that the workout is going ahead at the listed time and location.
-4. Open its menu and select **Reopen Event**. This action does not use the closing-reason confirmation form.
-5. Check that the date is no longer shown as **Closed**, and verify the Q, location, and time before announcing that it is back on.
-6. Let the AO channel know the workout is back on. Previously skipped automated messages may not be sent again.
+4. Open its menu and select **Reopen Event**.
+5. Check that the event is open and its Q, time, and location are correct, then let the AO channel know the workout is back on.
 
 <div class="annotated-screenshot">
 <img src="/media/reopen-event-menu.png" alt="Calendar Home excerpt showing the example workout marked Closed and its menu offering Reopen Event." />
