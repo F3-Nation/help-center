@@ -6,16 +6,21 @@ reviewStatus: "Draft guidance; live flow not tested"
 topic: "Getting started"
 ---
 
-Your regional Slack workspace puts the Nation App’s tools close at hand. Use the full commands below to get where you need to go.
+Use these commands in your region’s Slack workspace to open the F3 Nation App’s tools.
 
-## Get started
+## Open a tool
 
-1. Check that you are in a workspace where the F3 Nation app is installed.
-2. Type `/f3-calendar` and press Send to open workouts.
-3. Use `/f3-nation-settings` for profile and regional settings, `/preblast` for preblasts, or `/backblast` for backblasts.
-4. You can also mention @F3 Nation to open its quick-access menu.
-5. If your region has a calendar channel, its posts and buttons offer another starting point without memorizing commands.
+1. Open any channel in a workspace where the F3 Nation App is installed.
+2. Type the full command and press **Send**.
 
+| What you want to do | Command |
+| --- | --- |
+| Find workouts or take the Q | `/f3-calendar` |
+| Open settings | `/f3-nation-settings` |
+| Write a preblast | `/preblast` |
+| Write a backblast | `/backblast` |
+
+Regional settings require the appropriate app access.
 
 <div class="annotated-screenshot">
 <img src="/media/settings-doors.png" alt="Form excerpt illustration: The settings menu separates personal details from regional administration." />
@@ -24,10 +29,6 @@ Your regional Slack workspace puts the Nation App’s tools close at hand. Use t
 
 *Form excerpt illustration: The settings menu separates personal details from regional administration.*
 
-:::caution
-Typing a partial command can produce different suggestions across Slack clients. Use the full command when suggestions do not help.
-:::
-
 ## Visiting another region
 
 For travel or posting downrange, use [Downrange to get a Slack invite](../downrange-slack-invite/).
@@ -35,3 +36,5 @@ For travel or posting downrange, use [Downrange to get a Slack invite](../downra
 ## Helpful links
 
 - [F3 Nation Slack App SOP and manual](https://docs.google.com/document/d/16QqF8N9D2jSPk-GuJMlwz0kKqtV3cde8siWqWMB21aY/edit)
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).

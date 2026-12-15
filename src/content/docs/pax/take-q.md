@@ -6,16 +6,16 @@ reviewStatus: "Draft guidance; live flow not tested"
 topic: "Calendars and Qs"
 ---
 
-Ready to lead? Find an open spot on the calendar, check the details, and put your name down.
+Use the Slack calendar to sign up to lead a workout.
 
 ## Get started
 
-1. Open `/f3-calendar`.
-2. Use filters to select the AO or location and Show only open Q slots.
-3. Want to take a Q farther into the future than the list currently shows? Set **Start Search Date** to a future date to look for workouts from that date onward.
-4. Check the date, start time, and location, then open More (…) and choose Take Q.
-5. Use Show only my events to confirm the workout appears among your Qs.
-6. Edit the preblast to explain the workout and required gear.
+1. In any channel in your region’s Slack workspace, type `/f3-calendar` and press **Send**.
+2. Select the AO or location and turn on **Show only open Q slots**.
+3. For a later workout, set **Start Search Date** to the date you want to search from.
+4. Check the date, start time, and location, then open its **…** menu and choose **Take Q**.
+5. Turn off **Show only open Q slots**, then turn on **Show only my events** and check that you are listed as Q.
+6. [Write a preblast](../preblast/) to explain the workout and required gear.
 
 <div class="annotated-screenshot">
 <img src="/media/calendar-filters.png" alt="Illustrative calendar filter controls with synthetic example data." />
@@ -32,18 +32,32 @@ Ready to lead? Find an open spot on the calendar, check the details, and put you
 
 *Menu illustration: open … on the intended workout and choose Take Q.*
 
-:::caution
-A slot disappearing from the open-slot list is expected after you claim it.
-:::
+After you take the Q, the workout no longer appears in the open-slot list.
+
+## Take the Q in a nearby region
+
+You can sign up from your own region’s Slack calendar when the host region allows it.
+
+1. Open `/f3-calendar` in your region’s Slack workspace.
+2. Expand the filters if they are hidden. Select a region under **Nearby regions**, or search for it under **Other regions**.
+3. Clear any AO or location filters that would exclude the workout, then turn on **Show only open Q slots**.
+4. Find the workout, check its region, AO, date, time, and location, then choose **Take Q** from its **…** menu.
+5. Turn off **Show only open Q slots**, turn on **Show only my events**, and check that you are listed as Q.
+
+**Take Q** appears only when the slot is open and the host region has enabled **Take Q from other regions’ calendars**. If it is missing, contact your [Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help) for help coordinating with the host region.
+
+After signup, you can [edit the event’s preblast from your home calendar](../calendar-views/#edit-a-preblast-for-another-region). This does not give you access to every tool in the host region’s Slack workspace.
 
 ## HC and Q assignments are different
 
-If you are already the Q or a Co-Q, **Un-HC** does not remove that assignment. Ask an authorized event editor to change the leader assignment if you can no longer lead; do not assume removing an HC makes the Q slot available.
+**Un-HC** does not remove a Q or Co-Q assignment. If you can no longer lead, ask your Regional ITQ for help changing the assignment.
 
 ## If someone else takes the Q first
 
-Another PAX may claim an open slot while you are viewing it. If signup reports that the Q is already taken, reopen the event to check its current assignment; do not assume your signup succeeded or keep retrying the old button. Coordinate with the assigned Q if you want to help.
+If signup says the Q is already taken, reopen the event to check the assigned Q. Coordinate with that PAX if you want to help.
 
 ## Helpful links
 
 - [F3 Nation Slack App SOP and manual](https://docs.google.com/document/d/16QqF8N9D2jSPk-GuJMlwz0kKqtV3cde8siWqWMB21aY/edit)
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
