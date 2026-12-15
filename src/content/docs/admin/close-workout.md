@@ -48,13 +48,10 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 | Event record | The individual date is marked closed. The closing reason is recorded with that date. The event is not deleted. |
 | Recurring schedule and AO | This action does not end the repeating schedule, deactivate the AO, or move the venue. |
 | Slack calendar | The date displays **Closed** instead of the usual Q/HC details. Authorized home-region users receive **Reopen Event** rather than ordinary open-event actions. |
-| Public explanation | Treat the closing reason as public-facing Map information. Check the public view after the change. |
-| Automated preblast sender | Closed events are skipped when the scheduled sender evaluates them. Closing cannot unsend a message already delivered. |
+| Map | The F3 Nation Map and f3near.me will show the event closed. |
+| Automated preblasts | Closed events are skipped when the scheduled sender evaluates them. Closing cannot unsend a message already delivered. |
 | Preblast reminders | Closed dates are excluded from the reminder query. A reminder already sent is not recalled. |
 | Q lineups and calendar images | Their generators label closed dates **CLOSED**. This does not mean every existing posted message or image changes immediately. |
-| Missing Backblasts | Closed workouts are excluded. A stale **Notify Q** action checks again and skips a now-closed workout. |
-| Q assignments and attendance | The assigned Q, HCs, and existing attendance records are kept. |
-| Existing posts and external copies | Previously posted messages, images, and downloaded calendar entries may still show the old information. Post the closure in the AO channel. |
 
 ## How the closure appears on public workout sites
 
