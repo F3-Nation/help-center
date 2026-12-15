@@ -37,16 +37,16 @@ F3 Admin requires **Editor permission or higher for the workout’s AO**, direct
 
 Open `/f3-nation-settings`, then **Calendar Management** → **Manage Series**. Select the intended series to edit. Available fields include **AO**, **Default Location**, **Default Event Type**, **Default Event Tag**, **Start Time**, **End Time**, **Series Name**, and **Description**.
 
-The existing-series editor does not expose weekdays, frequency, interval, week-of-month, start date, or end date. Do not create another series simply to work around a missing edit field. Use the appropriate Admin route or ask your regional helper.
+The existing-series editor does not expose weekdays, frequency, interval, week-of-month, start date, or end date. For those changes, use F3 Admin or ask your regional helper.
 
 Review **Options** separately:
 
-- **Make event private** hides the series from Maps and Region Pages; it is not a universal confidentiality control.
+- **Make event private** hides the series from Maps and Region Pages; other tools may still have access to its data.
 - **Exclude stats from PAX Vault** changes that product’s reporting; the data can still be queried in BigQuery or custom dashboards.
 - **Do not send auto-preblasts** opts this series out of automated preblasts.
 - **Highlight on Special Events List** highlights the series in the calendar image channel when enabled.
 
-Save the intended change and inspect upcoming dates. Existing posted images and messages are separate from the saved schedule; do not assume they all change immediately. Check tags before saving: the checked API-backed series editor cannot preload saved event tags, so an empty tag field is not proof the series never had one.
+Save the intended change and inspect upcoming dates. Previously posted images and messages may still show the old schedule. Check tags before saving: the checked API-backed series editor cannot preload saved event tags, so an empty tag field is not proof the series never had one.
 
 ## Change a recurring workout’s day of the week
 
