@@ -11,7 +11,7 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 ## Before you start
 
 - Check the AO and date.
-- You need a regional Nation App admin role or an assigned **Site Q** position in that region.
+- Regional F3 Nation App admins and PAX assigned as Site Q can close events
 - Use the Slack account linked to your Nation profile. Being the workout’s Q or a Slack workspace admin does not grant this access.
 - Site Qs can access these controls across their region.
 - Need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
