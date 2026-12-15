@@ -276,7 +276,7 @@ Review these independent options before saving:
 - **Do not send auto-preblasts:** opts the series out of generic automated preblasts.
 - **Highlight on Special Events List:** highlights it in the calendar image channel when enabled.
 
-For a one-day weather move, inspect the individual date instead of rewriting the repeating schedule. To cancel one date, follow [Close or Reopen an AO Event](../close-workout/), including who has authority, the public closing reason, and which calendars, reminders, and reports change. Closing one date does not end its recurring schedule.
+To reschedule one workout or change its time or location for one day, use [Manage or reschedule a single AO event](../manage-single-events/). To cancel one date, follow [Close or Reopen an AO Event](../close-workout/), including who has authority, the public closing reason, and which calendars, reminders, and reports change. Closing one date does not end its recurring schedule.
 
 ### Location editor
 
