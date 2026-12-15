@@ -52,6 +52,21 @@ Write like a helpful person explaining the task to another PAX. Say what to do, 
 
 Prefer “Confirm the correct AO and date before closing the event” over “Having a control available is not a substitute for your region’s decision about whether the workout should run.” Keep implementation and review-process details out of reader instructions unless they help the reader complete the task.
 
+## Build a clear task guide
+
+Use [Manage or reschedule a single AO event](../admin/manage-single-events/) and [Close or Reopen an AO Event](../admin/close-workout/) as examples. Apply this approach to human-written and agent-assisted articles:
+
+1. **Lead with the task.** State what the reader can do and whether it changes one event or a recurring series.
+2. **Keep prerequisites short.** Use bullets for required access and anything the reader needs ready. Name the actual application role; distinguish it from a leadership title when that matters.
+3. **Show the whole path.** Start with the full command or entry point, then name the menus and buttons in order. Use the same path for related actions such as closing and reopening.
+4. **Write actions, not commentary.** Use short numbered steps, one action or closely related action group per step. Put field choices in bullets and several options in a small table. Give one short example where useful; remove repeated checks and explanations.
+5. **Place screenshots beside the relevant steps.** Show how to reach the control as well as what to change. Use a consistent synthetic example throughout. Follow the [Slack capture standard](#standard-slack-preview-capture); keep complete relevant controls visible and explain any omitted fields in review evidence.
+6. **Finish with the result.** Say what to check after saving and what changed. Describe specific consequences briefly, without adding speculative warnings or implementation details.
+7. **Link related tasks.** Link from the handbook to the focused guide, and link to existing guides for closures or recurring changes instead of repeating them. End help instructions with “Still need help?” and [Find your Regional ITQ](../pax/organization-and-itqs/#quick-start-find-someone-who-can-help); keep fallback support instructions in that destination.
+8. **Make it findable.** Use reader terms naturally in the title, description, headings, and text—for example, “reschedule,” “change time,” and “move a workout.” The current homepage searches article text; do not add unsupported tag fields or a list of stuffed keywords. Try those searches in the preview and confirm the guide appears.
+
+Before submitting, follow the verification and reviewer checklists below, including phone and desktop views of both the standalone article and homepage reader. Keep source revisions, capture details, and untested behavior in review evidence rather than turning the article into a report about how it was written.
+
 ## Audience, topic, and location
 
 Use the existing article metadata and nearby articles as your reference:
