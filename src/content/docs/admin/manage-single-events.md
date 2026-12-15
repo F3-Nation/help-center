@@ -1,18 +1,21 @@
 ---
-title: Manage or reschedule a single AO event
-description: "Use Slack’s Manage Single Events to add a workout, change its date or time, or move it to another location for one day."
-audience: Admin required
+title: Create, edit, or reschedule a single AO event
+description: "Create a one-off workout in Slack or F3 Admin, or reschedule an existing event in Slack."
+audience: Editor or admin required
 reviewStatus: Source-reviewed; live save not tested
 topic: Calendars and Qs
-apps: [slackbot]
+apps: [slackbot, admin]
 ---
 
-Use **Manage Single Events** for a one-off reschedule or other change to one workout. It does not change the recurring schedule.
+Create a one-off event with Slack’s **Manage Single Events** or F3 Admin’s **Event instances**. Use the Slack editing steps below to reschedule a workout or edit one date. It does not change the recurring schedule.
 
 ## Before you start
 
-- Regional F3 Nation App admin access is required. A Site Q assignment alone does not grant access to these settings.
-- Confirm the AO and the original event date.
+- **Slack:** regional F3 Nation App admin access is required.
+- **F3 Admin:** creating an event instance requires Editor permission or higher for its AO, directly or through its parent organizations. A Site Q assignment alone does not grant these settings permissions.
+- Confirm the AO and event date. Before adding a workout, check that it is not already scheduled.
+
+For a repeating workout, use [Create a recurring AO event](../create-recurring-event/). For a one-off workout without admin access, see [Create a one-off event with a preblast or backblast](../../pax/track-preruns/).
 
 ## Open Manage Single Events
 
@@ -59,7 +62,9 @@ Use **Manage Single Events** for a one-off reschedule or other change to one wor
 
 *The location, date, and time fields for a one-day change.*
 
-## Add a single event
+<span id="add-a-single-event"></span>
+
+## Create a single event
 
 1. Open **Manage Single Events** and select **Add Single Event**.
 2. Choose the **AO**, **Location**, and **Event Type**.
@@ -67,7 +72,40 @@ Use **Manage Single Events** for a one-off reschedule or other change to one wor
 4. Review the options and select **Submit**.
 5. Check the event in `/f3-calendar`.
 
-## Other fields and options
+## Create a single event in F3 Admin
+
+1. Open [F3 Admin Event instances](https://admin.f3nation.com/event-instances) and sign in. Select **Add Event Instance**.
+2. Choose **Region** and **AO**, then enter **Start date** and the workout’s times. Choose **Location** and **Event types** as needed.
+
+<div class="annotated-screenshot">
+<img src="/media/create-single-admin-details.png" alt="Add Event Instance showing an example region, AO, date, time, location, and event type." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:4%;top:34%;width:92%;height:39%"></span>
+</div>
+
+*Example: a one-off Saturday workout, January 9, from 7–8 AM.*
+
+3. For a standalone workout, leave **Series** unselected and **Series exception** set to **None**. Adding an event instance does not create a repeating schedule.
+
+<div class="annotated-screenshot">
+<img src="/media/create-single-admin-series.png" alt="Optional Series left unselected and Series exception set to None." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:4%;top:3%;width:92%;height:92%"></span>
+</div>
+
+*Leave the series association empty for a standalone event.*
+
+4. Review **Visibility**, **Status**, and **Highlight**. Add **Name** and **Description** if useful; an empty name defaults from the AO and event type.
+5. Select **Save**. Check the saved date in **Event instances** and `/f3-calendar`.
+
+<div class="annotated-screenshot">
+<img src="/media/create-single-admin-save.png" alt="Single-event visibility, status, highlight, example name, description, and Save." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:51%;top:88%;width:44%;height:8%"></span>
+</div>
+
+*Review the single workout’s details and save it.*
+
+<span id="other-fields-and-options"></span>
+
+## Other fields and options in Slack
 
 | Field or option | What it does |
 | --- | --- |
@@ -81,6 +119,8 @@ Use **Manage Single Events** for a one-off reschedule or other change to one wor
 
 - To cancel one date or restore a cancelled workout, use [Close or Reopen an AO Event](../close-workout/). Site Qs can use that calendar route too.
 - **Delete** deactivates the event. Use **Close** for a cancellation instead.
+
+To create a repeating workout, use [Create a recurring AO event](../create-recurring-event/).
 
 For changes to the regular time, location, weekday, or other recurring settings, use [Edit a recurring AO event](../change-workout-weekday/).
 
