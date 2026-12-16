@@ -1,30 +1,81 @@
 ---
 title: "Rename a region"
-description: "Change a region’s name in F3 Admin without creating a new record or replacing its Slack workspace connection."
+description: "Change a region’s name in Slack or F3 Admin without creating a new record or replacing its Slack workspace connection."
 audience: "Editor or admin required"
 reviewStatus: "Source-reviewed draft; authenticated changes not tested"
 topic: "Regional administration"
 apps: [admin, slackbot]
 ---
 
-If only the name is changing, edit the existing region in F3 Admin. **Add Region** creates a separate record with a different ID.
+To rename a region, edit its existing record **once**, in Slack or F3 Admin. For example, change Example Valley to Example North rather than using **Add Region**.
 
-A rename keeps the region’s ID. The existing Slack workspace connection uses that ID, not the region name. Changing the name alone leaves the connection and past workout records in place. It doesn’t rename the Slack workspace or move any AOs (Areas of Operations).
+A rename keeps the region’s ID, so the existing Slack workspace connection and past workout records stay in place. It doesn’t rename the Slack workspace or move any AOs (Areas of Operations). If some AOs are leaving, see [Split a region](../split-region/).
 
-## Change the region name
+## Rename in Slack
 
-You need **Editor** or **Admin** access for the region in F3 Admin, either directly or through a parent organization. Slack workspace admin access alone isn’t enough.
+Use this option if you’re a regional Nation App admin in the connected workspace. Being a Slack workspace admin alone doesn’t grant that access.
+
+1. In the workspace connected to the region you want to rename, run `/f3-nation-settings`.
+2. Under **Region Management**, select **Region Info**.
+
+<div class="annotated-screenshot">
+<img src="/media/region-slack-menu.png" alt="F3 Nation Settings with Region Info beside SLT Settings under Region Management." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:69%;width:43%;height:7%"></span>
+</div>
+
+*Choose Region Info, not SLT Settings.*
+
+3. In **Edit Region**, confirm the current **Region Title**, then replace it with the new name.
+4. Check **Region Admins** before submitting. This form also saves the admin list. Removing someone from the list can remove their regional admin access. If anyone is missing, close the form and use F3 Admin for a name-only change.
+
+<div class="annotated-screenshot">
+<img src="/media/region-slack-title.png" alt="Edit Region showing Example North in Region Title, the Region Admins selector and Submit." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:4.5%;top:17.5%;width:90%;height:5.5%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:4.5%;top:72%;width:90%;height:5.5%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:80.5%;top:91.5%;width:14%;height:5%"></span>
+</div>
+
+*Change the title and keep the existing admins selected.*
+
+5. Leave the other settings unchanged and select **Submit**. Reopen **Region Info** to confirm the new title and the admin list.
+
+## Rename in F3 Admin
+
+You need **Editor** or **Admin** access for the region, directly or through a parent organization. Use this route if you have Editor access but don’t see **Region Info** in Slack.
 
 1. Sign in to [Regions in F3 Admin](https://admin.f3nation.com/regions).
 2. Search for the current name and select the region’s row.
-3. In **Edit Region**, note the **ID** so you can confirm the same record afterward.
-4. Change **Name** only. Leave **Area or Territory** and **Status** unchanged.
-5. Select **Save Changes**.
 
-## Check the result
+<div class="annotated-screenshot">
+<img src="/media/region-admin-find.png" alt="Regions search showing Example Valley in Example Area." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:3%;top:7%;width:46%;height:18%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:3%;top:80%;width:61%;height:16%"></span>
+</div>
 
-Search for the new name and reopen the region. Confirm the **ID** matches the one you noted. If you use Slackbot, check a familiar workout in the existing workspace. If you can’t save, ask a regional admin to [check your access](../give-regional-access/) rather than adding another region.
+*Check the name and area before opening the row.*
 
-If some AOs are leaving, follow [Split a region](../split-region/) for the separate steps to move them.
+3. In **Edit Region**, note the **ID**. Change **Name** only. Leave **Area or Territory** and **Status** unchanged.
+
+<div class="annotated-screenshot">
+<img src="/media/region-admin-rename.png" alt="Edit Region with ID 4100 and Example North in the Name field." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:65%;width:42%;height:27%"></span>
+</div>
+
+*The name changes, but the ID stays the same.*
+
+4. Select **Save Changes**.
+
+<div class="annotated-screenshot">
+<img src="/media/region-admin-save.png" alt="Cancel and Save Changes at the bottom of the F3 Admin form." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:23%;width:42%;height:54%"></span>
+</div>
+
+*Select Save Changes to keep the edit.*
+
+5. Search for the new name and reopen the region. Confirm the **ID** matches the one you noted.
+
+## If the change doesn’t appear
+
+Reopen the record in the tool you used. If you can’t save, ask a regional admin to [check your access](../give-regional-access/) rather than adding another region.
 
 Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
