@@ -108,7 +108,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review. Homepage notice maintenance instructions added with expiry semantics; independent implementation review completed with no remaining actionable findings; no application-wide accuracy baseline advanced. Plain-language writing guidance added on 2026-12-15 UTC; Slack and web path coverage and screenshots clarified on 2026-12-16 UTC. Editorial policy only; no application accuracy baseline advanced."
+      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review. Homepage notice maintenance instructions added with expiry semantics; independent implementation review completed with no remaining actionable findings; no application-wide accuracy baseline advanced. Plain-language writing guidance added on 2026-12-15 UTC; Slack and web path coverage and full-context web screenshots clarified on 2026-12-16 UTC. Editorial policy only; no application accuracy baseline advanced."
     },
     {
       "article": "src/content/docs/overview.md",
@@ -827,7 +827,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Reviewed name-only edits, role scope, stable record IDs, Slack associations and workout references. Reviewed Slack Region Info and admin replacement. Builder excerpts omit unrelated menu groups and fields after Region Admins; no member selections shown. Admin UI crops with browser-local example values and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
+      "limitations": "Reviewed name-only edits, role scope, stable record IDs, Slack associations and workout references. Reviewed Slack Region Info and admin replacement. Builder excerpts omit unrelated menu groups and fields after Region Admins; no member selections shown. Full Admin dialogs and tables with browser-local example values, unrelated data and logos removed and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
     },
     {
       "article": "src/content/docs/admin/split-region.md",
@@ -862,7 +862,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Reviewed region creation, AO destination access and location handling. Historical report grouping and individual workspace configurations were not verified. Reviewed Slack AO scope and connection request/approval. Builder-only Close controls omitted on connection screens. Admin capture shows unavailable parent access. Admin UI crops with browser-local example values and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
+      "limitations": "Reviewed region creation, AO destination access and location handling. Historical report grouping and individual workspace configurations were not verified. Reviewed Slack AO scope and connection request/approval. Builder-only Close controls omitted on connection screens. Admin capture shows unavailable parent access. Full Admin dialogs and tables with browser-local example values, unrelated data and logos removed and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
     }
   ]
 }

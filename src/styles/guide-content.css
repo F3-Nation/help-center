@@ -35,4 +35,6 @@
 
 :is(.sl-markdown-content,#reader-content) .annotated-screenshot{position:relative;width:min(100%,340px);margin:24px auto}
 :is(.sl-markdown-content,#reader-content) .annotated-screenshot img{width:100%;margin:0}
+:is(.sl-markdown-content,#reader-content) .annotated-screenshot:is(.web-form,.web-table){display:block;width:min(100%,520px);cursor:zoom-in}
+:is(.sl-markdown-content,#reader-content) .annotated-screenshot.web-table{width:100%}
 .screenshot-highlight{position:absolute;box-sizing:border-box;outline:2px solid #c62828;outline-offset:3px;border-radius:3px;pointer-events:none}

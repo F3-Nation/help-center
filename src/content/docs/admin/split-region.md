@@ -24,22 +24,24 @@ List each AO, its destination region and the locations of its upcoming workouts.
 ## Add each new region in F3 Admin
 
 1. Open [Regions in F3 Admin](https://admin.f3nation.com/regions) and search for the destination name. If the correct region already exists, use it instead of adding a duplicate.
-2. Select **Add Region** above the table.
+2. If there’s no match, check the filters and confirm the region doesn’t already exist. Only then select **Add Region** above the table.
 
-<div class="annotated-screenshot">
-<img src="/media/region-admin-add.png" alt="Add Region above the Columns menu in F3 Admin." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:57%;top:15%;width:37%;height:31%"></span>
-</div>
+<a class="annotated-screenshot web-table" href="/media/region-admin-add.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: Regions page with no results for Example South, Active and Only Mine filters, and Add Region at the top right.">
+<img src="/media/region-admin-add.png" alt="Regions page with no results for Example South, Active and Only Mine filters, and Add Region at the top right." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:19.5%;top:20.5%;width:15%;height:8%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:85.8%;top:6.8%;width:10.8%;height:8.2%"></span>
+</a>
 
-*Use Add Region only for a new destination.*
+*The Active and Only Mine filters can hide an existing region. Select any F3 Admin screenshot to enlarge it.*
 
 3. Enter the **Name** and choose the correct **Area or Territory**. If the list is disabled and says no active editable Area or Territory is available, ask an editor or admin for that Area or Territory to add the region.
 
-<div class="annotated-screenshot">
-<img src="/media/region-admin-create.png" alt="Add Region with Example South entered and no editable Area or Territory available." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:33%;width:42%;height:13%"></span>
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:55%;width:43%;height:39%"></span>
-</div>
+<a class="annotated-screenshot web-form" href="/media/region-admin-create.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: Add Region form with Example South in Name, no editable Area or Territory, Active status and Save Changes.">
+<img src="/media/region-admin-create.png" alt="Add Region form with Example South in Name, no editable Area or Territory, Active status and Save Changes." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:10%;width:40%;height:3.2%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:8%;top:15.5%;width:40%;height:10.5%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:91%;width:40%;height:3.2%"></span>
+</a>
 
 *Example South needs an eligible parent before you can save it.*
 
@@ -51,32 +53,25 @@ Moving an AO copies its series locations into the destination region and points 
 
 1. Open [AOs in F3 Admin](https://admin.f3nation.com/aos). Search for the AO and check its current **Region** before selecting the row.
 
-<div class="annotated-screenshot">
-<img src="/media/region-admin-find-ao.png" alt="AO search showing Example Park under Example North." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:3%;top:6%;width:47%;height:18%"></span>
-<span class="screenshot-highlight" aria-hidden="true" style="left:3%;top:81%;width:85%;height:15%"></span>
-</div>
+<a class="annotated-screenshot web-table" href="/media/region-admin-find-ao.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: AOs page with Example Park in the search box and Example North in the Region column of its row.">
+<img src="/media/region-admin-find-ao.png" alt="AOs page with Example Park in the search box and Example North in the Region column of its row." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:2.2%;top:24%;width:21%;height:10%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:2.5%;top:64%;width:28%;height:10%"></span>
+</a>
 
 *Check the current region before moving Example Park.*
 
 2. In **Edit AO**, change **Region** to the destination.
 
-<div class="annotated-screenshot">
-<img src="/media/region-admin-move.png" alt="Edit AO showing Example Park with Example South selected in Region." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:79%;width:43%;height:15%"></span>
-</div>
+<a class="annotated-screenshot web-form" href="/media/region-admin-move.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: Edit AO form for Example Park with Example South selected in Region and Save Changes above Deactivate AO.">
+<img src="/media/region-admin-move.png" alt="Edit AO form for Example Park with Example South selected in Region and Save Changes above Deactivate AO." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:8%;top:19%;width:40%;height:3.5%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:84.8%;width:40%;height:3.5%"></span>
+</a>
 
-*Change the AO’s region, not its name.*
+*Change the Region for Example Park, then use Save Changes above Deactivate AO.*
 
 3. Select **Save Changes**.
-
-<div class="annotated-screenshot">
-<img src="/media/region-admin-save.png" alt="Cancel and Save Changes at the bottom of the F3 Admin form." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:23%;width:42%;height:54%"></span>
-</div>
-
-*Select Save Changes to keep the edit.*
-
 4. Find the AO under its new region. Compare its upcoming workouts and locations with your list before moving the next AO.
 
 If a move fails or a workout appears at the wrong location, note the AO, both region names and the affected dates for your Regional ITQ.

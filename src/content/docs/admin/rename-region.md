@@ -46,32 +46,25 @@ You need **Editor** or **Admin** access for the region, directly or through a pa
 1. Sign in to [Regions in F3 Admin](https://admin.f3nation.com/regions).
 2. Search for the current name and select the region’s row.
 
-<div class="annotated-screenshot">
-<img src="/media/region-admin-find.png" alt="Regions search showing Example Valley in Example Area." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:3%;top:7%;width:46%;height:18%"></span>
-<span class="screenshot-highlight" aria-hidden="true" style="left:3%;top:80%;width:61%;height:16%"></span>
-</div>
+<a class="annotated-screenshot web-table" href="/media/region-admin-find.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: Regions page with Example Valley in the search box and its full row under the Region, Area and Sector headings.">
+<img src="/media/region-admin-find.png" alt="Regions page with Example Valley in the search box and its full row under the Region, Area and Sector headings." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:2.2%;top:24%;width:16%;height:10%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:2.5%;top:64%;width:33%;height:10%"></span>
+</a>
 
-*Check the name and area before opening the row.*
+*Check the name and area before opening the row. Select any F3 Admin screenshot to enlarge it.*
 
 3. In **Edit Region**, note the **ID**. Change **Name** only. Leave **Area or Territory** and **Status** unchanged.
 
-<div class="annotated-screenshot">
-<img src="/media/region-admin-rename.png" alt="Edit Region with ID 4100 and Example North in the Name field." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:65%;width:42%;height:27%"></span>
-</div>
+<a class="annotated-screenshot web-form" href="/media/region-admin-rename.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: Edit Region form showing ID 4100, Example North in Name and Save Changes above Deactivate Region.">
+<img src="/media/region-admin-rename.png" alt="Edit Region form showing ID 4100, Example North in Name and Save Changes above Deactivate Region." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:9.2%;width:40%;height:3.1%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:87%;width:40%;height:3%"></span>
+</a>
 
-*The name changes, but the ID stays the same.*
+*Check the ID and new name, then use Save Changes above Deactivate Region.*
 
 4. Select **Save Changes**.
-
-<div class="annotated-screenshot">
-<img src="/media/region-admin-save.png" alt="Cancel and Save Changes at the bottom of the F3 Admin form." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:52%;top:23%;width:42%;height:54%"></span>
-</div>
-
-*Select Save Changes to keep the edit.*
-
 5. Search for the new name and reopen the region. Confirm the **ID** matches the one you noted.
 
 ## If the change doesn’t appear
