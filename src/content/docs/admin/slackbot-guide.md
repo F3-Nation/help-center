@@ -20,7 +20,7 @@ Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). Slack
 
 [Installation and regional connection](../install-connect/)
 
-Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a name change or [Split a region](../split-region/) if some AOs are moving.
+Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a name change or [Split/Starfish a Region](../split-region/) if some AOs are moving.
 
 ## Settings menu: where each option belongs
 

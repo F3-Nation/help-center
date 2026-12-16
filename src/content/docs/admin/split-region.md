@@ -1,5 +1,5 @@
 ---
-title: "Split a region"
+title: "Split/Starfish a Region"
 description: "Decide which region keeps the existing Slack connection, add the other regions and move each AO to its new region in F3 Admin."
 audience: "Editor or admin required"
 reviewStatus: "Source-reviewed draft; authenticated changes not tested"
