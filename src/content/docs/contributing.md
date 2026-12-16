@@ -59,9 +59,9 @@ Use [Manage or reschedule a single AO event](../admin/manage-single-events/) and
 
 1. **Lead with the task.** State what the reader can do and whether it changes one event or a recurring series.
 2. **Keep prerequisites short.** Use bullets for required access and anything the reader needs ready. Name the actual application role; distinguish it from a leadership title when that matters.
-3. **Show the whole path.** Start with the full command or entry point, then name the menus and buttons in order. Use the same path for related actions such as closing and reopening.
+3. **Show the whole path.** Start with the full command or entry point, then name the menus and buttons in order. When both Slack and the web UI support a task, show both paths in clearly labeled sections. Give each path’s required access, steps and result. If only part of the task is available in one tool, explain where to switch and why. Use the same path for related actions such as closing and reopening.
 4. **Write actions, not commentary.** Use short numbered steps, one action or closely related action group per step. Put field choices in bullets and several options in a small table. Give one short example where useful; remove repeated checks and explanations.
-5. **Place screenshots beside the relevant steps.** Show how to reach the control as well as what to change. Use a consistent synthetic example throughout. Follow the [Slack capture standard](#standard-slack-preview-capture); keep complete relevant controls visible and explain any omitted fields in review evidence.
+5. **Include screenshots for each supported path.** Place them beside the relevant steps. Show how to reach the control as well as what to change. Use a consistent synthetic example throughout. Follow the [web UI capture standard](#web-ui-screenshots) or the [Slack capture standard](#standard-slack-preview-capture); keep complete relevant controls visible and explain any omitted fields in review evidence.
 6. **Finish with the result.** Say what to check after saving and what changed. Describe specific consequences briefly, without adding speculative warnings or implementation details.
 7. **Link related tasks.** Link from the handbook to the focused guide, and link to existing guides for closures or recurring changes instead of repeating them. End help instructions with “Still need help?” and [Find your Regional ITQ](../pax/organization-and-itqs/#quick-start-find-someone-who-can-help); keep fallback support instructions in that destination.
 8. **Make it findable.** Use reader terms naturally in the title, description, headings, and text—for example, “reschedule,” “change time,” and “move a workout.” The current homepage searches article text; do not add unsupported tag fields or a list of stuffed keywords. Try those searches in the preview and confirm the guide appears.
@@ -227,6 +227,14 @@ Remove personal contact details, private conversations, emergency information, i
 
 For Slack Block Kit screenshots and source-based UI previews, **use Slack’s Block Kit Builder** to render the source-generated payload with synthetic data. Do not substitute a custom HTML/CSS renderer or an AI-generated imitation. Record Builder provenance and verification limitations in review evidence; captures do not verify live interactions, permissions, or deployment. If the Builder is inaccessible, report the blocker and leave the capture pending rather than silently substituting another renderer. An alternative requires explicit maintainer approval.
 
+### Web UI screenshots
+
+For both human and AI contributors, keep enough of the screen for readers to recognize where they are and what to select. Crop out browser chrome and unrelated content, not the context around the action.
+
+- **Lists and searches:** Keep the page heading, search box, relevant filters, column headings and a complete example row or empty result. Include the action button in its normal position.
+- **Forms:** Show the full dialog from its title through the action buttons, including the record name, nearby fields, help text and any disabled controls that matter. Don’t show a field or **Save Changes** button in isolation. If a long form is hard to read, use overlapping views with a shared field for orientation.
+- **Privacy and readability:** Use synthetic values rather than cropping away identifying labels. Highlight the controls used in the step. Check the result on desktop and phone, standalone and in the homepage reader. If details are small, link to the full-size, privacy-reviewed screenshot. See [Rename a region](../admin/rename-region/#rename-in-f3-admin) for an example.
+
 ### Standard Slack preview capture
 
 1. Generate the relevant Block Kit payload from checked application source with synthetic data; record the revision and capture date in private review evidence.
@@ -266,9 +274,11 @@ Explain the reader-facing change, existing coverage you checked, supporting veri
 - [ ] Existing coverage checked; no competing copy of the answer.
 - [ ] Specific sentence-case title, accurate metadata, existing topic, applicable app labels.
 - [ ] Answer first; steps, permissions, and consequences are clear.
+- [ ] Both Slack and web UI paths covered where applicable, with screenshots for each path or a documented capture gap.
 - [ ] Behavior and UI terminology verified, or limitations disclosed.
 - [ ] Source mapping added or updated under the tracking contract; review baseline reflects actual accuracy review, not scan progress.
 - [ ] Links, screenshots, examples, and citations safe for public reading.
+- [ ] Web UI screenshots show the page or dialog context, not isolated controls.
 - [ ] Slack media follows the required Builder capture and annotated presentation standard above, including the F3 logo.
 - [ ] Build and link checks pass; changed pages inspected.
 - [ ] Preview links open the full-site homepage with search and navigation, not only an isolated article; changed articles also checked in the homepage reader.

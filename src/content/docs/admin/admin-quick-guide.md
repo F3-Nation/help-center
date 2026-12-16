@@ -15,7 +15,7 @@ Need to update regional records? Start with the right screen, check your scope, 
 1. Open [admin.f3nation.com](https://admin.f3nation.com) and sign in with the account that has the required editor or admin assignment.
 2. Use My Users for users in your scope. Check the exact person and home region before editing; All Users visibility does not imply permission to edit everyone.
 3. Use Locations for physical venues, Events for workout definitions, and Event instances for individual dates. Check whether you intend one date or a recurring change before saving.
-4. Use Positions for leadership assignments and the organization screens for the appropriate part of the hierarchy.
+4. Use Positions for leadership assignments and the organization screens for the appropriate part of the hierarchy. See [Rename a region](../rename-region/) or [Split a region](../split-region/).
 5. Use Requests to review submitted changes where your permissions allow. API Keys is an admin tool, not needed for ordinary PAX tasks.
 6. For Slack channels, welcome messages, and posting settings, use the Nation app’s Slack settings; do not assume the Admin portal replaces them.
 

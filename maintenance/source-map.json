@@ -108,7 +108,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review. Homepage notice maintenance instructions added with expiry semantics; independent implementation review completed with no remaining actionable findings; no application-wide accuracy baseline advanced. Plain-language writing guidance added at maintainer request on 2026-12-15 UTC; editorial policy only, no application accuracy baseline advanced."
+      "limitations": "Candidate responsibility: contributing; mapped areas: src/content/docs/contributing.md, AGENTS.md, README.md. Help-center-owned contributor/navigation coverage, not an external application. Mapping-only inspection on 2026-12-10 at F3-Nation/help-center 82b1707319fa2e01546a56ab20933b2dde8e6d2d. No exhaustive factual or procedural accuracy audit; accuracy fields intentionally null. Slack media capture standards reviewed as repository policy in PR5: Builder, existing F3 logo, focused light-mode captures and reader-focused captions; source-tracking policy is unchanged. This is not an application accuracy review. Homepage notice maintenance instructions added with expiry semantics; independent implementation review completed with no remaining actionable findings; no application-wide accuracy baseline advanced. Plain-language writing guidance added on 2026-12-15 UTC; Slack and web path coverage and full-context web screenshots clarified on 2026-12-16 UTC. Editorial policy only; no application accuracy baseline advanced."
     },
     {
       "article": "src/content/docs/overview.md",
@@ -797,6 +797,72 @@
       ],
       "accuracyReviewedAt": "2026-12-15",
       "limitations": "Creation form, menu routing, and series submission source inspected. No authenticated creation, production deployment confirmation, or live end-to-end permission/API validation performed. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity."
+    },
+    {
+      "article": "src/content/docs/admin/rename-region.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/*/page.tsx",
+            "apps/admin/src/app/_components/org/org-table.tsx",
+            "apps/admin/src/app/_components/org/org-admin-config.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "apps/admin/src/app/_components/modal/org-editor-config.ts",
+            "packages/shared/src/app/org-hierarchy.ts",
+            "packages/api/src/check-has-role-on-org.ts",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/org.test.ts",
+            "packages/db/drizzle/schema.ts",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/utilities/slack/actions.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/utilities/slack/orm.py",
+            "apps/slackbot/features/region.py",
+            "apps/slackbot/utilities/database/special_queries.py"
+          ],
+          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Reviewed name-only edits, role scope, stable record IDs, Slack associations and workout references. Reviewed Slack Region Info and admin replacement. Builder excerpts omit unrelated menu groups and fields after Region Admins; no member selections shown. Full Admin dialogs and tables with browser-local example values, unrelated data and logos removed and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
+    },
+    {
+      "article": "src/content/docs/admin/split-region.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/*/page.tsx",
+            "apps/admin/src/app/_components/org/org-table.tsx",
+            "apps/admin/src/app/_components/org/org-admin-config.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "apps/admin/src/app/_components/modal/org-editor-config.ts",
+            "packages/shared/src/app/org-hierarchy.ts",
+            "packages/api/src/check-has-role-on-org.ts",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/org.test.ts",
+            "packages/db/drizzle/schema.ts",
+            "apps/slackbot/features/config.py",
+            "apps/admin/src/app/_components/org/add-org-button.tsx",
+            "packages/api/src/lib/move-ao-locs-to-new-region.ts",
+            "packages/api/src/router/request.test.ts",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/utilities/slack/actions.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/utilities/slack/orm.py",
+            "apps/slackbot/features/connect.py",
+            "apps/slackbot/features/calendar/ao.py",
+            "apps/slackbot/features/region.py"
+          ],
+          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Reviewed region creation, AO destination access and location handling. Historical report grouping and individual workspace configurations were not verified. Reviewed Slack AO scope and connection request/approval. Builder-only Close controls omitted on connection screens. Admin capture shows unavailable parent access. Full Admin dialogs and tables with browser-local example values, unrelated data and logos removed and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
     }
   ]
 }
