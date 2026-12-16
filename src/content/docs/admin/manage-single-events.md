@@ -9,7 +9,7 @@ apps: [slackbot, admin]
 
 Create a one-off event with Slack’s **Manage Single Events** or F3 Admin’s **Event instances**. Use the Slack editing steps below to reschedule a workout or edit one date. It does not change the recurring schedule.
 
-Only changing the start time or location for a future date? A Site Q, Regional Admin, or the workout’s Q or Co-Q can [edit the preblast](../../pax/change-workout-start/) without opening these settings.
+To [change one workout’s time or location](../../pax/change-workout-start/), you can also use F3 Admin. A Site Q, Regional Admin, or the workout’s Q or Co-Q can change the start time or location through a Slack preblast, but not the end time.
 
 ## Before you start
 

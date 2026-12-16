@@ -884,13 +884,16 @@
             "apps/slackbot/application/preblast/service.py",
             "apps/slackbot/application/event_instance/service.py",
             "apps/slackbot/infrastructure/api_client/event_instance_repository.py",
-            "packages/api/src/router/event-instance.ts"
+            "packages/api/src/router/event-instance.ts",
+            "apps/admin/src/app/event-instances/event-instances-table.tsx",
+            "apps/admin/src/app/_components/modal/admin-event-instances-modal.tsx",
+            "packages/api/src/check-has-role-on-org.ts"
           ],
           "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
         }
       ],
       "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Checked the home-region calendar editor, delivery choices, location and start time updates, and retained end time. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+      "limitations": "Checked the home-region calendar editor, delivery choices, location and start time updates, and retained end time. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. F3 Admin screens checked with browser-local example values and unrelated records hidden. No live submissions or deployment verification. Checked existing event row, time and location fields, Editor scope and save payload."
     },
     {
       "article": "src/content/docs/pax/assign-q.md",
@@ -912,7 +915,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Checked planned lineup replacement, notifications and self-removal, not message delivery. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+      "limitations": "Checked planned lineup replacement, notifications and self-removal, not message delivery. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. No live submissions or deployment verification."
     },
     {
       "article": "src/content/docs/pax/missing-backblasts.md",
@@ -929,7 +932,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Checked eligibility, date and AO filters, reminder recipients and dismissal, not message delivery. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+      "limitations": "Checked eligibility, date and AO filters, reminder recipients and dismissal, not message delivery. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. No live submissions or deployment verification."
     },
     {
       "article": "src/content/docs/admin/leadership-assignments.md",
@@ -954,7 +957,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Checked Slack position replacement and individual web assignments, not custom position creation. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+      "limitations": "Checked Slack position replacement and individual web assignments, not custom position creation. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. F3 Admin screens checked with browser-local example values and unrelated records hidden. No live submissions or deployment verification."
     }
   ]
 }
