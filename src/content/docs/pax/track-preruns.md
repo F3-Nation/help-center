@@ -29,7 +29,7 @@ This creates an individual event. After the workout, use that same event for its
 
 1. Open `/backblast` in your regional Slack workspace.
 2. Choose **New Unscheduled Event** and confirm that the workout is not already on the calendar.
-3. Enter the actual workout details, including its date, time, AO, location, and event type. If no active event types are available, ask a regional admin to activate one.
+3. Enter the actual workout details, including its date, time, AO, location, and event type. If no active event types are available, ask a Regional Admin to activate one.
 4. Review the Q and attendance. Select the PAX who attended; use the [visiting-PAX guide](../visiting-pax-attendance/) for someone outside your workspace.
 5. Add the workout summary, review the posting option, and submit. Check the saved workout and attendance, and check the channel when the backblast is due to post.
 

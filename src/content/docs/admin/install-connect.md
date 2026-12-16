@@ -1,6 +1,6 @@
 ---
-title: "Install the Nation App and connect your region"
-description: "Connect your regional Slack workspace to the Nation App."
+title: "Install the F3 Nation Slackbot and connect your region"
+description: "Connect your regional Slack workspace to the F3 Nation Slackbot."
 audience: "Admin"
 reviewStatus: "Document guidance reviewed; live flow not tested"
 topic: "Regional administration"
@@ -19,7 +19,7 @@ Give your region a connected home for calendars, preblasts, and backblasts. Foll
 5. Configure AO channels or shared preblast/backblast destinations before announcing migration completion.
 
 :::caution
-Installation and regional configuration require an authorized workspace or region administrator. Approval timing is not guaranteed.
+Check both permissions: who can install apps in the Slack workspace and who can configure the region in F3 Nation. Approval timing is not guaranteed.
 :::
 
 ## Helpful links

@@ -38,7 +38,7 @@ Use **[F3 Codex](https://codex.f3nation.com/)** for exercises and F3 terminology
 
 ## Find the organizational structure
 
-The **[Org Chart](https://apps.f3nation.com/org)** shows F3’s organizational structure.
+The **[F3 organization directory](https://apps.f3nation.com/org)** lists F3 organizations and their leaders.
 
 ## Manage regional records
 
@@ -46,7 +46,7 @@ The **[Org Chart](https://apps.f3nation.com/org)** shows F3’s organizational s
 
 Use **[F3 Admin](https://admin.f3nation.com/)** for authorized regional data management. Signing in does not grant permissions; the records you can change depend on your assigned role and organization.
 
-See the [Admin quick guide](/admin/admin-quick-guide/) to choose the right management screen.
+See the [F3 Admin quick guide](/admin/admin-quick-guide/) to choose the right management screen.
 
 ## Not sure where to start?
 

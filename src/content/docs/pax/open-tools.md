@@ -1,17 +1,17 @@
 ---
 title: "Open the F3 Nation tools in Slack"
-description: "Find calendars, settings, and workout posts in your regional Slack."
+description: "Find calendars, settings, and workout posts in your region’s Slack workspace."
 audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
 topic: "Getting started"
 apps: [slackbot]
 ---
 
-Use these commands in your region’s Slack workspace to open the F3 Nation App’s tools.
+Use these commands with the F3 Nation Slackbot in your region’s Slack workspace.
 
 ## Open a tool
 
-1. Open any channel in a workspace where the F3 Nation App is installed.
+1. Open any channel in a workspace where the **F3 Nation** app is installed.
 2. Type the full command and press **Send**.
 
 | What you want to do | Command |

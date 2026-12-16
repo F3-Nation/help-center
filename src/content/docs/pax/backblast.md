@@ -12,8 +12,8 @@ Record who attended and what happened using the workout’s existing event.
 ## Get started
 
 1. Select **Fill Backblast** on the original preblast or post-Q reminder. Or type `/backblast` in your region’s Slack workspace, press **Send**, and select your past Q.
-2. Confirm the event, date, AO, Q, and any co-Qs.
-3. Review attendance: remove no-shows and add walk-ups, Downrange PAX, and FNGs.
+2. Confirm the event, date, AO, Q, and any Co-Qs.
+3. Review attendance: remove no-shows and add walk-ups, visiting PAX, and FNGs.
 4. Add the title, group photo if appropriate, and Moleskine.
 5. Choose **Send now** to publish, or **Save and send later** to keep a draft. Check the option before submitting.
 6. After publishing, check the date, attendance, and photo on the posted backblast.

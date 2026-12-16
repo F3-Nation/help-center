@@ -14,13 +14,15 @@ The best workout listing gets a new guy to the flag—not just the right parking
 1. Compare the AO’s time, address, workout type, and notes across [F3 Map](https://map.f3nation.com/), your public region page, and the regional website.
 2. Check the Slack channel description and pinned local instructions too.
 3. Confirm the exact meeting point. Large parks, campuses, and buildings can have several entrances; describe where the flag is planted and any parking guidance.
-4. Send corrections to your regional map editor or admin. Checking information does not require editing access; applying changes may.
+4. Send corrections to an Editor or Admin with access to that AO. Checking information does not require editing access; applying changes may.
 5. After an approved update, check the public view again. Hand these details to the next Site Q when leadership changes.
 
 
 For one-time cancellations or location changes, communicate directly with your region and confirm what visitors can see. Do not assume every public listing has updated just because one Slack view changed.
 
-## Read workout details on the updated Map
+<span id="read-workout-details-on-the-updated-map"></span>
+
+## Read workout details on F3 Map
 
 When reporting a correction, separate **where to meet** from **what to expect**. Meeting-point notes should explain the entrance, parking, and where to find the group. Workout notes should explain the activity and any equipment to bring. Use plain language a first-time visitor can understand, and avoid copying a schedule into notes that may not be maintained with it.
 

@@ -14,7 +14,7 @@ Need to request an invite first? See [Posting downrange: get a Slack invite to a
 ## Try this
 
 1. Confirm the destination region and workspace in the invitation.
-2. Ask that region’s admin to check the invitation and send a fresh workspace invite privately if needed. A captured support incident was resolved with a newly generated invite.
+2. Ask someone who can invite members to the destination Slack workspace to check the invitation and send a fresh workspace invite privately if needed. A captured support incident was resolved with a newly generated invite.
 3. Use your established F3 email when joining, where practical, to avoid splitting your identity across accounts.
 4. If the replacement works but app-delivered invitations repeatedly fail, report the request time and the error text to support.
 

@@ -1,5 +1,5 @@
 ---
-title: "F3 Nation Slackbot: regional admin handbook"
+title: "F3 Nation Slackbot: Regional Admin handbook"
 description: "Understand the settings menu, posting controls, reminders, and regional support checks."
 audience: "Admin required"
 reviewStatus: "Source-reviewed draft; production UI and deployment timing not fully verified"
@@ -7,11 +7,11 @@ topic: "Handbooks"
 apps: [slackbot]
 ---
 
-Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). Slack workspace administration and Nation App regional administration are separate permissions; being a Slack admin does not by itself explain which Nation settings you can edit.
+Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). A **Regional Admin** has the **Admin** role for a region in F3 Nation. Being a Slack workspace admin alone does not grant that role.
 
-## Quick start for a regional admin
+## Quick start for a Regional Admin
 
-1. Confirm the app is installed in the intended regional workspace and connected to the correct Nation region.
+1. Confirm the app is installed in the intended regional workspace and connected to the correct F3 region.
 2. Send `/f3-nation-settings` and confirm you see the regional administration menu.
 3. Check region information, AO/channel associations, and existing schedules before adding records.
 4. Review preblast and backblast destinations separately.
@@ -61,7 +61,7 @@ Some features are conditional. For example, Achievement Settings is restricted t
 
 ### Editing lock
 
-**Lock editing of backblasts?** restricts editing to Qs, Co-Qs, Site-Q, AOQs, or admins according to the form’s permission guidance. Resolve the correct assignment rather than disabling the lock for a single user.
+**Lock editing of backblasts?** restricts editing to Qs, Co-Qs, Site Qs, AOQs, or Regional Admins according to the form’s permission guidance. Resolve the correct assignment rather than disabling the lock for a single user.
 
 ### Weather
 
@@ -155,7 +155,7 @@ Email is a separate delivery path from a Slack post. **Backblast Email** enables
 
 ## Automatic profiles and home regions
 
-A direct join to a connected regional Slack can create or link a Nation profile through member synchronization; `/fng` and recorded attendance are not prerequisites. See [how Slack joins create Nation profiles and home regions](../slack-profile-home-region/) for regional configuration, email-linking requirements, the missing-home-region fallback, and troubleshooting.
+A direct join to a connected regional Slack workspace can create or link an F3 Nation profile through member synchronization; `/fng` and recorded attendance are not prerequisites. See [how Slack joins create F3 Nation profiles and home regions](../slack-profile-home-region/) for regional configuration, email-linking requirements, the missing-home-region fallback, and troubleshooting.
 
 ## Welcome messages and FNG follow-up
 
@@ -167,7 +167,7 @@ For new profiles added with `/fng`, the submitter is recorded as the battle budd
 
 Each contact can receive up to **three Slack DMs** while the FNG has not joined the regional workspace. A person recorded in both roles receives only one DM per reminder. The messages ask the contacts to text or call the FNG and include contact details and a usable invitation link when available. Failed deliveries can be retried during a limited catch-up window; do not promise exact delivery dates.
 
-When the FNG joins, the bot notifies his recorded contacts and stops reminders once his Nation profile has a linked Slack account in that workspace. The welcome channel post and welcome DM use their separate controls above. These follow-ups are not recurring emails to the FNG, attendance tracking, or workout preblast/backblast reminders. Existing profiles are not enrolled by resubmitting `/fng` because that command leaves them unchanged.
+When the FNG joins, the bot notifies his recorded contacts and stops reminders once his F3 Nation profile has a linked Slack account in that workspace. The welcome channel post and welcome DM use their separate controls above. These follow-ups are not recurring emails to the FNG, attendance tracking, or workout preblast/backblast reminders. Existing profiles are not enrolled by resubmitting `/fng` because that command leaves them unchanged.
 
 See [how to register an FNG and handle invitation problems](../../pax/slackbot-guide/#welcome-an-fng-with-fng).
 
@@ -225,10 +225,10 @@ The form states announcements run daily **after 5:00 PM Central**. This is a sch
 ### Invite link sharing
 
 - **Share invite link proactively:** bot users can see the region’s invite link directly.
-- **Require a request for invite:** the visitor asks and an admin approves. A prefilled link can support the approval flow.
-- **Direct email invite:** the requester’s email is shared with the destination admins so they can send a Slack invitation. It is not the same as exposing a reusable invitation link.
+- **Require a request for invite:** the visitor asks and a Regional Admin approves. A prefilled link can support the approval flow.
+- **Direct email invite:** the requester’s email is shared with Regional Admins in the destination region so they can send a Slack invitation. It is not the same as exposing a reusable invitation link.
 
-The **Slack invite link** field holds the invitation destination. Obtain and maintain it through Slack’s invitation controls. Expired or restricted links need an invitation fix, not another Nation profile.
+The **Slack invite link** field holds the invitation destination. Obtain and maintain it through Slack’s invitation controls. Expired or restricted links need an invitation fix, not a second F3 Nation profile.
 
 
 <div class="annotated-screenshot">
@@ -248,12 +248,12 @@ The **Slack invite link** field holds the invitation destination. Obtain and mai
 
 ## Permissions: who administers what?
 
-A Slack workspace admin manages Slack membership and workspace controls. A Nation regional admin manages the app’s regional configuration. A Q may have event-specific editing rights without being either kind of admin. The Nation Admin website has its own scoped organization access.
+A Slack workspace admin manages Slack membership and workspace controls. A Regional Admin manages the app’s regional configuration. A Q may have event-specific editing rights without being either kind of admin. In F3 Admin, access depends on the role and organization assigned.
 
 When someone cannot see a control, identify the tool and role first. Do not grant broad administration just to make a button appear. Conditional features, regional configuration, and record scope can also explain missing options.
 
 
-For regional app roles, see [Give someone regional admin or editor access](../give-regional-access/) and [Remove someone’s regional app access](../remove-regional-access/).
+For regional app roles, see [Give someone Regional Admin or Editor access](../give-regional-access/) and [Remove someone’s regional app access](../remove-regional-access/).
 
 ## AO, location, series, or event: edit the right object
 
@@ -281,7 +281,7 @@ Review these independent options before saving:
 - **Do not send auto-preblasts:** opts the series out of generic automated preblasts.
 - **Highlight on Special Events List:** highlights it in the calendar image channel when enabled.
 
-To reschedule one workout or change its time or location for one day, use [Manage or reschedule a single AO event](../manage-single-events/). To cancel one date, follow [Close or Reopen an AO Event](../close-workout/), including who has authority, the public closing reason, and which calendars, reminders, and reports change. Closing one date does not end its recurring schedule.
+To reschedule one workout or change its time or location for one day, use [Create, edit, or reschedule a single AO event](../manage-single-events/). To cancel one date, follow [Close or reopen an AO event](../close-workout/), including who has authority, the public closing reason, and which calendars, reminders, and reports change. Closing one date does not end its recurring schedule.
 
 ### Location editor
 
@@ -314,11 +314,11 @@ This comparison is based on the event-editor labels, Calendar Home scope/query l
 
 **Events marked Off-The-Books are excluded from generated Slack calendar images.** Before choosing this tag, consider whether the event is intended to appear in those images. Forcing a refresh will not make a correctly tagged event appear.
 
-If the tag was applied accidentally, ask an authorized regional event editor/admin to open the affected event’s edit form. In the optional **Event Tag** selector, remove **Off-The-Books**, save the event, and reopen the form to confirm it is no longer selected. The inspected form allows at most one tag, and an empty selection is saved as no event tags. Do not remove a correctly applied tag merely to make the image show the event.
+If the tag was applied accidentally, ask an Editor or Admin with access to that event to open its edit form. In the optional **Event Tag** selector, remove **Off-The-Books**, save the event, and reopen the form to confirm it is no longer selected. The inspected form allows at most one tag, and an empty selection is saved as no event tags. Do not remove a correctly applied tag merely to make the image show the event.
 
 Check that you are correcting the intended date, not changing an entire series unintentionally. Allow the next applicable image refresh: production is scheduled hourly, on the hour, plus processing time—not a guaranteed maximum wait. See [missing-image troubleshooting](../../troubleshooting/changes-not-showing/#an-event-is-missing-from-a-slack-calendar-image).
 
-The exact navigation into the editor varies by access and entry point; this is not a PAX self-service instruction or a claim that Slack workspace-admin status alone grants event editing. The verified field is **Event Tag**. This image-filtering rule is not evidence of effects on attendance, reporting, notifications, or other calendars.
+The exact navigation into the editor varies by access and entry point; this is not a PAX self-service instruction or a claim that the Slack workspace admin role alone grants event editing. The verified field is **Event Tag**. This image-filtering rule is not evidence of effects on attendance, reporting, notifications, or other calendars.
 
 ## SLT assignments
 
@@ -330,7 +330,7 @@ The weekly schedule has an enable switch, a send day, and a send hour labelled C
 
 **AO reports to Site Qs** go to matching Site Qs based on the AO the Kotter posts at most. Rows with no Site Q match are not sent as AO reports. This is different from sending the full regional list.
 
-For the **full list**, select admins and/or explicit recipient users. **Group** sends a shared conversation; **Individual** sends separate DMs. Merely enabling weekly reports does not select full-list recipients.
+For the **full list**, select Regional Admins, individual recipients, or both. **Group** sends a shared conversation; **Individual** sends separate DMs. Merely enabling weekly reports does not select full-list recipients.
 
 | Threshold | Form-described default | Meaning |
 | --- | --- | --- |
@@ -340,7 +340,7 @@ For the **full list**, select admins and/or explicit recipient users. **Group** 
 | No-Q threshold weeks | 12 | Period used for Q inactivity |
 | No-Q minimum posts | 4 | Posting threshold involved in the Q report |
 
-“Remove-after” here describes the report’s inclusion cutoff, not permission to delete a Nation user or Slack membership. Keep outreach lists in their intended audience.
+“Remove-after” here describes the report’s inclusion cutoff, not permission to delete an F3 Nation user or Slack membership. Keep outreach lists in their intended audience.
 
 
 <div class="annotated-screenshot">

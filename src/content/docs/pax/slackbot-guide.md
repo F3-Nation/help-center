@@ -7,7 +7,7 @@ topic: "Handbooks"
 apps: [slackbot]
 ---
 
-The Nation App brings workout planning and attendance into your regional Slack. Start here, then follow the detailed guides for the task in front of you.
+The F3 Nation Slackbot brings workout planning and attendance into your region’s Slack workspace. Start here, then follow the detailed guides for the task in front of you.
 
 ## Quick start: your first workout
 
@@ -51,7 +51,7 @@ Open the event menu for actions on that particular date. Check the event details
 
 ## HC, Q, and attendance are different
 
-**HC** means you intend to show up. **Q** identifies who leads. **Backblast attendance** records who actually posted. Do not assume an HC creates attendance or that someone absent from your workspace needs a second Nation profile.
+**HC** means you intend to show up. **Q** identifies who leads. **Backblast attendance** records who actually posted. Do not assume an HC creates attendance or that someone absent from your workspace needs a second F3 Nation profile.
 
 Use the workout’s menu to change your commitment. If you can’t change a Q assignment or edit a record, ask the regional helper to check the applicable permissions rather than creating another event.
 
@@ -59,7 +59,7 @@ Use the workout’s menu to change your commitment. If you can’t change a Q as
 
 **Events marked Off-The-Books are excluded from generated Slack calendar images.** The tag does not itself hide the event from the interactive Slack calendar list. **Private** is a separate setting; see [Private vs. Off-The-Books](../../admin/slackbot-guide/#private-vs-off-the-books). The event can still exist in the system: absence from an image does not by itself mean a save or refresh failed.
 
-Before choosing Off-The-Books in a supported event-creation/editing flow, understand that it prevents the event from appearing in these generated images. Keep the tag when it accurately describes the event. If it was selected accidentally, ask your regional event editor/admin to [correct the Event Tag](../../admin/slackbot-guide/#off-the-books-and-calendar-images) and allow the next applicable refresh. Forcing refresh does not override the filter.
+Before choosing Off-The-Books in a supported event-creation/editing flow, understand that it prevents the event from appearing in these generated images. Keep the tag when it accurately describes the event. If it was selected accidentally, ask an Editor or Admin with access to the event to [correct the Event Tag](../../admin/slackbot-guide/#off-the-books-and-calendar-images) and allow the next applicable refresh. Forcing refresh does not override the filter.
 
 [Check an event missing from a Slack calendar image](../../troubleshooting/changes-not-showing/#an-event-is-missing-from-a-slack-calendar-image).
 
@@ -67,7 +67,7 @@ Before choosing Off-The-Books in a supported event-creation/editing flow, unders
 
 A preblast gives PAX the plan, meeting details, and any gear to bring. Open the event’s **Edit Preblast** action, use `/preblast`, or follow the bot’s reminder button.
 
-Choose the correct scheduled event. An unscheduled/off-the-books entry is not a substitute for a missing calendar workout.
+If a scheduled workout is missing from the calendar, don’t create a duplicate or apply the **Off-The-Books** tag as a workaround. For a workout outside the regular schedule, see [Create a one-off event with a preblast or backblast](../track-preruns/).
 
 **Send now** publishes immediately. A scheduled preblast waits for the region’s configured day-before sending time. The generic automated preblast is a separate fallback, controlled by regional settings; it is not a universal “12 hours before” guarantee.
 
@@ -75,7 +75,7 @@ Choose the correct scheduled event. An unscheduled/off-the-books entry is not a 
 
 ## After the workout: backblasts
 
-Record the correct date and AO, Q and Co-Qs, actual attendees, and workout narrative. Look for the person’s existing Nation profile before adding anyone new. Check visiting PAX by name and region.
+Record the correct date and AO, Q and Co-Qs, actual attendees, and workout narrative. Look for the person’s existing F3 Nation profile before adding anyone new. Check visiting PAX by name and region.
 
 Keep personal emergency details out of the narrative. Save longer writing elsewhere before closing a Slack window, and confirm submission before assuming it was recorded.
 
@@ -87,7 +87,7 @@ Keep personal emergency details out of the narrative. Save longer writing elsewh
 
 User Settings includes your username/F3 name, home region, profile picture, start-date override, who brought you to F3, name origin, and your why. Emergency contact information and Downrange access are separate choices: review what you share before saving.
 
-A Slack display name and your Nation profile are not interchangeable. Joining another workspace should not require another Nation identity.
+A Slack display name and your F3 Nation profile are not interchangeable. Joining another workspace should not require a second F3 Nation profile.
 
 - [Profile, photo, and personal details](../f3-me-quick-guide/)
 - [Emergency information](../emergency-info-two-ways/)
@@ -132,7 +132,7 @@ If the bot stays on its loading screen, the source form suggests trying again af
 
 ## Welcome an FNG with `/fng`
 
-1. Confirm the person is new, rather than a visiting or returning PAX with an existing Nation profile.
+1. Confirm the person is new, rather than a visiting or returning PAX with an existing F3 Nation profile.
 2. Send `/fng` in your regional workspace.
 3. Enter the required **First name**, **Last name**, and **Email**. Double-check the email with him: it is used for the Slack invitation.
 4. Add an **F3 name** if he has been named; leave it blank otherwise. Add optional cell phone information and choose **Who brought him to F3?** if known.
@@ -140,23 +140,23 @@ If the bot stays on its loading screen, the source form suggests trying again af
 
 ### Profile and Slack invitation
 
-For a new email address, the bot creates a Nation profile with this region as his home region. It records you as his **battle buddy**—the person helping him get connected—and separately records whoever you selected as bringing him. If the email already belongs to a Nation profile, the bot leaves that profile unchanged but can still send the regional Slack invitation.
+For a new email address, the bot creates an F3 Nation profile with this region as his home region. It records you as his **battle buddy**—the person helping him get connected—and separately records whoever you selected as bringing him. If the email already belongs to an F3 Nation profile, the bot leaves that profile unchanged but can still send the regional Slack invitation.
 
-The invitation asks him to join Slack using the same email so his account can link to his Nation profile. Without a usable regional invite link, a profile can still be created but no welcome email is sent. Ask an admin to check **Downrange** settings; creating the FNG again is not the remedy. If email delivery fails, the bot attempts to DM you the invite link to forward. Check the result before retrying.
+The invitation asks him to join Slack using the same email so his account can link to his F3 Nation profile. Without a usable regional invite link, a profile can still be created but no welcome email is sent. Ask a Regional Admin to check **Downrange** settings; creating the FNG again is not the remedy. If email delivery fails, the bot attempts to DM you the invite link to forward. Check the result before retrying.
 
 ### Follow-up until he joins Slack
 
 For a new profile with a recorded battle buddy, the bot sends follow-up Slack DMs to the battle buddy and whoever brought him while he has not joined the regional workspace. If those are the same person, he receives one DM, not two. These messages encourage a personal text or call and include the FNG's contact details and regional invitation link when available. They are not repeated emails to the FNG.
 
-By default, reminders are due after **3, 6 and 9 days**. Regional admins can change the interval or turn reminders off; see [FNG follow-up settings](../../admin/slackbot-guide/#welcome-messages-and-fng-follow-up). Delivery depends on the scheduled job and successful Slack delivery, not an exact-time guarantee.
+By default, reminders are due after **3, 6 and 9 days**. Regional Admins can change the interval or turn reminders off; see [FNG follow-up settings](../../admin/slackbot-guide/#welcome-messages-and-fng-follow-up). Delivery depends on the scheduled job and successful Slack delivery, not an exact-time guarantee.
 
-When he joins, the Slack welcome process handles his welcome and the bot notifies his recorded contacts. Join reminders stop once his Nation profile is linked to a Slack account in that workspace. Joining under a different, unlinked identity can prevent that recognition; ask support to check the linkage privately rather than creating another profile.
+When he joins, the Slack welcome process handles his welcome and the bot notifies his recorded contacts. Join reminders stop once his F3 Nation profile is linked to a Slack account in that workspace. Joining under a different, unlinked identity can prevent that recognition; ask support to check the linkage privately rather than creating another profile.
 
 Registering the FNG and recording his workout attendance are separate tasks. Include him in the correct backblast as well. Follow-ups track joining Slack, not returning for another workout. Do not paste his email or phone number into a public workout narrative.
 
 ## Strava: connection versus activity
 
-Strava must be enabled and configured for your region, and your own Nation identity must be available. A region enabling the integration does not connect your personal Strava account.
+Strava must be enabled and configured for your region, and your own F3 Nation profile must be available. A region enabling the integration does not connect your personal Strava account.
 
 Use the integration’s **Connect** control when offered and review the account authorization. If no recent activities are shown, distinguish an unconnected account from an account that simply has no recent activities. The source explicitly handles both cases.
 

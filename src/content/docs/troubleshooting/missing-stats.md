@@ -27,7 +27,7 @@ Do not submit a second backblast solely to force attendance credit. Deleting a S
 
 Check that both views use the same dates, AO, event types, and profile. A report of workouts held in your region includes visitors; a report of PAX whose home region is yours can include their Downrange posts. Those are different populations.
 
-Ask the Q or admin whether the event was intentionally excluded from PAX Vault statistics. Do not assume an **Off the Books** tag proves that the separate exclusion option was selected.
+Ask the Q or someone with access to the event whether it was intentionally excluded from PAX Vault statistics. Do not assume an **Off-The-Books** tag proves that the separate exclusion option was selected.
 
 
 <div class="annotated-screenshot">
