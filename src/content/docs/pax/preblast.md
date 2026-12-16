@@ -9,6 +9,8 @@ apps: [slackbot]
 
 Write a preblast to tell PAX where to meet, what to bring, and what you have planned.
 
+Need to [change the start time or location for one date](../change-workout-start/)? Those fields update the event itself. The end time stays the same.
+
 ## Start with the right workout
 
 1. In any channel in your region’s Slack workspace, type `/f3-calendar` and press **Send**. Find the AO and date, and [take the Q](../take-q/) if needed.
