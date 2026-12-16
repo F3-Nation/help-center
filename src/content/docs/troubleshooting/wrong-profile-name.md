@@ -1,13 +1,13 @@
 ---
 title: "My F3 name or home region is wrong"
-description: "Fix the Nation profile\u2014not just your Slack display name."
+description: "Fix the F3 Nation profile\u2014not just your Slack display name."
 audience: "PAX"
 reviewStatus: "Operations profile guidance reviewed; current authenticated flow not tested"
 topic: "Troubleshooting"
 apps: [me]
 ---
 
-Your Slack display name and Nation profile are not the same setting. If a calendar or attendance record shows the wrong name or home region, check the Nation profile first.
+Your Slack display name and F3 Nation profile are not the same setting. If a calendar or attendance record shows the wrong name or home region, check the F3 Nation profile first.
 
 ## Update your own profile
 
@@ -18,8 +18,8 @@ Your Slack display name and Nation profile are not the same setting. If a calend
 
 ## Need someone to help?
 
-Ask your regional admin privately. An admin may only be able to edit users in their assigned scope. A home-region change can move a record outside that scope; broader permissions are not a workaround.
+Ask your Regional Admin privately. They may only be able to edit profiles within their assigned scope. A home-region change can move a record outside that scope; broader permissions are not a workaround.
 
-Changing your name in Slack alone may not update the name shown in Nation tools.
+Changing your name in Slack alone may not update the name shown in F3 Nation tools.
 
 A saved profile change may appear in statistics later than in the profile editor. Check the saved value first; do not create another account to make the display update.

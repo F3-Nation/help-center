@@ -11,25 +11,27 @@ Searched the help center and still stuck? You don’t need to figure it out alon
 
 ## Start with your region
 
-Use the [organization and ITQ guide](../../pax/organization-and-itqs/) to find your regional technology helper. Ask your regional ITQ or tech helper in your region’s Slack workspace. They can check local setup, help with permissions, and connect you with Nation support when needed.
+Use the [organization and ITQ guide](../../pax/organization-and-itqs/) to find your regional technology helper. Ask your Regional ITQ or tech helper in your region’s Slack workspace. They can check local setup, help with permissions, and connect you with Nation support when needed.
 
 Not sure who that is? Ask your AO or regional leadership to point you in the right direction.
 
-## Ask in F3 Nation Slack
+<span id="ask-in-f3-nation-slack"></span>
 
-If your regional helper can’t resolve it—or you need help with a Nation tool—choose the channel that fits:
+## Ask in the F3 Nation Slack workspace
 
-- **[♯tech_slackbot](https://f3nation.slack.com/archives/C01HCL3VBEG):** questions about the F3 Nation Slack app, calendars, Q signups, preblasts, and backblasts.
+If your regional helper can’t resolve it—or you need help with an F3 Nation tool—choose the channel that fits:
+
+- **[♯tech_slackbot](https://f3nation.slack.com/archives/C01HCL3VBEG):** questions about the F3 Nation Slackbot, calendars, Q signups, preblasts, and backblasts.
 - **[♯tech_general](https://f3nation.slack.com/archives/C504D9FRA):** other F3 technology questions, including websites and regional sites. If you’re unsure where to ask, start here.
 - **[♯tech_backblast-importing](https://f3nation.slack.com/archives/C0AH65PT45N):** help importing historical backblasts.
 
-These channels are in the **F3 Nation** workspace, which is separate from your regional workspace. You’ll need to be a member to open them; your regional ITQ can help you find the right way in.
+These channels are in the **F3 Nation** workspace, which is separate from your regional workspace. You’ll need to be a member to open them; your Regional ITQ can help you find the right way in.
 
 ## Nation IT leadership and subject-matter experts
 
 Start in the relevant support channel so the right people can help and the answer stays available to others. The directory below identifies the Nation IT shared leadership team (SLT) and subject-matter experts (SMEs).
 
-Names link to profiles in **F3 Nation Slack** where available. You must be a member of that workspace and signed in to open them.
+Names link to profiles in the **F3 Nation** Slack workspace where available. You must be a member of that workspace and signed in to open them.
 
 ### Nation IT SLT
 

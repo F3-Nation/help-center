@@ -53,9 +53,20 @@ Write like a helpful person explaining the task to another PAX. Say what to do, 
 
 Prefer “Confirm the correct AO and date before closing the event” over “Having a control available is not a substitute for your region’s decision about whether the workout should run.” Keep implementation and review-process details out of reader instructions unless they help the reader complete the task.
 
+## Use consistent terminology
+
+Use the same name for the same thing in titles, descriptions, steps, captions, and links. Check the relevant handbook and [app labels](#app-labels) before introducing a new term. If readers search for a common alternative, explain it once, then use the preferred term.
+
+- **Products:** Use **F3 Nation Slackbot** on first mention and **Slackbot** for short. The app appears as **F3 Nation** in Slack. Use **Slack** for the platform and **Slack workspace** for a community’s space. Use **F3 Admin** for the website, not for a person. Distinguish **F3 Map**, **F3 Near Me**, and **Region Pages**. Use **F3 Me** for the profile website and **PAX Vault** for the stats tool.
+- **Access and leadership:** A **Regional Admin** has the **Admin** role for a region in F3 Nation. Name the organization for other **Admin** or **Editor** assignments. A Slack workspace admin is a different role. Use **Regional ITQ**, **Sector ITQ**, **Site Q**, **Q**, and **Co-Q** for the corresponding responsibilities, not as synonyms for access.
+- **People and profiles:** Use **PAX** for one or more participants and **FNG** for a newcomer. Write “posting downrange” for visiting another region and **Downrange** for the Slackbot menu. Distinguish an **F3 Nation profile** from a Slack account or workspace membership. Write **F3 name** and **home region** in prose, but **F3 Name** and **Home Region** when quoting those fields in F3 Me.
+- **Workouts:** An **AO** (Area of Operations) is the workout group; its **location** is where it meets. Use **series** for a recurring schedule, **event instance** for one date, and **one-off event** for a workout outside a series. A **preblast** announces a workout; a **backblast** records it. An **HC** expresses intent, not attendance. Use **Off-The-Books** for the event tag, not as a synonym for a private or unscheduled event.
+
+Match on-screen wording even when it differs from prose. For example, write “Select **Admin** for the region to make someone a Regional Admin” and “Check **Region Admins** in Slack.” Preserve commands, API identifiers, and quoted titles. When renaming a heading, keep its old anchor working and update related link text.
+
 ## Build a clear task guide
 
-Use [Manage or reschedule a single AO event](../admin/manage-single-events/) and [Close or Reopen an AO Event](../admin/close-workout/) as examples. Apply this approach to human-written and agent-assisted articles:
+Use [Create, edit, or reschedule a single AO event](../admin/manage-single-events/) and [Close or reopen an AO event](../admin/close-workout/) as examples. Apply this approach to human-written and agent-assisted articles:
 
 1. **Lead with the task.** State what the reader can do and whether it changes one event or a recurring series.
 2. **Keep prerequisites short.** Use bullets for required access and anything the reader needs ready. Name the actual application role; distinguish it from a leadership title when that matters.
@@ -88,7 +99,7 @@ Use `Handbooks` for the broad handbooks, not every short how-to. Propose a new t
 
 ## App labels
 
-Audience describes **who** an article is for; topic describes **what** it covers; `apps` describes **which products** its guidance applies to. App labels appear directly below the title separator in an opened article, in the homepage reader and on standalone articles. Editor/admin requirements follow the app labels in the same wrapping row; use audience metadata instead of adding a separate leading permission pill. Keep app and permission pills off the main article cards. App pills use distinct colors, with Region pages retaining its purple label color; permission pills use black with white text. Always retain the text labels so meaning does not depend on color. The App filter combines with the role filter and search; only apps assigned to browsable articles appear as choices.
+Audience describes **who** an article is for; topic describes **what** it covers; `apps` describes **which products** its guidance applies to. App labels appear directly below the title separator in an opened article, in the homepage reader and on standalone articles. Editor/admin requirements follow the app labels in the same wrapping row; use audience metadata instead of adding a separate leading permission pill. Keep app and permission pills off the main article cards. App pills use distinct colors, with Region Pages retaining its purple label color; permission pills use black with white text. Always retain the text labels so meaning does not depend on color. The App filter combines with the role filter and search; only apps assigned to browsable articles appear as choices.
 
 Use an explicit list in every article's frontmatter, for example `apps: [slackbot]` or `apps: [me, slackbot]`. Use the exact IDs below; unknown IDs and duplicate labels fail the build.
 
@@ -96,10 +107,10 @@ Use an explicit list in every article's frontmatter, for example `apps: [slackbo
 | --- | --- |
 | `slackbot` | Slackbot |
 | `me` | F3 Me |
-| `map` | Map |
-| `admin` | Admin portal |
+| `map` | F3 Map |
+| `admin` | F3 Admin |
 | `auth` | Sign-in |
-| `region-pages` | Region pages |
+| `region-pages` | Region Pages |
 | `homepage` | F3 Nation website |
 | `api` | API |
 
@@ -291,7 +302,7 @@ Use this checklist when reviewing an article or a proposed correction. Apply the
 - **Accuracy:** Check changed behavioral claims against authoritative guidance, current UI, and relevant application code where available. Trace a control to its behavior, permissions, and validation—not just its label. Record the source revision or observation date in safe review evidence.
 - **Evidence:** Mark claims as verified, contradicted, or not yet verified. Distinguish code inspection from a live procedure test; implementation does not prove production deployment. Flag missing evidence rather than guessing.
 - **Source tracking:** Check the maintained mapping against the contract above: article path, source coverage, status, inspected revisions, review date, and limitations. Do not accept scan checkpoints as accuracy evidence; flag unmapped coverage.
-- **Clarity and formatting:** Check the answer, step order, headings, tables, exact UI labels, command formatting, audience, and existing coverage against this guide.
+- **Clarity and formatting:** Check [consistent terminology](#use-consistent-terminology), the answer, step order, headings, tables, exact UI labels, command formatting, audience, and existing coverage against this guide.
 - **Rendered output:** Inspect changed pages on desktop and phone, both standalone and in the homepage reader. Open relevant tabs. Check screenshot readability, highlight alignment, alternative text, captions, and illustration labels.
 - **Privacy:** Inspect text and images for personal information, real invitation links, private conversations, and credentials. Keep private provenance outside public submissions.
 - **Checks and handoff:** Confirm the documented build and link checks; use navigation tests when site behavior changes. Report what was actually checked and what remains uncertain. Maintainers own merge and publication decisions.

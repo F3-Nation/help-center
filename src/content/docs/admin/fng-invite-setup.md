@@ -12,7 +12,7 @@ If the FNG workflow cannot provide a usable Slack invitation, check the region�
 
 ## Create the workspace invitation
 
-Use Slack on desktop or in a browser, in the intended regional workspace. You need permission to invite members; Nation App admin access does not automatically grant Slack invitation permissions.
+Use Slack on desktop or in a browser, in the intended regional workspace. You need permission to invite members; Regional Admin access does not automatically grant Slack invitation permissions.
 
 1. Click the workspace name in Slack’s sidebar.
 2. Choose **Invite people to...**.
@@ -21,7 +21,7 @@ Use Slack on desktop or in a browser, in the intended regional workspace. You ne
 
 A non-expiring link reduces replacement work, but does not guarantee permanent validity. Slack’s current help documents a 30-day lifetime and a 400-person limit; it does not confirm a universally available non-expiring option. If **Never expires** is absent, use the available expiration setting and arrange to replace the saved link before it expires. Do not assume an older link is still valid.
 
-If link creation is unavailable, ask a workspace owner/admin; SSO can disable it. Keep the invitation private to intended recipients, not in public documentation.
+If link creation is unavailable, ask a Slack workspace owner or admin; SSO can disable it. Keep the invitation private to intended recipients, not in public documentation.
 
 See [Slack’s invitation instructions](https://slack.com/help/articles/201330256-invite-new-members-to-your-workspace).
 
@@ -30,7 +30,7 @@ See [Slack’s invitation instructions](https://slack.com/help/articles/20133025
 1. In the correct regional workspace, open `/f3-nation-settings`.
 2. Open **Downrange** and find **Slack invite link**.
 3. Save a valid invitation for the intended workspace. Confirm the destination and any expiration or usage restrictions before sharing it.
-4. If a new PAX still cannot join, ask a workspace admin to check the invite privately. Do not assume creating a Nation profile also creates a Slack membership.
+4. If a new PAX still cannot join, ask a Slack workspace admin to check the invite privately. Do not assume creating an F3 Nation profile also creates a Slack membership.
 
 An FNG-reminder issue can have a different cause from an invitation failure. If someone has already joined but reminders continue, report that symptom instead of creating another identity.
 
@@ -46,4 +46,4 @@ An FNG-reminder issue can have a different cause from an invitation failure. If 
 
 Confirm privately that the copied link points to the correct regional workspace and is still usable before relying on `/fng`. Opening an invitation is not the same as testing a complete FNG registration. Do not create a dummy PAX profile just to test delivery.
 
-When a link expires, reaches its usage limit, or is deactivated, create a replacement and update **Slack invite link** in **Downrange**. A link saved in the Nation App does not become non-expiring simply because it is stored there.
+When a link expires, reaches its usage limit, or is deactivated, create a replacement and update **Slack invite link** in **Downrange**. A link saved in the F3 Nation Slackbot does not become non-expiring simply because it is stored there.

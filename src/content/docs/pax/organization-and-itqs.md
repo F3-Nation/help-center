@@ -14,7 +14,7 @@ Need help with F3 technology, but not sure who handles it? Start with your regio
 1. Open the [F3 organization directory](https://apps.f3nation.com/org/). The older org.f3nation.com address redirects here.
 2. Search for your region and check that you have the right organization—not an AO with a similar name.
 3. Review its listed leadership for an **ITQ** or technology role.
-4. Find the listed Regional ITQ in your regional Slack or F3 Nation Slack and explain what you need help with.
+4. Find the listed Regional ITQ in your region’s Slack workspace or the F3 Nation Slack workspace and explain what you need help with.
 
 ### If your Regional ITQ is not listed or available
 
@@ -60,7 +60,7 @@ For a regional setup question, look for regional technology leadership. For a cr
 
 ### Use the listing to start a conversation
 
-Find the listed PAX in your regional Slack or F3 Nation Slack. Mention the region and the problem in your first message. If you cannot find the person or cannot access the workspace, ask your regional leadership for an introduction. Do not assume someone’s personal contact information should be posted in a public support channel.
+Find the listed PAX in your region’s Slack workspace or the F3 Nation Slack workspace. Mention the region and the problem in your first message. If you cannot find the person or cannot access the workspace, ask your regional leadership for an introduction. Do not assume someone’s personal contact information should be posted in a public support channel.
 
 For Nation-level contacts, see [Nation IT leadership and subject-matter experts](../../troubleshooting/get-help/#nation-it-leadership-and-subject-matter-experts).
 
@@ -68,7 +68,7 @@ For Nation-level contacts, see [Nation IT leadership and subject-matter experts]
 
 ### Regional ITQ or technology helper
 
-Your regional ITQ is the best starting point for local setup: Slack channels, the region’s use of the Nation App, calendars, workout data, and helping PAX use the tools. Local titles and responsibilities vary; some regions share the work among several volunteers.
+Your Regional ITQ is the best starting point for local setup: Slack channels, the region’s use of the F3 Nation Slackbot, calendars, workout data, and helping PAX use the tools. Local titles and responsibilities vary; some regions share the work among several volunteers.
 
 ### Sector ITQ
 
@@ -76,11 +76,13 @@ The supplied Sector ITQ role description covers training local administrators, s
 
 ### Slack workspace admin
 
-Slack admins handle workspace membership and Slack-specific administration. This role is not automatically the same as ITQ or Nation App regional admin.
+Slack workspace admins handle workspace membership and Slack-specific administration. Being a Slack workspace admin does not make you a Regional ITQ or a Regional Admin.
 
-### Nation App regional admin or organization editor
+<span id="nation-app-regional-admin-or-organization-editor"></span>
 
-These are application access assignments. They determine which records and settings someone may manage. Holding an ITQ title in the directory does not by itself prove that every tool has granted the necessary access.
+### Regional Admin and Editor roles
+
+A **Regional Admin** is someone assigned the **Admin** role for a region in F3 Nation. **Editor** is a separate role. Access depends on both the role and the organization. Being a Regional ITQ or Site Q does not automatically grant either role.
 
 ### Nation technology support
 
@@ -90,21 +92,21 @@ Shared-tool problems may need help beyond the region. Use the relevant [F3 Natio
 
 | Problem | Start with |
 | --- | --- |
-| I can’t join our regional Slack | Regional Slack admin or regional leadership |
-| Our calendar, channels, or bot setup look wrong | Regional ITQ or Nation App regional admin |
-| A workout’s location, schedule, or public details are wrong | Regional ITQ or the editor responsible for that region |
+| I can’t join our region’s Slack workspace | Slack workspace admin or regional leadership |
+| Our calendar, channels, or bot setup look wrong | Regional ITQ or Regional Admin |
+| A workout’s location, schedule, or public details are wrong | Regional ITQ or an Editor for that region |
 | We need training or help setting up a new region | Regional leadership and Sector ITQ |
-| Our regional helper needs help with a shared-tool bug | Sector ITQ and the appropriate Nation support channel |
-| The directory lists the wrong person or no ITQ | Regional leadership and an authorized organization editor |
+| Our regional helper needs help with a shared-tool bug | Sector ITQ and the appropriate F3 Nation support channel |
+| The directory lists the wrong person or no ITQ | Regional leadership and an Editor for that organization |
 | I need broader application permissions | The person responsible for access at the relevant organization scope |
 
 ## The directory is wrong. How do we fix it?
 
-Report the specific organization, position, and correction to your regional leadership or authorized organization editor. Confirm who currently holds the role before requesting a change.
+Report the specific organization, position, and correction to your regional leadership or an Editor for that organization. Confirm who currently holds the role before requesting a change.
 
-Editors should check the organization’s position assignments in the Admin tool. Updating a leadership listing and granting application access are separate tasks; verify both when onboarding a new ITQ or handing the role to a successor.
+Editors should check the organization’s position assignments in F3 Admin. Updating a leadership listing and granting application access are separate tasks; verify both when onboarding a new ITQ or handing the role to a successor.
 
-Do not create a second region or another PAX profile to work around an incorrect assignment.
+Do not create a second region or another F3 Nation profile to work around an incorrect assignment.
 
 ## Helpful references
 

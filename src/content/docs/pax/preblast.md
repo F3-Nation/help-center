@@ -28,7 +28,7 @@ Keep private information out of the Moleskine; preblast content may appear publi
 
 *Form excerpt illustration: choose Send now or Send a day before the event.*
 
-For a workout that is not already on the calendar, follow [the unscheduled-workout guide](../track-preruns/).
+For a workout that is not already on the calendar, follow [the one-off event guide](../track-preruns/).
 
 ## Choose when to send
 
@@ -53,9 +53,9 @@ After the workout, [submit its backblast](/pax/backblast/) from the original pre
 
 ## Write a preblast for a Q in another region
 
-Before editing from your home region’s Slack:
+Before editing from your home region’s Slack workspace:
 
-- You must be the planned Q or Co-Q with a linked Nation identity.
+- You must be the planned Q or Co-Q with a linked F3 Nation profile.
 - The workout must be active and open; neither it nor its series can be private.
 - The host region and any associated AO must be active.
 
@@ -68,11 +68,11 @@ Access is checked again when you save. The host’s **Take Q from other regions�
 
 You can also use `/preblast` to select an eligible upcoming Q in another region if no preblast has been posted yet.
 
-The message goes to the host region’s Slack, not your home workspace. Saving and posting are separate: the edit can save even if delivery fails or the host has no Slack destination.
+The message goes to the host region’s Slack workspace, not your home workspace. Saving and posting are separate: the edit can save even if delivery fails or the host has no Slack destination.
 
 If you can no longer lead, select **Take myself off Q** in that form. It removes only your assignment. Coordinate with the host region about a replacement.
 
-Remote preblast access does not grant backblast access. You may still need to join the host region’s Slack to submit the backblast.
+Remote preblast access does not grant backblast access. You may still need to join the host region’s Slack workspace to submit the backblast.
 
 <div class="annotated-screenshot">
 <img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor excerpt showing Take myself off Q above the example preblast text." />

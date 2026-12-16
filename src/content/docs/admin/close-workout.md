@@ -1,5 +1,5 @@
 ---
-title: "Close or Reopen an AO Event"
+title: "Close or reopen an AO event"
 description: "Cancel one scheduled workout in Slack, explain the closure publicly, and check what changes."
 audience: "Admin required"
 reviewStatus: "Source-reviewed draft; Slack Builder capture; live closure not tested"
@@ -12,12 +12,12 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 ## Before you start
 
 - Check the AO and date.
-- Regional F3 Nation App admins and PAX assigned as Site Q can close events. Being the workout’s Q or a Slack workspace admin does not grant this access.
+- Regional Admins and PAX assigned as Site Q can close events. Being the workout’s Q or a Slack workspace admin does not grant this access.
 - Site Qs can close events for any AO
 
 ## Close one date from the Slack calendar
 
-1. In any channel in your region's Slack Workspace, type `/f3-calendar` and press send to open the region's calendar.
+1. In any channel in your region's Slack workspace, type `/f3-calendar` and press **Send** to open the region's calendar.
 2. Select the date and AO, and verify the workout’s time and place. Be particularly careful if similarly named workouts appear.
 3. Open that workout’s action menu and choose **Close Event**.
 
@@ -29,10 +29,10 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 
 *Find the date and AO, open the workout’s three-dot menu, and choose Close Event.*
 
-4. Enter a reason for closing the event. Information in this field will be shown publicly on the F3 Nation Map.
+4. Enter a reason for closing the event. Information in this field will be shown publicly on F3 Map.
 5. Select **Close Event** to submit. **Cancel** leaves the form without submitting the closure.
 6. Check the refreshed calendar for **Closed** on the intended date.
-7. It's a good idea to communicate the closure using the Slack App (or other app) in the AO channel.
+7. Announce the closure in the AO’s Slack channel or other usual communication channel.
 
 <div class="annotated-screenshot">
 <img src="/media/close-event-reason.png" alt="Close Event form with an optional Reason for Closing, public-facing information hint, Cancel, and Close Event buttons." />
@@ -49,19 +49,19 @@ Use **Close Event** for a cancelled workout on one date. It marks that date clos
 | Event record | The individual date is marked closed. The closing reason is recorded with that date. The event is not deleted. |
 | Recurring schedule and AO | This action does not end the repeating schedule, deactivate the AO, or move the venue. |
 | Slack calendar | The date displays **Closed** instead of the usual Q/HC details. Authorized home-region users receive **Reopen Event** rather than ordinary open-event actions. |
-| Map | The F3 Nation Map and f3near.me will show the event closed. |
+| Public workout sites | F3 Map and F3 Near Me show the event as closed. |
 | Automated preblasts | Closed events are skipped when the scheduled sender evaluates them. Closing cannot unsend a message already delivered. |
 | Preblast reminders | Closed dates are excluded from the reminder query. A reminder already sent is not recalled. |
 | Q lineups and calendar images | Their generators label closed dates **CLOSED**. This does not mean every existing posted message or image changes immediately. |
 
 ## How the closure appears on public workout sites
 
-- [F3 Nation Map](https://map.f3nation.com/): the event is marked **Closed** for that date.
-- [f3near.me](https://f3near.me/): the event is marked **Closed** or **Closed this day**.
+- [F3 Map](https://map.f3nation.com/): the event is marked **Closed** for that date.
+- [F3 Near Me](https://f3near.me/): the event is marked **Closed** or **Closed this day**.
 
 ## Reopen the same date
 
-1. In any channel in your region's Slack Workspace, type `/f3-calendar` and press send to open the region's calendar.
+1. In any channel in your region's Slack workspace, type `/f3-calendar` and press **Send** to open the region's calendar.
 2. Select the date and AO, and find the closed workout.
 3. Confirm that the workout is going ahead at the listed time and location.
 4. Open its menu and select **Reopen Event**.

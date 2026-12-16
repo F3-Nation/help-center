@@ -11,7 +11,7 @@ Create a recurring event **series** for a workout that repeats, such as a weekly
 
 ## Before you start
 
-- **Slack:** you need regional F3 Nation App admin access.
+- **Slack:** you need Regional Admin access.
 - **F3 Admin:** you need Editor permission or higher for the workout’s AO, directly or through its parent organizations. A Site Q assignment or Slack workspace admin role alone does not grant these permissions.
 - Have the AO, meeting location, event type, and schedule ready.
 - Check the existing calendar so you do not add a second copy of a workout already scheduled.
@@ -61,7 +61,7 @@ Create a recurring event **series** for a workout that repeats, such as a weekly
 
 ## Create a recurring event in Slack
 
-1. In your region’s Slack workspace, type `/f3-nation-settings` and press send.
+1. In your region’s Slack workspace, type `/f3-nation-settings` and press **Send**.
 2. Under **Calendar Management**, select **Manage Schedules & Events**.
 3. Open **Manage Series** and select **Add Series**.
 

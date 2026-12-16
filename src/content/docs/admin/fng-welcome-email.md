@@ -9,7 +9,7 @@ apps: [slackbot]
 
 The `/fng` welcome email does **not** have a regional message-template setting. Its wording is defined by the app; it inserts the greeting, region name, and the region’s saved Slack invitation link. Changing the Slack welcome-message template does not change this email.
 
-For local information, social links, and getting-started guidance after someone joins Slack, use the separate customizable **welcome DM**. See the [regional admin handbook’s welcome settings](../slackbot-guide/#welcome-messages-and-fng-follow-up).
+For local information, social links, and getting-started guidance after someone joins Slack, use the separate customizable **welcome DM**. See the [Regional Admin handbook’s welcome settings](../slackbot-guide/#welcome-messages-and-fng-follow-up).
 
 The DM is sent when someone joins the workspace, if enabled. It cannot replace the invitation email for someone who has not joined Slack yet. Welcome channel posts are another separate delivery path.
 

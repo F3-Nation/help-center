@@ -2,10 +2,10 @@
 export const appLabels = {
   slackbot: 'Slackbot',
   me: 'F3 Me',
-  map: 'Map',
-  admin: 'Admin portal',
+  map: 'F3 Map',
+  admin: 'F3 Admin',
   auth: 'Sign-in',
-  'region-pages': 'Region pages',
+  'region-pages': 'Region Pages',
   homepage: 'F3 Nation website',
   api: 'API',
 } as const;

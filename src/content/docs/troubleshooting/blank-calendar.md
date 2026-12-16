@@ -23,13 +23,15 @@ A quiet calendar does not always mean your workouts are gone. A workspace or fil
 
 *Calendar illustration: check AO, event-type, start-date, and Other options filters.*
 
-## Ask an admin to check
+<span id="ask-an-admin-to-check"></span>
 
-An authorized regional admin can confirm the recurring series is active, belongs to the right region, and has dates generated for the period you need. An AO record alone does not create a weekly schedule: the series supplies the recurring dates.
+## Ask a Regional Admin to check
 
-In Admin, use the **Region filter** to list a region’s AOs. Typing a region name into an AO-name search can hide valid records.
+A Regional Admin can confirm the recurring series is active, belongs to the right region, and has dates generated for the period you need. An AO record alone does not create a weekly schedule: the series supplies the recurring dates.
 
-If one date is missing, check that instance; if every date for a workout is missing, check its series. Keep the interactive calendar, calendar image, and public Map checks separate.
+In F3 Admin, use the **Region filter** to list a region’s AOs. Typing a region name into an AO-name search can hide valid records.
+
+If one date is missing, check that instance; if every date for a workout is missing, check its series. Keep the interactive calendar, calendar image, and F3 Map checks separate.
 
 If the calendar hangs or remains empty, capture the time, region, affected date range, and filters used. Send those details to regional tech support.
 
