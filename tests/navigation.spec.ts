@@ -229,3 +229,37 @@ test('search rejects mid-word fragments and highlights short F3 terms as words',
     expect(marks.every(mark => new RegExp('^' + term + 's?$', 'i').test(mark))).toBe(true);
   }
 });
+
+test('What can I do suggests the permissions section without hijacking other searches', async ({ page }) => {
+  const search = page.locator('#search');
+  const suggestion = page.getByRole('link', { name: 'Permissions: who administers what?', exact: true });
+  await search.fill('What can I do?');
+  await expect(suggestion).toBeVisible();
+  await suggestion.click();
+  await expect(page.locator('.reader-article:visible #permissions-who-administers-what')).toBeInViewport();
+  await page.keyboard.press('Escape');
+  await expect(suggestion).toBeFocused();
+  await search.fill('what can I do about backblasts');
+  await expect(suggestion).toBeHidden();
+  await expect(page.locator('#articles article:visible').first()).toContainText('Submit a backblast');
+  await search.fill('how do I');
+  await expect(suggestion).toBeHidden();
+  await expect(page.locator('#search-hint')).toBeVisible();
+});
+
+test('Permissions highlights the handbook section and keeps it discoverable outside filters', async ({ page }) => {
+  await page.locator('#search').fill('Permissions');
+  const first = page.locator('#articles article:visible').first().locator('.search-section');
+  await expect(first).toHaveAttribute('href', /admin\/slackbot-guide\/#permissions-who-administers-what$/);
+  await expect(first.locator('mark')).toHaveText('Permissions');
+  const suggestion = page.locator('#permissions-suggestion');
+  await expect(suggestion).toBeHidden();
+  await page.locator('#app-select').selectOption('admin');
+  await expect(suggestion).toBeVisible();
+  await expect(page.locator('#articles article:visible [href*="/admin/slackbot-guide/"]')).toHaveCount(0);
+  await page.locator('#app-select').selectOption('');
+  await page.locator('#audience').selectOption('PAX');
+  await expect(suggestion).toBeVisible();
+  await page.locator('#clear').click();
+  await expect(suggestion).toBeHidden();
+});

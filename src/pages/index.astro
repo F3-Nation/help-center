@@ -25,7 +25,9 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
 <main><aside><select id="audience" aria-label="Filter articles by audience"><option value="">Role: Everyone</option><option value="PAX">Role: PAX</option><option value="admin">Editors, admins, owners</option></select><select id="topic-select" aria-label="Filter articles by topic"><option value="">Topic: All topics</option>{topics.map(t=><option value={t}>Topic: {t}</option>)}</select><select id="app-select" aria-label="Filter articles by app"><option value="">App: All apps</option>{availableApps.map(app => <option value={app}>App: {appLabels[app]}</option>)}</select><h2>Browse topics</h2><nav id="topics" aria-label="Topics"><button data-topic="" aria-pressed="true">All topics</button>{topics.map(t=><button data-topic={t} aria-pressed="false">{t}</button>)}</nav></aside>
 <section id="results" tabindex="-1">
-<div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p><p id="search-hint" role="status" hidden>Add a topic to your search, like “backblast” or “calendar”.</p>
+<div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p>
+<p id="permissions-suggestion" hidden>Looking for your role’s permissions? <a class="search-section" href={`${base}/admin/slackbot-guide/#permissions-who-administers-what`}>Permissions: who administers what?</a></p>
+<p id="search-hint" role="status" hidden>Add a topic to your search, like “backblast” or “calendar”.</p>
 <div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
 <footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
 <dialog id="reader" aria-labelledby="reader-title">
@@ -180,7 +182,9 @@ function render(){
   }
   const box=item.card.querySelector<HTMLElement>('.search-match')!;box.hidden=!show||!words.length;box.replaceChildren();
   if(show&&words.length&&best){
-   const jump=document.createElement('a');jump.className='search-section';jump.href=item.link.getAttribute('href')!+(best.anchor?'#'+encodeURIComponent(best.anchor):'');jump.textContent=best.heading||'Read matching passage';
+   const jump=document.createElement('a');jump.className='search-section';jump.href=item.link.getAttribute('href')!+(best.anchor?'#'+encodeURIComponent(best.anchor):'');
+   if(best.heading) highlighted(jump,best.heading,highlights);
+   else jump.textContent='Read matching passage';
    const excerpt=document.createElement('p');const first=best.text.search(highlights);
    let start=Math.max(0,first-80);
    if(start>0){const boundary=best.text.indexOf(' ',start);if(boundary>=0)start=boundary+1;}
@@ -191,6 +195,11 @@ function render(){
   return {...item,show,score:bestScore+words.reduce((n,w)=>n+(w.test(item.title)?8:0),0)};
  });
  scored.sort((a,b)=>words.length?b.score-a.score||a.order-b.order:a.order-b.order).forEach(item=>document.querySelector('#articles')!.append(item.card));
+ const suggestion=document.querySelector<HTMLElement>('#permissions-suggestion')!;
+ const guidePath=suggestion.querySelector('a')!.pathname;
+ const guideVisible=scored.some(item=>item.show && item.link.pathname===guidePath);
+ const asksAboutPermissions=/^(what\s+can\s+i\s+do|permissions?)[?!.]*$/i.test(input.value.trim());
+ suggestion.hidden=!asksAboutPermissions || guideVisible;
  const count=scored.filter(i=>i.show).length;
  document.querySelector('#count')!.textContent=`${count} articles`;
  document.querySelector('#heading')!.textContent=needsTopic?'What do you need help with?':words.length?(completeMatch?'Search results across all articles':'Closest matches across all articles'):topic||'All articles';
