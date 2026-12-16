@@ -797,6 +797,59 @@
       ],
       "accuracyReviewedAt": "2026-12-15",
       "limitations": "Creation form, menu routing, and series submission source inspected. No authenticated creation, production deployment confirmation, or live end-to-end permission/API validation performed. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity."
+    },
+    {
+      "article": "src/content/docs/admin/rename-region.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/*/page.tsx",
+            "apps/admin/src/app/_components/org/org-table.tsx",
+            "apps/admin/src/app/_components/org/org-admin-config.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "apps/admin/src/app/_components/modal/org-editor-config.ts",
+            "packages/shared/src/app/org-hierarchy.ts",
+            "packages/api/src/check-has-role-on-org.ts",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/org.test.ts",
+            "packages/db/drizzle/schema.ts",
+            "apps/slackbot/features/config.py"
+          ],
+          "accuracyReviewedRevision": "e7ef86a808215cad45b84cb0512835d884537966"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Reviewed name-only edits, role scope, stable record IDs, Slack associations and workout references. Source inspection only; no authenticated saves, Slack interactions or deployment verification."
+    },
+    {
+      "article": "src/content/docs/admin/split-region.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/*/page.tsx",
+            "apps/admin/src/app/_components/org/org-table.tsx",
+            "apps/admin/src/app/_components/org/org-admin-config.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "apps/admin/src/app/_components/modal/org-editor-config.ts",
+            "packages/shared/src/app/org-hierarchy.ts",
+            "packages/api/src/check-has-role-on-org.ts",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/org.test.ts",
+            "packages/db/drizzle/schema.ts",
+            "apps/slackbot/features/config.py",
+            "apps/admin/src/app/_components/org/add-org-button.tsx",
+            "packages/api/src/lib/move-ao-locs-to-new-region.ts",
+            "packages/api/src/router/request.test.ts"
+          ],
+          "accuracyReviewedRevision": "e7ef86a808215cad45b84cb0512835d884537966"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Reviewed region creation, AO destination access and location handling. Historical report grouping and individual workspace configurations were not verified. Source inspection only; no authenticated saves, Slack interactions or deployment verification."
     }
   ]
 }
