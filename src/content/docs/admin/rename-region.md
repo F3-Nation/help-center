@@ -13,7 +13,7 @@ A rename keeps the region’s ID, so the existing Slack workspace connection and
 
 ## Rename in Slack
 
-Use this option if you’re a regional Nation App admin in the connected workspace. Being a Slack workspace admin alone doesn’t grant that access.
+Use this option if you’re a Regional Admin for the region connected to this Slack workspace. Being a Slack workspace admin alone doesn’t grant that access.
 
 1. In the workspace connected to the region you want to rename, run `/f3-nation-settings`.
 2. Under **Region Management**, select **Region Info**.
@@ -26,7 +26,7 @@ Use this option if you’re a regional Nation App admin in the connected workspa
 *Choose Region Info, not SLT Settings.*
 
 3. In **Edit Region**, confirm the current **Region Title**, then replace it with the new name.
-4. Check **Region Admins** before submitting. This form also saves the admin list. Removing someone from the list can remove their regional admin access. If anyone is missing, close the form and use F3 Admin for a name-only change.
+4. Check **Region Admins** before submitting. This form also saves the list of Regional Admins. Removing someone from the list can remove their Regional Admin access. If anyone is missing, close the form and use F3 Admin for a name-only change.
 
 <div class="annotated-screenshot">
 <img src="/media/region-slack-title.png" alt="Edit Region showing Example North in Region Title, the Region Admins selector and Submit." />
@@ -35,9 +35,9 @@ Use this option if you’re a regional Nation App admin in the connected workspa
 <span class="screenshot-highlight" aria-hidden="true" style="left:80.5%;top:91.5%;width:14%;height:5%"></span>
 </div>
 
-*Change the title and keep the existing admins selected.*
+*Change the title and keep the existing Regional Admins selected.*
 
-5. Leave the other settings unchanged and select **Submit**. Reopen **Region Info** to confirm the new title and the admin list.
+5. Leave the other settings unchanged and select **Submit**. Reopen **Region Info** to confirm the new title and the **Region Admins** list.
 
 ## Rename in F3 Admin
 
@@ -69,6 +69,6 @@ You need **Editor** or **Admin** access for the region, directly or through a pa
 
 ## If the change doesn’t appear
 
-Reopen the record in the tool you used. If you can’t save, ask a regional admin to [check your access](../give-regional-access/) rather than adding another region.
+Reopen the record in the tool you used. If you can’t save, ask a Regional Admin to [check your access](../give-regional-access/) rather than adding another region.
 
 Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

@@ -11,15 +11,15 @@ Create a one-off event with Slack’s **Manage Single Events** or F3 Admin’s *
 
 ## Before you start
 
-- **Slack:** regional F3 Nation App admin access is required.
+- **Slack:** Regional Admin access is required.
 - **F3 Admin:** creating an event instance requires Editor permission or higher for its AO, directly or through its parent organizations. A Site Q assignment alone does not grant these settings permissions.
 - Confirm the AO and event date. Before adding a workout, check that it is not already scheduled.
 
-For a repeating workout, use [Create a recurring AO event](../create-recurring-event/). For a one-off workout without admin access, see [Create a one-off event with a preblast or backblast](../../pax/track-preruns/).
+For a repeating workout, use [Create a recurring AO event](../create-recurring-event/). For a one-off workout without access to these settings, see [Create a one-off event with a preblast or backblast](../../pax/track-preruns/).
 
 ## Open Manage Single Events
 
-1. In any channel in your region's Slack Workspace, type `/f3-nation-settings` and press send.
+1. In any channel in your region's Slack workspace, type `/f3-nation-settings` and press **Send**.
 2. Under **Calendar Management**, select **Manage Schedules & Events**.
 3. Open the menu beside **Manage Single Events**.
 
@@ -117,7 +117,7 @@ For a repeating workout, use [Create a recurring AO event](../create-recurring-e
 
 ## Close, reopen, or delete
 
-- To cancel one date or restore a cancelled workout, use [Close or Reopen an AO Event](../close-workout/). Site Qs can use that calendar route too.
+- To cancel one date or restore a cancelled workout, use [Close or reopen an AO event](../close-workout/). Site Qs can use that calendar route too.
 - **Delete** deactivates the event. Use **Close** for a cancellation instead.
 
 To create a repeating workout, use [Create a recurring AO event](../create-recurring-event/).

@@ -1,5 +1,5 @@
 ---
-title: "Give someone regional admin or editor access"
+title: "Give someone Regional Admin or Editor access"
 description: "Choose the correct person, region and application role without changing Slack membership."
 audience: "Admin required"
 reviewStatus: "Local source-reviewed draft; authenticated workflow not tested"
@@ -7,7 +7,7 @@ topic: "Regional administration"
 apps: [admin]
 ---
 
-Use **Manage Access** in F3 Admin to give an existing Nation user an application role for your region. To make someone another regional admin, assign **Admin** to the **region**, not just an AO.
+Use **Manage Access** in F3 Admin to give an existing F3 Nation user an application role for your region. To make someone a Regional Admin, assign **Admin** to the **region**, not just an AO.
 
 This is separate from making someone a Slack workspace admin or assigning a leadership position such as ITQ or Site Q.
 
@@ -15,14 +15,14 @@ This is separate from making someone a Slack workspace admin or assigning a lead
 
 You must have Admin access for the organization whose roles you are changing, directly or through an organization above it. Editor access alone is not enough to grant roles. Choose the narrowest access needed: someone who only edits records may need **Editor**, not **Admin**.
 
-Use the person’s existing Nation profile; do not create another profile just to give access. Confirm their identity and the intended region first.
+Use the person’s existing F3 Nation profile; do not create another profile just to give access. Confirm their identity and the intended region first.
 
 ## Give access
 
 1. Open [F3 Admin](https://admin.f3nation.com/) and sign in.
 2. Find the person in **My Users**. Open the row’s menu and choose **Manage Access**. You can also open their user record and choose **Manage Access**; finish or cancel any unrelated profile edits first because switching can lose unsaved progress.
 3. In **Roles**, find the intended region’s organization row. If it is not listed, choose **Add organization** and select the region—not the Nation or an individual AO.
-4. Select **Admin** to give regional administration access, or **Editor** when that is the access needed. Preserve other assignments unless you intend to change them.
+4. Select **Admin** to make someone a Regional Admin, or **Editor** when that is the access needed. Preserve other assignments unless you intend to change them.
 5. Review the person, organization and selected roles, then select **Manage Access** to save.
 
 <figure>

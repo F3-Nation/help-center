@@ -34,7 +34,7 @@ List each AO, its destination region and the locations of its upcoming workouts.
 
 *The Active and Only Mine filters can hide an existing region. Select any F3 Admin screenshot to enlarge it.*
 
-3. Enter the **Name** and choose the correct **Area or Territory**. If the list is disabled and says no active editable Area or Territory is available, ask an editor or admin for that Area or Territory to add the region.
+3. Enter the **Name** and choose the correct **Area or Territory**. If the list is disabled and says no active editable Area or Territory is available, ask an Editor or Admin for that Area or Territory to add the region.
 
 <a class="annotated-screenshot web-form" href="/media/region-admin-create.png" target="_blank" rel="noopener" aria-label="Open full-size screenshot in a new tab: Add Region form with Example South in Name, no editable Area or Territory, Active status and Save Changes.">
 <img src="/media/region-admin-create.png" alt="Add Region form with Example South in Name, no editable Area or Territory, Active status and Save Changes." />
@@ -78,7 +78,7 @@ If a move fails or a workout appears at the wrong location, note the AO, both re
 
 ## Connect a new Slack workspace
 
-Skip this step for the workspace staying with the original region. For a new workspace, have an authorized admin [install the Nation App](../install-connect/) and confirm the destination region exists in F3 Admin first.
+Skip this step for the workspace staying with the original region. For a new workspace, first confirm the destination region exists in F3 Admin. Then ask someone with Slack app installation permission to [install the F3 Nation Slackbot](../install-connect/).
 
 1. In the **new workspace**, run `/f3-nation-settings`. Select **Migration Settings**. If you see **Region Info** instead, check which workspace you’re in before continuing.
 

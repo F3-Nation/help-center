@@ -7,7 +7,7 @@
 ### Less tech friction. More time in the gloom.
 
 Practical answers for the PAX—and the volunteers who keep F3’s technology moving.
-From your first Slackbot command to regional administration, this project turns
+From your first F3 Nation Slackbot command to regional administration, this project turns
 hard-won answers into guidance the next guy can actually find.
 
 **Find an answer. Learn the tools. Help the next PAX.**
@@ -23,7 +23,7 @@ hard-won answers into guidance the next guy can actually find.
 | Your mission | Your starting point |
 | --- | --- |
 | Get comfortable with the Slackbot | [PAX quick start and handbook](src/content/docs/pax/slackbot-guide.md) |
-| Configure tools for your region | [Regional admin handbook](src/content/docs/admin/slackbot-guide.md) |
+| Configure tools for your region | [Regional Admin handbook](src/content/docs/admin/slackbot-guide.md) |
 | Find regional leadership or your ITQ | [Organization and ITQ guide](src/content/docs/pax/organization-and-itqs.md) |
 | Understand missing data or delayed changes | [Troubleshooting updates](src/content/docs/troubleshooting/changes-not-showing.md) |
 | Get help with something not covered | [Where to ask for help](src/content/docs/troubleshooting/get-help.md) |
@@ -33,7 +33,7 @@ hard-won answers into guidance the next guy can actually find.
 
 - **PAX:** profiles, Slack tools, workout information, attendance, and statistics.
 - **Qs and Site Qs:** Q commitments, preblasts, backblasts, and accurate event information.
-- **Regional administrators and ITQs:** configuration, permissions, troubleshooting, and supporting your region.
+- **Regional Admins and ITQs:** configuration, permissions, troubleshooting, and supporting your region.
 
 The goal is useful guidance at two speeds: **a quick answer when you need it,
 and a deeper handbook when you want to understand the options.** Permission-dependent

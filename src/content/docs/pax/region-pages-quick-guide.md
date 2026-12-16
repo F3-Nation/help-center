@@ -18,7 +18,7 @@ Going downrange or welcoming a visitor? Your region’s public workout page is a
 5. For one-time changes or holidays, confirm the current plan with the region before traveling.
 
 :::caution
-A public region page is not the Slack Q-signup calendar. Do not assume member directories or every one-off event are available on every page.
+A public region page is not the Slack calendar where you sign up to Q. Do not assume member directories or every one-off event are available on every page.
 :::
 
 <div class="annotated-screenshot">
@@ -30,4 +30,4 @@ A public region page is not the Slack Q-signup calendar. Do not assume member di
 
 ## Helpful links
 
-- [F3 Region Pages](https://regions.f3nation.com/)
+- [Region Pages](https://regions.f3nation.com/)

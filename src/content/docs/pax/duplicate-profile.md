@@ -13,7 +13,7 @@ Two profiles, one PAX? Choose the account you want to keep, then ask authorized 
 
 1. Choose one email you intend to keep for F3; a personal email avoids losing access when work or school accounts end.
 2. Before requesting a merge, update your logins in regional Slack workspaces to use that same email. The form links Slack’s change-email instructions.
-3. If you cannot access an old email or have already made a second Slack login, ask that region’s Slack admin for help with the old account before requesting the merge.
+3. If you cannot access an old email or have already made a second Slack login, ask that region’s Slack workspace admin for help with the old account before requesting the merge.
 4. Open the Request to Merge F3 Profile form linked below. Read its instructions, enter the email to keep and the old emails, and indicate whether you want to discuss the process before action is taken.
 5. After the merge is completed, sign in to [https://me.f3nation.com](https://me.f3nation.com) and check the combined profile and history.
 

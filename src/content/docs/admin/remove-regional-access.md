@@ -1,15 +1,15 @@
 ---
 title: "Remove someone’s regional app access"
-description: "Remove or reduce an application role while preserving the person’s Nation profile and attendance history."
+description: "Remove or reduce an application role while preserving the person’s F3 Nation profile and attendance history."
 audience: "Admin required"
 reviewStatus: "Local source-reviewed draft; authenticated workflow not tested"
 topic: "Regional administration"
 apps: [admin]
 ---
 
-Use **Manage Access** in F3 Admin to remove an organization role. **Do not delete the person’s Nation profile** to revoke regional administration access.
+Use **Manage Access** in F3 Admin to remove an organization role. **Do not delete the person’s F3 Nation profile** to revoke regional administration access.
 
-Removing an app role is separate from removing Slack membership, changing Slack workspace-admin status, or ending a leadership position. Review those separately when handing over a responsibility.
+Removing an app role is separate from removing Slack membership, changing the Slack workspace admin role, or ending a leadership position. Review those separately when handing over a responsibility.
 
 ## Before you start
 
@@ -42,4 +42,4 @@ If the person still has access, check for an Admin assignment on an organization
 
 If you cannot change the assignment, contact an administrator with the required organizational scope. Do not delete the user, change their home region, or create a second profile to work around access controls.
 
-For granting access, see [Give someone regional admin or editor access](../give-regional-access/). For the difference between app access, Slack administration and leadership titles, see the [handbook’s permissions section](../slackbot-guide/#permissions-who-administers-what).
+For granting access, see [Give someone Regional Admin or Editor access](../give-regional-access/). For the difference between app access, Slack administration and leadership titles, see the [handbook’s permissions section](../slackbot-guide/#permissions-who-administers-what).
