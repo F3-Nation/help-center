@@ -9,7 +9,7 @@ apps: [admin, slackbot]
 
 To rename a region, edit its existing record **once**, in Slack or F3 Admin. For example, change Example Valley to Example North rather than using **Add Region**.
 
-A rename keeps the region’s ID, so the existing Slack workspace connection and past workout records stay in place. It doesn’t rename the Slack workspace or move any AOs (Areas of Operations). If some AOs are leaving, see [Split a region](../split-region/).
+A rename keeps the region’s ID, so the existing Slack workspace connection and past workout records stay in place. It doesn’t rename the Slack workspace or move any AOs (Areas of Operations). If some AOs are leaving, see [Split/Starfish a Region](../split-region/).
 
 ## Rename in Slack
 
