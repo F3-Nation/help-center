@@ -205,3 +205,27 @@ test('copy article link follows reader navigation and reports clipboard failures
   await expect(page.getByLabel('Article link to copy')).toBeVisible();
   await expect(page.getByLabel('Article link to copy')).toHaveValue(new URL('/pax/calendar-views/', page.url()).href);
 });
+
+test('common words alone prompt for a topic without highlighting unrelated articles', async ({ page }) => {
+  const search = page.locator('#search');
+  await search.fill('what can I do');
+  await expect(page.locator('#articles article:visible')).toHaveCount(0);
+  await expect(page.getByRole('status').filter({ hasText: /add a topic/i })).toBeVisible();
+  await expect(page.locator('.search-match mark')).toHaveCount(0);
+  await search.fill('what can I do about backblasts');
+  await expect(page.locator('.search-match mark').first()).toHaveText(/^backblasts?$/i);
+  await page.locator('#clear').click();
+  await expect(page.locator('#heading')).toHaveText('All articles');
+});
+
+test('search rejects mid-word fragments and highlights short F3 terms as words', async ({ page }) => {
+  const search = page.locator('#search');
+  await search.fill('ackblast');
+  await expect(page.locator('#articles article:visible')).toHaveCount(0);
+  for (const term of ['Q', 'AO']) {
+    await search.fill(term);
+    const marks = await page.locator('.search-match mark').allTextContents();
+    expect(marks.length).toBeGreaterThan(0);
+    expect(marks.every(mark => new RegExp('^' + term + 's?$', 'i').test(mark))).toBe(true);
+  }
+});
