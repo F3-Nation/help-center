@@ -53,7 +53,7 @@ Open the event menu for actions on that particular date. Check the event details
 
 **HC** means you intend to show up. **Q** identifies who leads. **Backblast attendance** records who actually posted. Do not assume an HC creates attendance or that someone absent from your workspace needs a second Nation profile.
 
-Use the workout’s menu to change your commitment. If you can’t change a Q assignment or edit a record, ask the regional helper to check the applicable permissions rather than creating another event.
+Use the workout’s menu to change your commitment. See how to [change Q assignments or step down](../assign-q/). If you can’t change a Q assignment or edit a record, ask the regional helper to check the applicable permissions rather than creating another event.
 
 ## Event tags and calendar images
 
@@ -71,7 +71,8 @@ Choose the correct scheduled event. An unscheduled/off-the-books entry is not a 
 
 **Send now** publishes immediately. A scheduled preblast waits for the region’s configured day-before sending time. The generic automated preblast is a separate fallback, controlled by regional settings; it is not a universal “12 hours before” guarantee.
 
-[Write, schedule, and edit a preblast](../preblast/)
+- [Write, schedule, and edit a preblast](../preblast/)
+- [Change one workout’s start time or location](../change-workout-start/)
 
 ## After the workout: backblasts
 
@@ -80,6 +81,7 @@ Record the correct date and AO, Q and Co-Qs, actual attendees, and workout narra
 Keep personal emergency details out of the narrative. Save longer writing elsewhere before closing a Slack window, and confirm submission before assuming it was recorded.
 
 - [Complete a backblast](../backblast/)
+- [Find and manage missing backblasts](../missing-backblasts/)
 - [Give visiting PAX credit](../visiting-pax-attendance/)
 - [Investigate missing attendance](../../troubleshooting/missing-stats/)
 

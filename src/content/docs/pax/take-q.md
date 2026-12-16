@@ -51,7 +51,7 @@ After signup, you can [edit the event’s preblast from your home calendar](../c
 
 ## HC and Q assignments are different
 
-**Un-HC** does not remove a Q or Co-Q assignment. If you can no longer lead, ask your Regional ITQ for help changing the assignment.
+**Un-HC** does not remove a Q or Co-Q assignment. If you can no longer lead, [take yourself off Q or arrange a replacement](../assign-q/).
 
 ## If someone else takes the Q first
 

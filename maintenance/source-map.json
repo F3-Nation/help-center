@@ -134,7 +134,8 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
-            "apps/slackbot/features/backblast.py"
+            "apps/slackbot/features/backblast.py",
+            "apps/slackbot/utilities/database/special_queries.py"
           ],
           "accuracyReviewedRevision": null
         }
@@ -291,7 +292,8 @@
             "docs/specs/slack-calendar-home-other-regions.md",
             "apps/slackbot/scripts/auto_preblast_send.py",
             "apps/slackbot/features/calendar/preblast_views.py",
-            "apps/slackbot/utilities/database/special_queries.py"
+            "apps/slackbot/utilities/database/special_queries.py",
+            "apps/slackbot/infrastructure/api_client/event_instance_repository.py"
           ],
           "accuracyReviewedRevision": null
         }
@@ -764,7 +766,9 @@
             "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
             "apps/admin/src/app/_components/modal/admin-event-instances-modal.tsx",
             "packages/api/src/router/event.ts",
-            "packages/api/src/check-has-role-on-org.ts"
+            "packages/api/src/check-has-role-on-org.ts",
+            "apps/slackbot/features/calendar/preblast_views.py",
+            "apps/slackbot/features/calendar/event_preblast.py"
           ],
           "accuracyReviewedRevision": "4a710665211445dc2cf63085eabfcdce6cff6e5b"
         }
@@ -863,6 +867,94 @@
       ],
       "accuracyReviewedAt": "2026-12-16",
       "limitations": "Reviewed region creation, AO destination access and location handling. Historical report grouping and individual workspace configurations were not verified. Reviewed Slack AO scope and connection request/approval. Builder-only Close controls omitted on connection screens. Admin capture shows unavailable parent access. Full Admin dialogs and tables with browser-local example values, unrelated data and logos removed and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification."
+    },
+    {
+      "article": "src/content/docs/pax/change-workout-start.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/utilities/database/special_queries.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/features/calendar/home.py",
+            "apps/slackbot/features/calendar/preblast_views.py",
+            "apps/slackbot/features/calendar/event_preblast.py",
+            "apps/slackbot/features/calendar/other_region_preblast.py",
+            "apps/slackbot/application/preblast/service.py",
+            "apps/slackbot/application/event_instance/service.py",
+            "apps/slackbot/infrastructure/api_client/event_instance_repository.py",
+            "packages/api/src/router/event-instance.ts"
+          ],
+          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Checked the home-region calendar editor, delivery choices, location and start time updates, and retained end time. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+    },
+    {
+      "article": "src/content/docs/pax/assign-q.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/utilities/database/special_queries.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/features/calendar/home.py",
+            "apps/slackbot/features/calendar/preblast_views.py",
+            "apps/slackbot/features/calendar/event_preblast.py",
+            "apps/slackbot/utilities/slack/orm.py",
+            "apps/slackbot/application/preblast/service.py",
+            "packages/api/src/router/attendance.ts"
+          ],
+          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Checked planned lineup replacement, notifications and self-removal, not message delivery. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+    },
+    {
+      "article": "src/content/docs/pax/missing-backblasts.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/utilities/database/special_queries.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/features/backblast.py"
+          ],
+          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Checked eligibility, date and AO filters, reminder recipients and dismissal, not message delivery. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
+    },
+    {
+      "article": "src/content/docs/admin/leadership-assignments.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/utilities/database/special_queries.py",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/features/positions.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/utilities/slack/orm.py",
+            "apps/slackbot/application/position/service.py",
+            "apps/admin/src/app/positions/page.tsx",
+            "apps/admin/src/app/positions/assignments-table.tsx",
+            "packages/api/src/router/position.ts",
+            "packages/api/src/check-has-role-on-org.ts"
+          ],
+          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-16",
+      "limitations": "Checked Slack position replacement and individual web assignments, not custom position creation. Source review only; authenticated screens, saves and deployment not verified. Screenshots pending."
     }
   ]
 }

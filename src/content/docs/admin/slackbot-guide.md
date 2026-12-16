@@ -61,7 +61,7 @@ Some features are conditional. For example, Achievement Settings is restricted t
 
 ### Editing lock
 
-**Lock editing of backblasts?** restricts editing to Qs, Co-Qs, Site-Q, AOQs, or admins according to the form’s permission guidance. Resolve the correct assignment rather than disabling the lock for a single user.
+**Lock editing of backblasts?** limits edits to a posted backblast to the Q, Co-Qs, original poster, Site Qs, and Regional Admins. Resolve the correct assignment rather than disabling the lock for a single user.
 
 ### Weather
 
@@ -322,7 +322,7 @@ The exact navigation into the editor varies by access and entry point; this is n
 
 ## SLT assignments
 
-**SLT Settings** starts by selecting the organization whose positions you are editing. Review the position names and their descriptions, then the people assigned. **New Position** and **Edit Positions** manage custom position definitions. A title’s name alone is not proof that every tool grants that person the same permissions.
+To [assign or remove a Site Q or regional leader](../leadership-assignments/), use **SLT Settings** or F3 Admin. **New Position** and **Edit Positions** manage custom position definitions. A title’s name alone is not proof that every tool grants that person the same permissions.
 
 ## Kotter reports: who receives what?
 
@@ -392,7 +392,7 @@ When the displayed feels-like temperature is below 32°F, the Gloom Misery Index
 
 ## Closed workouts and missing backblasts
 
-**Missing Backblasts** excludes closed workouts. If a workout is closed after you opened the list, its **Notify Q** action skips the reminder and refreshes the list with a notice. Do not reopen a legitimately closed workout just to make it appear in the report.
+[Missing Backblasts](../../pax/missing-backblasts/) excludes closed workouts. If a workout is closed after you opened the list, its **Notify Q** action skips the reminder and refreshes the list with a notice. Do not reopen a legitimately closed workout just to make it appear in the report.
 
 ## Source notes
 
