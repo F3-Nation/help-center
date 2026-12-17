@@ -25,7 +25,10 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
 <main><aside><select id="audience" aria-label="Filter articles by audience"><option value="">Role: Everyone</option><option value="PAX">Role: PAX</option><option value="admin">Editors, admins, owners</option></select><select id="topic-select" aria-label="Filter articles by topic"><option value="">Topic: All topics</option>{topics.map(t=><option value={t}>Topic: {t}</option>)}</select><select id="app-select" aria-label="Filter articles by app"><option value="">App: All apps</option>{availableApps.map(app => <option value={app}>App: {appLabels[app]}</option>)}</select><h2>Browse topics</h2><nav id="topics" aria-label="Topics"><button data-topic="" aria-pressed="true">All topics</button>{topics.map(t=><button data-topic={t} aria-pressed="false">{t}</button>)}</nav></aside>
 <section id="results" tabindex="-1">
-<div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p><div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
+<div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p>
+<p id="permissions-suggestion" hidden>Looking for your role’s permissions? <a class="search-section" href={`${base}/admin/slackbot-guide/#permissions-who-administers-what`}>Permissions: who administers what?</a></p>
+<p id="search-hint" role="status" hidden>Add a topic to your search, like “backblast” or “calendar”.</p>
+<div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
 <footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
 <dialog id="reader" aria-labelledby="reader-title">
 <div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><div class="reader-share"><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a><button id="reader-copy" type="button">Copy link to article</button><span id="reader-copy-status" role="status"></span><input id="reader-copy-fallback" aria-label="Article link to copy" readonly hidden /></div></div>
@@ -124,11 +127,17 @@ let topic='';
 const topicSelect=document.querySelector<HTMLSelectElement>('#topic-select')!;
 topicSelect.addEventListener('change',()=>{topic=topicSelect.value;input.value='';render();});
 const cards = [...document.querySelectorAll<HTMLElement>('#articles article')];
-const ignored = new Set(['a','an','the','what','does','do','is','are','how','can','i','my','to','of','in','it','why','often','when']);
+const ignored = new Set(['a','an','about','the','what','does','do','is','are','how','can','i','my','to','of','in','it','why','often','when']);
 function queryWords(value: string) {
  const terms=value.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[];
  const useful=terms.filter(w=>!ignored.has(w));
- return [...new Set((useful.length?useful:terms).map(w=>w.length>5&&w.endsWith('ing')?w.slice(0,-3):w.length>5&&w.endsWith('ed')?w.slice(0,-2):w.length>4&&w.endsWith('s')?w.slice(0,-1):w))];
+ return [...new Set(useful.map(w=>w.length>5&&w.endsWith('ing')?w.slice(0,-3):w.length>5&&w.endsWith('ed')?w.slice(0,-2):w.length>4&&w.endsWith('s')?w.slice(0,-1):w))];
+}
+// Match short terms like Q and AO as words (including plurals), not prefixes.
+// Longer terms still support partial typing and the stems from queryWords.
+function wordPattern(word:string) {
+ const suffix=word.length<=2 ? 's?' : '[\\p{L}\\p{N}]*';
+ return '(?<![\\p{L}\\p{N}])'+word+suffix+'(?![\\p{L}\\p{N}])';
 }
 const index=cards.map((card, order)=>{
  const link=card.querySelector<HTMLAnchorElement>('h3 a')!;
@@ -144,10 +153,9 @@ const index=cards.map((card, order)=>{
  });
  return {card,link,order,passages,title:link.textContent||'',text:section?.textContent||card.dataset.search||''};
 });
-function highlighted(target:HTMLElement,text:string,words:string[]) {
+function highlighted(target:HTMLElement,text:string,pattern:RegExp) {
  target.replaceChildren();
  // Build text nodes, never HTML from a query or article passage.
- const pattern=new RegExp('('+words.join('|')+')[\\p{L}\\p{N}]*','giu');
  let last=0;
  for(const match of text.matchAll(pattern)){
   target.append(document.createTextNode(text.slice(last,match.index)));
@@ -157,35 +165,46 @@ function highlighted(target:HTMLElement,text:string,words:string[]) {
 }
 function render(){
  topicSelect.value=topic;
- const words=queryWords(input.value);
+ const patterns=queryWords(input.value).map(wordPattern);
+ const needsTopic=input.value.trim()!=='' && !patterns.length;
+ const words=patterns.map(pattern=>new RegExp(pattern,'iu'));
+ const highlights=new RegExp(patterns.join('|'),'giu');
  const matchesFilters=(item: typeof index[number])=>(!appSelect.value||item.card.dataset.apps?.split(' ').includes(appSelect.value))&&(!audience.value||(audience.value==='PAX'?item.card.dataset.audience==='PAX':item.card.dataset.audience!=='PAX'));
- const completeMatch=index.some(item=>matchesFilters(item)&&words.every(w=>(item.title+' '+item.text).toLowerCase().includes(w)));
+ const completeMatch=index.some(item=>matchesFilters(item)&&words.every(w=>w.test(item.title+' '+item.text)));
  const scored=index.map(item=>{
-  const lower=(item.title+' '+item.text).toLowerCase();
-  const show=matchesFilters(item)&&(words.length?(completeMatch?words.every(w=>lower.includes(w)):words.filter(w=>lower.includes(w)).length>=Math.max(1,Math.min(words.length-1,Math.ceil(words.length*0.65)))):(!topic||item.card.dataset.topic===topic));
+  const article=item.title+' '+item.text;
+  const show=!needsTopic&&matchesFilters(item)&&(words.length?(completeMatch?words.every(w=>w.test(article)):words.filter(w=>w.test(article)).length>=Math.max(1,Math.min(words.length-1,Math.ceil(words.length*0.65)))):(!topic||item.card.dataset.topic===topic));
   let best=item.passages[0],bestScore=-1;
   for(const passage of item.passages){
    const timingBonus=/\b(often|when|frequency)\b/i.test(input.value)&&/\b(hourly|daily|weekly|minutes?|scheduled)\b/i.test(passage.text)?12:0;
-   const score=timingBonus+words.reduce((n,w)=>n+(passage.text.toLowerCase().includes(w)?2:0)+(passage.heading.toLowerCase().includes(w)?3:0),0);
+   const score=timingBonus+words.reduce((n,w)=>n+(w.test(passage.text)?2:0)+(w.test(passage.heading)?3:0),0);
    if(score>bestScore){best=passage;bestScore=score;}
   }
   const box=item.card.querySelector<HTMLElement>('.search-match')!;box.hidden=!show||!words.length;box.replaceChildren();
   if(show&&words.length&&best){
-   const jump=document.createElement('a');jump.className='search-section';jump.href=item.link.getAttribute('href')!+(best.anchor?'#'+encodeURIComponent(best.anchor):'');jump.textContent=best.heading||'Read matching passage';
-   const excerpt=document.createElement('p');const first=Math.min(...words.map(w=>best.text.toLowerCase().indexOf(w)).filter(n=>n>=0));
-   let start=Number.isFinite(first)?Math.max(0,first-80):0;
+   const jump=document.createElement('a');jump.className='search-section';jump.href=item.link.getAttribute('href')!+(best.anchor?'#'+encodeURIComponent(best.anchor):'');
+   if(best.heading) highlighted(jump,best.heading,highlights);
+   else jump.textContent='Read matching passage';
+   const excerpt=document.createElement('p');const first=best.text.search(highlights);
+   let start=Math.max(0,first-80);
    if(start>0){const boundary=best.text.indexOf(' ',start);if(boundary>=0)start=boundary+1;}
    const end=Math.min(best.text.length,start+300);let text=best.text.slice(start,end);if(end<best.text.length)text=text.replace(/\s+\S*$/,'');
-   highlighted(excerpt,(start?'…':'')+text+(end<best.text.length?'…':''),words);box.append(jump,excerpt);
+   highlighted(excerpt,(start?'…':'')+text+(end<best.text.length?'…':''),highlights);box.append(jump,excerpt);
   }
   item.card.hidden=!show;
-  return {...item,show,score:bestScore+words.reduce((n,w)=>n+(item.title.toLowerCase().includes(w)?8:0),0)};
+  return {...item,show,score:bestScore+words.reduce((n,w)=>n+(w.test(item.title)?8:0),0)};
  });
  scored.sort((a,b)=>words.length?b.score-a.score||a.order-b.order:a.order-b.order).forEach(item=>document.querySelector('#articles')!.append(item.card));
+ const suggestion=document.querySelector<HTMLElement>('#permissions-suggestion')!;
+ const guidePath=suggestion.querySelector('a')!.pathname;
+ const guideVisible=scored.some(item=>item.show && item.link.pathname===guidePath);
+ const asksAboutPermissions=/^(what\s+can\s+i\s+do|permissions?)[?!.]*$/i.test(input.value.trim());
+ suggestion.hidden=!asksAboutPermissions || guideVisible;
  const count=scored.filter(i=>i.show).length;
  document.querySelector('#count')!.textContent=`${count} articles`;
- document.querySelector('#heading')!.textContent=words.length?(completeMatch?'Search results across all articles':'Closest matches across all articles'):topic||'All articles';
- (document.querySelector('#empty') as HTMLElement).hidden=count>0;
+ document.querySelector('#heading')!.textContent=needsTopic?'What do you need help with?':words.length?(completeMatch?'Search results across all articles':'Closest matches across all articles'):topic||'All articles';
+ document.querySelector<HTMLElement>('#search-hint')!.hidden=!needsTopic;
+ (document.querySelector('#empty') as HTMLElement).hidden=needsTopic||count>0;
  document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.topic===topic)));
 }
 input.addEventListener('input',render);audience.addEventListener('change',render);document.querySelectorAll<HTMLButtonElement>('#topics button').forEach(b=>b.onclick=()=>{topic=b.dataset.topic||'';input.value='';render();});(document.querySelector('#clear') as HTMLButtonElement).onclick=()=>{input.value='';render();};(document.querySelector('#reset') as HTMLButtonElement).onclick=()=>{topic='';input.value='';audience.value='';appSelect.value='';render();};
