@@ -48,7 +48,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-18",
-      "limitations": "Reviewed Slack Help for desktop invitations, limits and SSO, and Slackbot code and test cases for Regional Admin access, Downrange sharing and link storage, /fng email and fallback behavior. No live settings save, delivery or deployment test. Native Slack desktop Invite link and Copy controls and iPhone Home tab observed 2026-12-18. iPhone invitation steps and Android limitation based on Slack Help; phone invitation screen not captured. No invitation sent or link copied. Existing Downrange illustration is partial; Builder required sign-in. Workspace-specific expiration options not verified."
+      "limitations": "Reviewed Slack Help for desktop invitations, limits and SSO, and Slackbot code and test cases for Regional Admin access, Downrange sharing and link storage, /fng email and fallback behavior. No live settings save, delivery or deployment test. Native Slack desktop Invite link and Copy controls and iPhone Home tab observed 2026-12-18. iPhone invitation steps and Android limitation based on Slack Help; phone invitation screen not captured. No invitation sent or link copied. Existing Downrange illustration is partial; Builder required sign-in. Downrange help text supports setting no expiration. Slack Help documents editable expiration but not universal availability; the no-expiration option was not live-tested."
     },
     {
       "article": "src/content/docs/admin/install-connect.md",
