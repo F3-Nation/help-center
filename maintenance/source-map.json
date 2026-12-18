@@ -973,6 +973,31 @@
       ],
       "accuracyReviewedAt": "2026-12-16",
       "limitations": "Checked Slack position replacement and individual web assignments, not custom position creation. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. F3 Admin screens checked with browser-local example values and unrelated records hidden. No live submissions or deployment verification."
+    },
+    {
+      "article": "src/content/docs/preview/annual-review.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/shared/src/app/annual-review.ts",
+            "docs/specs/last-reviewed-deactivation.md",
+            "apps/homepage/src/app/last-reviewed/**",
+            "apps/admin/src/app/_components/modal/admin-locations-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
+            "packages/api/src/router/location.ts",
+            "packages/api/src/router/event.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/last-reviewed.ts",
+            "packages/validators/src/index.ts"
+          ],
+          "accuracyReviewedRevision": "9d4c9d098dbd24ac90812070cf81e56fca8b3395"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-18",
+      "limitations": "Reviewed cycle, scope, list links, form fields, permissions and save validation. Public list observed signed out; capture uses browser-local synthetic responses. Local Admin captures use unsaved sample records at ae4ba1e964a0605cce6ef96cd9eab8dd9b82e300; unrelated event end-date control differs from main. Development buttons and unavailable location map pane omitted. No persistence, live permissions, refresh timing or deactivation tested."
     }
   ]
 }
