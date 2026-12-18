@@ -937,7 +937,7 @@
       "status": "provisional",
       "sources": [],
       "accuracyReviewedAt": "2026-12-18",
-      "limitations": "Reviewed F3-Nation/database-helpers at 45ed7bcf7e028ad0a12b1c493270593cbe6ae8a0: PythonScripts/BackblastImport/ReadMe.md, posts_to_import.sample.csv headers and import_backblasts.py. Mapping pending source-report allowlist and checkpoint support for this repository. No database import or migration tested."
+      "limitations": "Reviewed F3-Nation/database-helpers at 45ed7bcf7e028ad0a12b1c493270593cbe6ae8a0: PythonScripts/BackblastImport/ReadMe.md, posts_to_import.sample.csv headers, requirements.txt and import_backblasts.py including CLI defaults, summary, transaction handling and backout SQL. ID lookup links reached sign-in; authenticated views not tested. Mapping pending source-report allowlist and checkpoint support for this repository. No database import or migration tested."
     },
     {
       "article": "src/content/docs/pax/missing-backblasts.md",
