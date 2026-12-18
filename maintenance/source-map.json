@@ -18,7 +18,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: admin quick guide; mapped areas: apps/admin/**, packages/api/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Slackbot config.py is a candidate for step 6 channel, welcome and posting settings; settings behavior not accuracy-reviewed. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published. Admin captures completed 2026-12-14 in authenticated actual UI: browser-local synthetic user response renders the read-only explanation and copyable fields, without changing permissions; location-choice labels replaced with two synthetic Example Park addresses and other choices removed only for the crop. Profile crop excludes contact fields, and surrounding account/record tables excluded. Unsaved forms discarded and response override removed; no saves, selections in the location picker or submissions. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Targeted legacy Map guide import on 2026-12-14: arrival-versus-workout writing guidance compared with the source document and location description rendering, coordinate-based directions, and Admin location/event fields at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Existing whole-article baseline retained; no saves, cross-region transfer, or production behavior tested. Historical automatic-transfer instructions not imported. Annual review link scope only checked 2026-12-18 against the four edit forms at 9d4c9d098dbd24ac90812070cf81e56fca8b3395; whole-guide baseline unchanged."
+      "limitations": "Candidate responsibility: admin quick guide; mapped areas: apps/admin/**, packages/api/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Slackbot config.py is a candidate for step 6 channel, welcome and posting settings; settings behavior not accuracy-reviewed. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published. Admin captures completed 2026-12-14 in authenticated actual UI: browser-local synthetic user response renders the read-only explanation and copyable fields, without changing permissions; location-choice labels replaced with two synthetic Example Park addresses and other choices removed only for the crop. Profile crop excludes contact fields, and surrounding account/record tables excluded. Unsaved forms discarded and response override removed; no saves, selections in the location picker or submissions. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Targeted legacy Map guide import on 2026-12-14: arrival-versus-workout writing guidance compared with the source document and location description rendering, coordinate-based directions, and Admin location/event fields at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Existing whole-article baseline retained; no saves, cross-region transfer, or production behavior tested. Historical automatic-transfer instructions not imported."
     },
     {
       "article": "src/content/docs/admin/custom-reporting.md",
@@ -716,17 +716,13 @@
             "apps/admin/src/app/_components/modal/admin-locations-modal.tsx",
             "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
             "packages/api/src/router/location.ts",
-            "packages/api/src/router/event.ts",
-            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
-            "packages/api/src/router/org.ts",
-            "packages/api/src/router/last-reviewed.ts",
-            "packages/validators/src/index.ts"
+            "packages/api/src/router/event.ts"
           ],
-          "accuracyReviewedRevision": "9d4c9d098dbd24ac90812070cf81e56fca8b3395"
+          "accuracyReviewedRevision": "f905c9147d7b736f1d5e63302e425ca49cabd423"
         }
       ],
-      "accuracyReviewedAt": "2026-12-18",
-      "limitations": "Reviewed cycle, scope, list links, form fields, permissions and save validation. Public list observed signed out; capture uses browser-local synthetic responses. Local Admin captures use unsaved sample records at ae4ba1e964a0605cce6ef96cd9eab8dd9b82e300; unrelated event end-date control differs from main. Development buttons and unavailable location map pane omitted. No persistence, live permissions, refresh timing or deactivation tested."
+      "accuracyReviewedAt": "2026-12-14",
+      "limitations": "Targeted source inspection of cycle rules, public listing, form field handling and save contract. Public due-list headings and controls observed on 2026-12-14; no authenticated saves, deactivation procedure or production writes tested. Source/spec permissions checked; no live permission test. No new screenshots or real records published. Public due-list capture on 2026-12-14 uses actual apps.f3nation.com UI with browser-local API response interception: three synthetic Example records, no server writes. No production record text captured in published media. Filters highlighted and checked in article layouts. Authenticated Last Annual Review field capture completed as noted below. Authenticated Admin field excerpt captured 2026-12-14 from an unsaved Add Location form with example date only. No surrounding record/account data captured; unsaved form discarded. No submit, save or live persistence test. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history."
     },
     {
       "article": "src/content/docs/admin/close-workout.md",
@@ -977,6 +973,31 @@
       ],
       "accuracyReviewedAt": "2026-12-16",
       "limitations": "Checked Slack position replacement and individual web assignments, not custom position creation. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. F3 Admin screens checked with browser-local example values and unrelated records hidden. No live submissions or deployment verification."
+    },
+    {
+      "article": "src/content/docs/preview/annual-review.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/shared/src/app/annual-review.ts",
+            "docs/specs/last-reviewed-deactivation.md",
+            "apps/homepage/src/app/last-reviewed/**",
+            "apps/admin/src/app/_components/modal/admin-locations-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
+            "packages/api/src/router/location.ts",
+            "packages/api/src/router/event.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/last-reviewed.ts",
+            "packages/validators/src/index.ts"
+          ],
+          "accuracyReviewedRevision": "9d4c9d098dbd24ac90812070cf81e56fca8b3395"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-18",
+      "limitations": "Reviewed cycle, scope, list links, form fields, permissions and save validation. Public list observed signed out; capture uses browser-local synthetic responses. Local Admin captures use unsaved sample records at ae4ba1e964a0605cce6ef96cd9eab8dd9b82e300; unrelated event end-date control differs from main. Development buttons and unavailable location map pane omitted. No persistence, live permissions, refresh timing or deactivation tested."
     }
   ]
 }

@@ -1,11 +1,14 @@
 import { defineConfig } from 'astro/config';
 import externalLinks from './scripts/external-links.mjs';
+import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
 export default defineConfig({
   site: 'https://help.f3nation.com',
   redirects: { '/admin/change-workout-weekday/': '/admin/edit-recurring-event/' },
   markdown: { rehypePlugins: [externalLinks] },
-  integrations: [starlight({
+  integrations: [sitemap({
+    filter: (url) => !new URL(url).pathname.startsWith('/preview/'),
+  }), starlight({
     title: 'F3 Tech Help',
     logo: { src: './src/assets-f3-logo.svg', alt: 'F3 Nation', replacesTitle: false },
     description: 'Practical guidance for F3 Nation technology.',

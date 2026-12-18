@@ -263,3 +263,19 @@ test('Permissions highlights the handbook section and keeps it discoverable outs
   await page.locator('#clear').click();
   await expect(suggestion).toBeHidden();
 });
+
+test('annual review preview is direct-link only and keeps the public guide', async ({ page }) => {
+  const preview = '/preview/annual-review/';
+  await expect(page.locator('[href*="/preview/"], [data-href*="/preview/"]')).toHaveCount(0);
+  await page.locator('#search').fill('annual review');
+  await expect(page.locator('[data-reader-link][href="/admin/annual-review/"]')).toBeVisible();
+  await expect(page.locator('[href*="/preview/"]')).toHaveCount(0);
+  await page.goto(preview);
+  await expect(page.locator('h1')).toHaveText('Complete your region’s annual F3 Map review');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
+  await expect(page.locator('nav a[href*="/preview/"]')).toHaveCount(0);
+  expect(readFileSync('dist/sitemap-0.xml', 'utf8')).not.toContain(preview);
+  await page.goto('/admin/annual-review/');
+  await expect(page.locator('h1')).toHaveText('Review your region’s workout listings each year');
+});
