@@ -7,14 +7,20 @@ topic: "Profiles and stats"
 apps: [me, slackbot]
 ---
 
-Your regional Slack accounts are separate workspace memberships. F3 Nation tools can connect those accounts to the same F3 Nation profile through the established email address.
+You can belong to several Slack workspaces and use one F3 Nation profile. Your Slack memberships are separate; your F3 Nation profile details are shared.
 
-## What that means for you
+## What stays the same
 
-- Your F3 name, home region, and other F3 Nation profile settings are shared—not a separate set for each Slack workspace.
-- Editing **User Settings** in the F3 Nation Slackbot for one linked workspace changes the same profile used by [F3 Me](https://me.f3nation.com/).
-- Your home region is your profile setting; it is not automatically a different value for every workspace you join.
+- Your F3 name, home region, and other F3 Nation profile settings belong to your F3 Nation profile, not each Slack workspace.
+- **User Settings** in a linked Slack workspace edits the same profile used by [F3 Me](https://me.f3nation.com/).
+- Joining another workspace does not give you a separate home-region setting for that workspace.
 
-Before experimenting with settings in a visiting region, remember that you may be editing your existing profile. If you see split history or conflicting identities, use the [profile merge guide](/pax/duplicate-profile/) and ask support to check the linkage privately.
+## Keep your accounts connected
 
-Matching Slack email addresses can help prevent new duplicates, but changing those addresses does not itself merge old F3 Nation profiles.
+Use the same established email address for your F3 Slack accounts. F3 Nation tools use that address to connect workspace accounts to your profile.
+
+Changing Slack email addresses does not merge existing F3 Nation profiles. If your history is split, follow [the profile merge guide](../duplicate-profile/).
+
+For a wrong name or home region, see [My F3 name or home region is wrong](../../troubleshooting/wrong-profile-name/).
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
