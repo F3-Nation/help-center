@@ -933,6 +933,13 @@
       "limitations": "Checked planned lineup replacement, notifications and self-removal, not message delivery. Slack Block Kit Builder, 2026-12-16: synthetic source-based previews with F3 icon, preview-only defaults hidden and open menus repositioned where applicable. No live submissions or deployment verification."
     },
     {
+      "article": "src/content/docs/pax/import-backblasts.md",
+      "status": "provisional",
+      "sources": [],
+      "accuracyReviewedAt": "2026-12-18",
+      "limitations": "Reviewed F3-Nation/database-helpers at 45ed7bcf7e028ad0a12b1c493270593cbe6ae8a0: PythonScripts/BackblastImport/ReadMe.md, posts_to_import.sample.csv headers, requirements.txt and import_backblasts.py including CLI defaults, summary, transaction handling and backout SQL. ID lookup links reached sign-in; authenticated views not tested. Mapping pending source-report allowlist and checkpoint support for this repository. No database import or migration tested."
+    },
+    {
       "article": "src/content/docs/pax/missing-backblasts.md",
       "status": "verified",
       "sources": [
