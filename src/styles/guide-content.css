@@ -38,3 +38,8 @@
 :is(.sl-markdown-content,#reader-content) .annotated-screenshot:is(.web-form,.web-table){display:block;width:min(100%,520px);cursor:zoom-in}
 :is(.sl-markdown-content,#reader-content) .annotated-screenshot.web-table{width:100%}
 .screenshot-highlight{position:absolute;box-sizing:border-box;outline:2px solid #c62828;outline-offset:3px;border-radius:3px;pointer-events:none}
+
+/* Keep the three role columns visible alongside the task on phones. */
+:is(.sl-markdown-content,#reader-content) .role-comparison table{display:table}
+:is(.sl-markdown-content,#reader-content) .role-comparison :is(th,td){min-width:0;padding:.55rem .3rem;vertical-align:middle;overflow-wrap:normal}
+:is(.sl-markdown-content,#reader-content) .role-comparison :is(th,td):not(:first-child){text-align:center}

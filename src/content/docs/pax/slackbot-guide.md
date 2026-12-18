@@ -9,6 +9,8 @@ apps: [slackbot]
 
 The F3 Nation Slackbot brings workout planning and attendance into your region’s Slack workspace. Start here, then follow the detailed guides for the task in front of you.
 
+[Compare permissions for PAX, Site Qs and Regional Admins](../roles-and-permissions/).
+
 ## Quick start: your first workout
 
 1. Switch to your **regional Slack workspace**. Being in F3 Nation Slack is not the same as being in your region’s workspace.

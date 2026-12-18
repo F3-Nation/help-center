@@ -232,11 +232,15 @@ test('search rejects mid-word fragments and highlights short F3 terms as words',
 
 test('What can I do suggests the permissions section without hijacking other searches', async ({ page }) => {
   const search = page.locator('#search');
-  const suggestion = page.getByRole('link', { name: 'Permissions: who administers what?', exact: true });
+  const suggestion = page.locator('#permissions-suggestion a');
   await search.fill('What can I do?');
   await expect(suggestion).toBeVisible();
   await suggestion.click();
-  await expect(page.locator('.reader-article:visible #permissions-who-administers-what')).toBeInViewport();
+  await expect(page.locator('.reader-article:visible #slackbot-permissions')).toBeInViewport();
+  const table = page.locator('.reader-article:visible table');
+  await expect(table.locator('th')).toHaveText(['Task', 'PAX', 'Site Q', 'Regional Admin']);
+  await expect(table.locator('tbody tr')).toHaveCount(11);
+  await expect(table.getByRole('link')).toHaveCount(11);
   await page.keyboard.press('Escape');
   await expect(suggestion).toBeFocused();
   await search.fill('what can I do about backblasts');
@@ -247,18 +251,32 @@ test('What can I do suggests the permissions section without hijacking other sea
   await expect(page.locator('#search-hint')).toBeVisible();
 });
 
-test('Permissions highlights the handbook section and keeps it discoverable outside filters', async ({ page }) => {
+test('all three permission columns fit on a phone in both article views', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.locator('#search').fill('AOQ');
+  await page.locator('[data-reader-link][href="/pax/roles-and-permissions/"]').click();
+  for (const selector of ['.reader-article:visible', '.sl-markdown-content']) {
+    const table = page.locator(selector + ' .role-comparison table');
+    await expect(table).toBeVisible();
+    expect(await table.evaluate(el => el.scrollWidth <= el.clientWidth && el.getBoundingClientRect().right <= innerWidth)).toBe(true);
+    if (selector.startsWith('.reader')) await page.goto('/pax/roles-and-permissions/');
+  }
+});
+
+test('Permissions highlights the role comparison and keeps it discoverable outside filters', async ({ page }) => {
   await page.locator('#search').fill('Permissions');
   const first = page.locator('#articles article:visible').first().locator('.search-section');
-  await expect(first).toHaveAttribute('href', /admin\/slackbot-guide\/#permissions-who-administers-what$/);
-  await expect(first.locator('mark')).toHaveText('Permissions');
+  await expect(first).toHaveAttribute('href', /pax\/roles-and-permissions\/#slackbot-permissions$/);
+  await expect(first.locator('mark')).toHaveText('permissions');
   const suggestion = page.locator('#permissions-suggestion');
   await expect(suggestion).toBeHidden();
-  await page.locator('#app-select').selectOption('admin');
+  await page.locator('#app-select').selectOption('map');
   await expect(suggestion).toBeVisible();
-  await expect(page.locator('#articles article:visible [href*="/admin/slackbot-guide/"]')).toHaveCount(0);
+  await expect(page.locator('#articles article:visible [href*="/pax/roles-and-permissions/"]')).toHaveCount(0);
   await page.locator('#app-select').selectOption('');
   await page.locator('#audience').selectOption('PAX');
+  await expect(suggestion).toBeHidden();
+  await page.locator('#audience').selectOption('admin');
   await expect(suggestion).toBeVisible();
   await page.locator('#clear').click();
   await expect(suggestion).toBeHidden();
