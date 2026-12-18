@@ -7,76 +7,68 @@ topic: "Troubleshooting"
 apps: [slackbot, me]
 ---
 
-Saving a change does not necessarily redraw every place that displays it. Start by identifying **what you changed** and **where you’re looking**.
+If a change looks wrong or is missing, first check whether it saved. Then check the place that still shows the old information.
 
 ## Quick check
 
-1. Confirm the save succeeded. Reopen the editor and inspect the saved value.
-2. Confirm the same account, workspace, region, AO, and workout date.
-3. Close and reopen the calendar or settings window. Reload a web page if that is where you’re checking.
-4. Compare the interactive record with any older Slack post or calendar image.
-5. If the saved value is wrong, investigate the save or permissions. If it is right but another view is old, investigate that view’s update path.
+1. Reopen the editor and check the saved value.
+2. Confirm the account, Slack workspace, region, AO, and workout date.
+3. Close and reopen the Slack calendar or settings window, or reload the web page.
+4. Compare the saved details with the older post, image, or report.
+
+- **The saved value is wrong:** ask your Regional ITQ for help checking the save and your access.
+- **The saved value is correct:** use the checks below for the view that is out of date.
 
 ## An event is missing from a Slack calendar image
 
-An event can exist in the system and still be intentionally absent from a generated image. **Events tagged Off-The-Books are excluded from generated Slack calendar images.** A forced refresh does not bypass that filter. The Off-The-Books tag does not itself hide the event from the interactive Slack calendar list. Do not confuse it with **Make event private**: see [Private vs. Off-The-Books](../../admin/slackbot-guide/#private-vs-off-the-books).
+1. Confirm the region, AO, workout date, and week shown in the image.
+2. Check **Last updated**, including its time-zone label. Calendar images currently label this **CST**.
+3. Ask your Regional ITQ to check the event’s **Event Tag**. **Off-The-Books** events are excluded from generated images, even after a refresh.
+4. If the tag is correct, the event should stay out of the image. If it was applied by mistake, your ITQ can help arrange a correction.
+5. If the event should appear, share the details and image timestamp with your Regional ITQ.
 
-1. Confirm the event, AO, region, workout date, and the calendar week shown in the image. Make sure you are viewing the intended region and week.
-2. Read the image’s **Last updated** timestamp and its time-zone label. The current generator labels it **CST**; do not assume it is your device’s local time.
-3. Ask an Editor or Admin with access to the event to inspect its **Event Tag**. Check for **Off-The-Books** before assuming the image is stale.
-4. If that tag is correctly applied, its absence from the image is expected—even when the image is fresh. Leave the tag in place.
-5. If the tag is accidental and the event should appear, ask the Editor or Admin to correct it using the [handbook guidance](../../admin/slackbot-guide/#off-the-books-and-calendar-images), then allow the next applicable refresh to process.
-6. If the event is eligible but still missing, compare the image timestamp with the change time and escalate with the event details and image timestamp, including its time zone.
+**Off-The-Books** does not itself hide a workout from the interactive Slack calendar. It is different from **Make event private**; see [Private vs. Off-The-Books](../../admin/slackbot-guide/#private-vs-off-the-books).
 
-The production refresh job is scheduled **hourly, on the hour**. Processing takes additional time. This is not an immediate update or a strict one-hour maximum: an eligible change may wait for a later successful refresh if processing is delayed or a region fails.
+Calendar images are scheduled to refresh **hourly, on the hour**, plus processing time. A delayed or failed refresh can take longer; this is not a one-hour deadline. Optional [reposting of changed images](../../admin/slackbot-guide/#repost-changed-calendar-images) is separate and limited to at most once an hour.
 
-A successful overall job status does not establish that every region refreshed successfully. A region-level posting or settings-update log also does not establish that every expected event was included. Support should check event eligibility as well as refresh execution; PAX do not need to collect raw logs.
-
-**Example:** A synthetic “Sunrise Loop” workout at “Example AO” is visible in its event editor but absent from the correct week’s image. The image timestamp is recent. If the event has Off-The-Books applied intentionally, this is filtering—not a refresh failure.
-
-When escalating through [tech help](../get-help/), include the region, AO, event name, workout date/time, displayed week, selected tag, when the change was saved, and the image’s Last updated timestamp/time zone. Keep private information and raw logs out of the report.
-
-The missing-image checks concern generated Slack calendar images. The linked comparison separately explains the inspected interactive-calendar behavior; do not infer effects on notifications, attendance, or reports.
+If workouts are missing from the interactive calendar too, start with [My Slack calendar is blank or missing workouts](../blank-calendar/).
 
 ## Update frequencies at a glance
 
-Use this table to answer “How often does this update?” A **scheduled check** is not a promise that every item changes on every run. Saving a record, refreshing a screen, and regenerating an image are different steps.
-
-| What you changed or are viewing | Update frequency or trigger | What to do next |
-| --- | --- | --- |
-| **Slack calendar images** | Production refresh scheduled **hourly, on the hour**, plus processing time. Not a strict one-hour maximum. | Check the image’s **Last updated** time and week. Off-The-Books events remain excluded even after refresh. Optional [reposting of changed images](../../admin/slackbot-guide/#repost-changed-calendar-images) is separate from image generation and is limited to at most once an hour. See [missing-image checks](#an-event-is-missing-from-a-slack-calendar-image). |
-| **Interactive Slack calendar filters / saved view** | Applied through calendar interactions, not the calendar-image schedule. | Reopen the calendar and inspect AO, region, date, and status filters. |
-| **HC or Q assignment** | Saved event/attendance changes; the interactive view and generated image have separate update paths. No fixed display delay verified. | Reopen the exact event first; allow image generation separately. |
-| **Workout time, location, or recurring schedule** | Saved event or series changes; downstream displays may update separately. No single cross-tool interval verified. | Reopen the affected date. Confirm you edited the intended instance or series. |
-| **F3 Nation profile name, home region, photo, or user settings** | Save-driven record changes; an already-open view or cached display may remain old. No universal propagation interval verified. | Reopen **User Settings** in Slack or check F3 Me to confirm the save. Do not assume a Slack display name or old post is the same field. |
-| **Slack member/profile synchronization** | Included in the hourly runner; successful processing and identity linking are required. | Check the correct workspace and linked F3 Nation profile. Waiting does not fix duplicate or incorrectly linked accounts. |
-| **F3 Nation Slackbot regional settings used by cached views** | The hourly runner attempts a settings-cache update notification after its tasks. This is not a guaranteed per-setting refresh deadline. | Confirm the saved value, reopen the relevant view, and check the next applicable action. |
-| **PAX Vault statistics / attendance totals** | **Production refresh interval not yet verified.** Do not assume the Slack calendar-image schedule applies. | Check saved attendance, PAX identity, workout date, and report filters. Follow the [missing-stats checklist](../missing-stats/). Reloading the page does not prove upstream data refreshed. |
-| **Saved backblast / attendance corrections** | Save-driven source changes; downstream statistics may use a separate pipeline. No universal reporting delay verified. | Check the backblast and attendee identity before creating another record. |
-| **A preblast scheduled for later** | Regional configured day-before send time—not a fixed wait after saving. | Check scheduled versus **Send Now** and the regional send setting. |
-| **Generic automated preblast** | Checked by the hourly runner, subject to regional send time, automation mode, and Q eligibility. | Check **Send for Qs**, **Send even if no Q**, **Send only if no Q**, or **Disable**. **Send only if no Q** skips the generic fallback when a planned Q or Co-Q is assigned. This is separate from a Q’s scheduled preblast. |
-| **Preblast / backblast reminders** | Checked by the hourly runner, with configured times and eligibility conditions. | A settings save does not send an immediate test reminder. Check the event meets the conditions. |
-| **Q lineups and regional posting destinations / templates** | Lineups are checked by the hourly runner; delivery follows regional configuration. Other templates apply to the relevant next post/editor. | Check configured channels and times. Do not expect existing Slack posts to move or rewrite themselves. |
-| **Kotter reports** | Weekly delivery at the configured day/hour when enabled and eligible; checked by the runner. | Check recipients, thresholds, and the next scheduled report in the [Regional Admin handbook](../../admin/slackbot-guide/#kotter-reports-who-receives-what). |
+| What you are checking | When it updates and what to check |
+| --- | --- |
+| **Slack calendar images** | Scheduled hourly, on the hour, plus processing time. Image week, **Last updated**, and **Off-The-Books** tag. |
+| **Interactive calendar and saved filters** | When you use the calendar controls; separate from image refreshes. Reopen `/f3-calendar` and check region, AO, date, and other filters. |
+| **HCs, Q assignments, workout time, or location** | The saved record and other displays update separately. Reopen the exact workout date. For recurring changes, check whether you edited one event or the series. |
+| **F3 Nation profile details** | Saved to the profile; an old screen or post may still show earlier details. Reopen **User Settings** or check F3 Me. A Slack display name is a separate field. |
+| **Slack membership and linked profiles** | Checked by the hourly process; accounts still need to link correctly. Correct workspace and F3 Nation profile. See [profiles across workspaces](../../pax/one-profile-many-workspaces/). |
+| **PAX Vault stats or corrected attendance** | The production refresh interval has not been confirmed here. It is separate from calendar images. Saved backblast, attendee profile, workout date, and report filters. Use the [missing-stats checklist](../missing-stats/). |
+| **A Q’s scheduled preblast** | At the region’s configured day-before send time. Saved delivery choice and **Scheduled Preblast Time**. See [preblast delivery options](../../pax/preblast/#choose-when-to-send). |
+| **Automated preblasts and reminders** | Checked hourly; delivery depends on regional settings and eligible workouts. Your Regional ITQ can check the send time and enabled options. A settings save does not send a test message. |
+| **Q lineups and posting templates** | Lineups follow regional settings; templates apply to the relevant next post or editor. Channel and delivery time. Existing posts do not automatically move to a new channel. |
+| **Kotter reports** | Weekly at the configured day and hour, when enabled and eligible. Recipients, thresholds, and next delivery. See [Kotter report settings](../../admin/slackbot-guide/#kotter-reports-who-receives-what). |
 
 ### Before waiting—or retrying
 
-If the value did not save, waiting will not repair it. If the event is intentionally filtered, forcing refresh will not override the filter. If the source record is correct but a downstream display remains old, report both the save time and the displayed update timestamp, including time zones.
+- A value that did not save needs a correction, not more time.
+- An event excluded by a filter will stay excluded after a refresh.
+- An older post or downloaded image may not match the current saved record.
 
 ## Why isn’t there one wait time?
 
-The bot has interactive views, saved database records, posted Slack messages, process-local caches, and scheduled scripts. The inspected hourly runner includes calendar images, reminders, automated preblasts, Q lineups, Slack-user updates, and reporting tasks. It also notifies the app to update settings caches after the run.
-
-The production hourly schedule does not prove successful execution for each region or establish the update timing of every website. A failed job, eligibility rule, or separate reporting pipeline can change what you see.
+Calendars, Slack posts, images, and statistics update separately. There is no single refresh time that applies to every F3 tool.
 
 ## Before asking for help
 
-Share the old and new values without private information, when you saved, the affected workout date, and where the old value still appears. Say whether reopening the editor shows the new value. That one detail helps distinguish a save problem from a display/update problem.
+Send your Regional ITQ:
 
-[Find the right Slack support channel](../get-help/). For attendance issues, also use [the missing-stats checklist](../missing-stats/).
+- The region, AO, and workout date, if relevant.
+- What you changed and when you saved it.
+- Whether reopening the editor shows the correct value.
+- Where the old value appears, with its update timestamp and time zone if shown.
 
-## Source notes
+Share screenshots without private profile details.
 
-Scheduled task grouping: `apps/slackbot/scripts/hourly_runner.py`. Calendar image generation: `apps/slackbot/scripts/calendar_images.py`. Calendar view behavior: `apps/slackbot/features/calendar/home.py`. Process-local user and regional settings caches: `apps/slackbot/utilities/helper_functions.py`. Inspected source revision: `b6564da4`; production deployment and job execution times were not verified.
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
 
-Timing verification note: the hourly image schedule was supplied as a verified production finding. Runner task membership and cache notification were checked in source; those are not independent verification of production success. The inspected PAX Vault materialization specification explicitly retains production release gates and does not establish the deployed consumer refresh interval. PAX Vault timing remains an open maintainer question.
+<span id="source-notes"></span>
