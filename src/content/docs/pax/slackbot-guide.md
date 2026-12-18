@@ -84,6 +84,7 @@ Keep personal emergency details out of the narrative. Save longer writing elsewh
 
 - [Complete a backblast](../backblast/)
 - [Find and manage missing backblasts](../missing-backblasts/)
+- [Prepare historical backblasts and attendance for import](../import-backblasts/)
 - [Give visiting PAX credit](../visiting-pax-attendance/)
 - [Investigate missing attendance](../../troubleshooting/missing-stats/)
 
