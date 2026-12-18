@@ -7,14 +7,15 @@ topic: "Troubleshooting"
 apps: [slackbot]
 ---
 
-A quiet calendar does not always mean your workouts are gone. A workspace or filter mismatch is a good place to start.
+Start by checking your workspace, filters, and search date. A saved filter can hide workouts that are still on the calendar.
 
 ## Start here
 
-1. Make sure you are in the intended regional Slack workspace.
-2. Open `/f3-calendar` and clear AO, event-type, open-Q, and only-my-events filters. Check the search start date if shown.
-3. Look for one known workout and compare its date, time, and location with the regional schedule.
-4. If only a generated calendar image is stale, compare it with the interactive calendar. They are separate outputs; an image can lag behind an edit.
+1. In your region’s Slack workspace, type `/f3-calendar` and press **Send**.
+2. Expand **Show filters** if the filters are hidden.
+3. Clear the AO or location selection and **Filter Event Types**. Turn off **Show only open Q slots**, **Show only my events**, and **Special events only**.
+4. Set **Start Search Date** to the date you want to check, then look for a known workout.
+5. If the workout appears here but not in an image, use the [calendar-image checks](../changes-not-showing/#an-event-is-missing-from-a-slack-calendar-image).
 
 <div class="annotated-screenshot">
 <img src="/media/calendar-filters.png" alt="Illustrative calendar showing AO, event-type, date, and optional filters." />
@@ -25,14 +26,14 @@ A quiet calendar does not always mean your workouts are gone. A workspace or fil
 
 <span id="ask-an-admin-to-check"></span>
 
-## Ask a Regional Admin to check
+## Ask your Regional ITQ
 
-A Regional Admin can confirm the recurring series is active, belongs to the right region, and has dates generated for the period you need. An AO record alone does not create a weekly schedule: the series supplies the recurring dates.
+Your Regional ITQ can help check:
 
-In F3 Admin, use the **Region filter** to list a region’s AOs. Typing a region name into an AO-name search can hide valid records.
+- **One missing date:** the individual event and its date.
+- **Every date missing:** the recurring series, its active status, region, and generated dates. An AO record alone does not create a weekly schedule.
+- **Records hidden in F3 Admin:** use the **Region filter** to find the region’s AOs, rather than entering the region in an AO-name search.
 
-If one date is missing, check that instance; if every date for a workout is missing, check its series. Keep the interactive calendar, calendar image, and F3 Map checks separate.
+Share the region, affected dates, filters used, and when the problem occurred. Include any error message if the calendar hangs or will not open.
 
-If the calendar hangs or remains empty, capture the time, region, affected date range, and filters used. Send those details to regional tech support.
-
-Do not delete an AO or recreate a series as a first troubleshooting step. Older incidents used destructive repairs, but those are not a general-purpose fix.
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
