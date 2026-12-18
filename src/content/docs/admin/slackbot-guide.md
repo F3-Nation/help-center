@@ -248,6 +248,8 @@ The **Slack invite link** field holds the invitation destination. The same link 
 
 ## Permissions: who administers what?
 
+[Compare Slackbot permissions for PAX, Site Qs and Regional Admins](../../pax/roles-and-permissions/).
+
 A Slack workspace admin manages Slack membership and workspace controls. A Regional Admin manages the app’s regional configuration. A Q may have event-specific editing rights without being either kind of admin. In F3 Admin, access depends on the role and organization assigned.
 
 When someone cannot see a control, identify the tool and role first. Do not grant broad administration just to make a button appear. Conditional features, regional configuration, and record scope can also explain missing options.
