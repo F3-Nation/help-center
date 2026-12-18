@@ -31,23 +31,23 @@ Each batch needs source checks for changed behavioral claims, maintained source 
 | [slackbot-guide](../src/content/docs/admin/slackbot-guide.md) | admin | 4516 | Inventory only; review pending |
 | [contributing](../src/content/docs/contributing.md) | contributing.md | 3863 | Recent reference; reassess only if needed |
 | [overview](../src/content/docs/overview.md) | overview.md | 163 | Inventory only; review pending |
-| [backblast](../src/content/docs/pax/backblast.md) | pax | 461 | Second batch: editorial refinement |
-| [calendar-views](../src/content/docs/pax/calendar-views.md) | pax | 565 | Second batch: editorial refinement |
+| [backblast](../src/content/docs/pax/backblast.md) | pax | 461 | Second batch published in PR 30 |
+| [calendar-views](../src/content/docs/pax/calendar-views.md) | pax | 565 | Second batch published in PR 30 |
 | [check-ao-details](../src/content/docs/pax/check-ao-details.md) | pax | 524 | Inventory only; review pending |
 | [downrange-slack-invite](../src/content/docs/pax/downrange-slack-invite.md) | pax | 843 | Inventory only; review pending |
 | [duplicate-profile](../src/content/docs/pax/duplicate-profile.md) | pax | 278 | Inventory only; review pending |
 | [emergency-info-two-ways](../src/content/docs/pax/emergency-info-two-ways.mdx) | pax | 204 | Inventory only; review pending |
 | [f3-me-quick-guide](../src/content/docs/pax/f3-me-quick-guide.mdx) | pax | 265 | Inventory only; review pending |
 | [fng-follow-up](../src/content/docs/pax/fng-follow-up.md) | pax | 184 | Inventory only; review pending |
-| [one-profile-many-workspaces](../src/content/docs/pax/one-profile-many-workspaces.md) | pax | 185 | Inventory only; review pending |
+| [one-profile-many-workspaces](../src/content/docs/pax/one-profile-many-workspaces.md) | pax | 185 | Third batch: editorial refinement |
 | [open-tools](../src/content/docs/pax/open-tools.md) | pax | 213 | First batch published in PR 28 |
 | [organization-and-itqs](../src/content/docs/pax/organization-and-itqs.md) | pax | 1089 | Inventory only; review pending |
-| [preblast](../src/content/docs/pax/preblast.md) | pax | 719 | Second batch: editorial refinement |
+| [preblast](../src/content/docs/pax/preblast.md) | pax | 719 | Second batch published in PR 30 |
 | [region-pages-quick-guide](../src/content/docs/pax/region-pages-quick-guide.md) | pax | 222 | Inventory only; review pending |
 | [slackbot-guide](../src/content/docs/pax/slackbot-guide.md) | pax | 2164 | Inventory only; review pending |
 | [take-q](../src/content/docs/pax/take-q.md) | pax | 362 | First batch published in PR 28 |
 | [track-preruns](../src/content/docs/pax/track-preruns.md) | pax | 456 | Inventory only; review pending |
-| [visiting-pax-attendance](../src/content/docs/pax/visiting-pax-attendance.md) | pax | 249 | Inventory only; review pending |
+| [visiting-pax-attendance](../src/content/docs/pax/visiting-pax-attendance.md) | pax | 249 | Third batch: editorial refinement |
 | [which-f3-site](../src/content/docs/pax/which-f3-site.md) | pax | 315 | Inventory only; review pending |
 | [blank-calendar](../src/content/docs/troubleshooting/blank-calendar.md) | troubleshooting | 322 | Inventory only; review pending |
 | [changes-not-showing](../src/content/docs/troubleshooting/changes-not-showing.md) | troubleshooting | 1520 | Inventory only; review pending |

@@ -7,13 +7,15 @@ topic: "Backblasts"
 apps: [slackbot]
 ---
 
-A visiting PAX should not need a second attendance record just because he is not in your workspace.
+Add visiting PAX to the same backblast as everyone else, even when they are not in your Slack workspace.
 
-1. Open the backblast for the workout that actually happened.
-2. If the visitor has a local Slack account using the same established email, select that account. Otherwise, use **PAX not in this Slack workspace** (wording may vary) to find his F3 Nation profile.
-3. Check the F3 name and home region carefully. Common names can belong to different PAX. In the remote-PAX search, include the region in parentheses to narrow the result, such as `nickname (region)`.
-4. Review the final attendance list before submitting.
+## Add a visitor
 
+1. [Open the workout’s backblast](../backblast/).
+2. If the visitor has a linked account in your workspace, select him under **The PAX**.
+3. Otherwise, search for his F3 Nation profile under **PAX not in this Slack space**.
+4. Check the F3 name and home region before selecting the profile. To narrow the search, type the name and region in parentheses: `nickname (region)`.
+5. Review the attendance list, then submit the backblast.
 
 <div class="annotated-screenshot">
 <img src="/media/backblast-attendance.png" alt="Form excerpt illustration: Use the remote-PAX field when the visitor is not in this Slack workspace." />
@@ -22,10 +24,20 @@ A visiting PAX should not need a second attendance record just because he is not
 
 *Form excerpt illustration: Use the remote-PAX field when the visitor is not in this Slack workspace.*
 
-A visitor selected through his F3 Nation profile can appear as plain text in Slack rather than a clickable local mention. That appearance alone does not mean attendance was lost.
+## Check the result
 
-Use an untaggable-name field only when you cannot resolve the person to an F3 Nation profile. Do not create a second home-region backblast solely to record the same downrange workout.
+A visitor’s name may appear as plain text rather than a clickable Slack mention. That alone does not mean his attendance is missing.
+
+## If you cannot find the profile
+
+- Check the visitor’s F3 name and home region with him.
+- Use **List untaggable PAX, separated by commas (not FNGs)** only when you cannot find his F3 Nation profile.
+- If attendance is split across profiles, follow [the profile merge guide](../duplicate-profile/).
+
+Record the workout once in the host region’s backblast, not in a second home-region backblast.
 
 ## Reference
 
 - [F3 Nation Slack App SOP — Documenting Downrange PAX](https://docs.google.com/document/d/1e7tmuY3irKDt9oy1URQVcxPwxyet1ZY_bVZhGvhESEw/edit)
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
