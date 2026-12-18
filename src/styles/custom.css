@@ -29,6 +29,11 @@ header.header{border-bottom:3px solid #b52324}
 header .header{border-bottom:0}
 .sl-markdown-content{font-family:Arial,Helvetica,sans-serif;line-height:1.8}
 .sl-markdown-content a{text-underline-offset:3px}
+/* Heading and link font sizes differ, so reserve the same icon width on both. */
+.sl-markdown-content .sl-heading-wrapper {
+  --sl-anchor-icon-size: 1rem;
+  --sl-anchor-icon-gap: .5rem;
+}
 .theme-picker{position:relative;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #72777b;border-radius:7px;color:white;cursor:pointer}
 .theme-picker select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
 .theme-picker:focus-within{outline:3px solid #ff8585;outline-offset:3px}

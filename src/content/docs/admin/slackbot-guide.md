@@ -228,7 +228,7 @@ The form states announcements run daily **after 5:00 PM Central**. This is a sch
 - **Require a request for invite:** the visitor asks and a Regional Admin approves. A prefilled link can support the approval flow.
 - **Direct email invite:** the requester’s email is shared with Regional Admins in the destination region so they can send a Slack invitation. It is not the same as exposing a reusable invitation link.
 
-The **Slack invite link** field holds the invitation destination. Obtain and maintain it through Slack’s invitation controls. Expired or restricted links need an invitation fix, not a second F3 Nation profile.
+The **Slack invite link** field holds the invitation destination. The same link goes in the `/fng` welcome email. See [Set up the Slack invite link used for FNGs](../fng-invite-setup/) to create, check, or replace it.
 
 
 <div class="annotated-screenshot">
