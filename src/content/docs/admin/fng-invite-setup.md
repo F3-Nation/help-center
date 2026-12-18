@@ -16,12 +16,42 @@ You need two separate permissions. They can belong to different people:
 
 ## Create the workspace invitation
 
-1. In Slack on desktop, click your regional workspace name in the sidebar.
-2. Select **Invite people to...**, then **Copy invite link**.
-3. Use **Edit link settings** to review the expiration date. If you change it, copy the updated link.
-4. Open the link privately and check that Slack names the right workspace. You don’t need to join or create a test profile.
+### Desktop
 
-[Slack’s invitation guide](https://slack.com/help/articles/201330256-invite-new-members-to-your-workspace) lists 30 days and up to 400 people per link. Plan to replace the link before it expires. If **Copy invite link** is missing, ask a Slack workspace owner or admin for help. Slack hides this option when single sign-on (SSO) is enabled.
+1. Click your regional workspace name in Slack’s sidebar and select **Invite people to...**. On Mac, you can also choose **File** → **Invite People**.
+2. Select **Invite link**, then **Copy**. If you see **Copy invite link** instead, select it.
+3. If **Edit link settings** is available, check the expiration date. Copy the updated link if you change it.
+
+<div class="annotated-screenshot">
+<img src="/media/slack-invite-desktop.png" alt="Slack desktop invitation dialog with the Invite link tab selected and Copy beside the link." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:65%;top:32%;width:17%;height:14%"></span>
+<span aria-hidden="true" class="screenshot-highlight" style="left:78%;top:79%;width:13%;height:15%"></span>
+</div>
+
+*Choose **Invite link** instead of **Email** to copy a link for Slackbot.*
+
+### iPhone
+
+1. Open **Home** in the Slack app and swipe right.
+2. Tap the **three dots** next to your regional workspace name, then **Invite Members**.
+3. Tap **Share a link** and share it privately with the Regional Admin who will save it.
+
+<div class="annotated-screenshot">
+<img src="/media/slack-invite-iphone-home.png" alt="Slack on iPhone with Home selected at the left of the bottom navigation bar." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:17%;width:9%;height:64%"></span>
+</div>
+
+*Start on **Home**, then swipe right to find your workspace.*
+
+### Android
+
+Slack’s Android app can’t create invite links. Use [Slack on desktop](#desktop) or ask someone with invite permissions to send you the link privately.
+
+### Check the link before saving
+
+Open the link privately and check that Slack names the right workspace. You don’t need to join or create a test profile.
+
+[Slack’s invitation guide](https://slack.com/help/articles/201330256-invite-new-members-to-your-workspace) lists 30 days and up to 400 people per link. Plan to replace the link before it expires. If you can’t create a link, ask a Slack workspace owner or admin for help. Slack hides this option when single sign-on (SSO) is enabled.
 
 ## Save the link for `/fng`
 
