@@ -7,13 +7,13 @@ topic: "Regional administration"
 apps: [admin, map]
 ---
 
-Use the [annual review list](https://apps.f3nation.com/last-reviewed/) to find what needs checking. Confirm that a newcomer following the F3 Map would arrive at the right place and time. Then save a review date **on each record**. Reviewing an AO doesn’t mark its workouts or location as reviewed.
+Would a newcomer following the [F3 Map](https://map.f3nation.com/) arrive at the right place and time? Check each listing, then save a review date **on each record**. Reviewing an AO doesn’t mark its workouts or location as reviewed.
 
-Anyone can see the list. To save changes, sign in to F3 Admin on a desktop browser with **Editor** or **Admin** access covering the record. If you need access, [find your regional leadership](../../pax/organization-and-itqs/).
+Anyone can see the [annual review list](https://apps.f3nation.com/last-reviewed/). To save changes, sign in to [F3 Admin](https://admin.f3nation.com/) on a desktop browser with **Editor** or **Admin** access covering the record. If you need access, look up your regional leadership in the [F3 organization directory](https://apps.f3nation.com/org/).
 
 ## Find what needs review
 
-1. Under **Org**, search for your region and select the result marked **(Region)**.
+1. Open the [annual review list](https://apps.f3nation.com/last-reviewed/). Under **Org**, search for your region and select the result marked **(Region)**.
 2. Keep **Include sub-orgs** checked so you see the region’s AOs and their records. Leave **Hide inactive branches** unchecked to see active records even under inactive organizations.
 3. Read the dates at the top. For the cycle ending **March 1, 2027**, active records with **Never** or a review date before **January 1, 2026** are due for review. January 1 itself counts. Review the listed records before the deactivation deadline.
 
@@ -28,7 +28,7 @@ Anyone can see the list. To save changes, sign in to F3 Admin on a desktop brows
 
 ## Open the matching record in F3 Admin
 
-1. Select a name in the due list. It opens the F3 Admin **list** for that type, not the individual record. You can also use the links below.
+1. Select a name in the [annual review list](https://apps.f3nation.com/last-reviewed/) or go straight to [Regions](https://admin.f3nation.com/regions), [AOs](https://admin.f3nation.com/aos), [Events](https://admin.f3nation.com/workouts) or [Locations](https://admin.f3nation.com/locations). Either way, you’ll see a list, not the individual record.
 2. Search for the name. On **AOs**, **Events** and **Locations**, use **Filter by region** to narrow the results.
 3. Check the region or parent organization, then select the matching row to open the edit form.
 
@@ -46,7 +46,7 @@ Anyone can see the list. To save changes, sign in to F3 Admin on a desktop brows
 | [Regions](https://admin.f3nation.com/regions) | Is the region active? Check its name, website and contact information. |
 | [AOs](https://admin.f3nation.com/aos) | Does this workout group still meet? Check its name and region. |
 | [Events](https://admin.f3nation.com/workouts) | Check the recurring series: AO, location, weekday, start and end times, and workout type. Use **Events**, not **Event instances** (individual dates). |
-| [Locations](https://admin.f3nation.com/locations) | Check the address, map pin and directions to the actual meeting point. |
+| [Locations](https://admin.f3nation.com/locations) | Check the address, pin and directions on the [F3 Map](https://map.f3nation.com/) against the actual meeting point. |
 
 If the group no longer meets or you can’t confirm a detail, check with regional leadership before marking it reviewed. See [Keep your AO easy to find](../../pax/check-ao-details/) for help with meeting points and workout descriptions.
 
