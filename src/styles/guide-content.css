@@ -43,3 +43,52 @@
 :is(.sl-markdown-content,#reader-content) .role-comparison table{display:table}
 :is(.sl-markdown-content,#reader-content) .role-comparison :is(th,td){min-width:0;padding:.55rem .3rem;vertical-align:middle;overflow-wrap:normal}
 :is(.sl-markdown-content,#reader-content) .role-comparison :is(th,td):not(:first-child){text-align:center}
+
+/* Keep copy controls in the title bar, clear of commands on narrow screens. */
+:is(.sl-markdown-content, #reader-content) .expressive-code .frame.has-title {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px #0002;
+
+  & figcaption.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 5px 48px;
+    background: #202329;
+    border-bottom: 2px solid #c53030;
+  }
+  & .header .title {
+    background: transparent;
+    color: white;
+    font: 600 .8rem/1.35 system-ui, sans-serif;
+    text-align: center;
+    border: none;
+    padding: 0;
+  }
+  & .header .title::after { display: none; }
+  &.is-terminal .header::before {
+    background: #ff7067;
+    box-shadow: 11px 0 #ffc658, 22px 0 #55cc87;
+    width: 7px;
+    height: 7px;
+    opacity: 1;
+    left: 12px;
+    border-radius: 50%;
+    mask: none;
+  }
+  & .copy {
+    top: 5px;
+    right: 6px;
+    padding: 0;
+    background: transparent;
+    border: 0;
+  }
+  & .copy button { opacity: 1; background: transparent; }
+  & .copy button::before { background: transparent; border-color: #ffffff55; }
+  & .copy button:hover::before { background: #ffffff24; }
+  & .copy button::after { background-color: white; }
+  & pre { padding: 0; }
+  & pre .ec-line .code { padding-inline: 1rem; }
+}

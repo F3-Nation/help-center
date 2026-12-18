@@ -45,7 +45,7 @@ Start with `posts_to_import.sample.csv`. Replace the sample rows and keep the co
 
 These three rows record one Q, one Co-Q, and one other attendee. The Q’s row already counts as attendance. Don’t add a second row for him.
 
-```csv
+```csv title="workouts.csv" {1}
 org_id,location_id,series_id,start_date,start_time,name,description,backblast,user_id,post_type
 101,202,,2025-04-12,0530,Hill repeats,,Six rounds,301,Q
 101,202,,2025-04-12,0530,Hill repeats,,Six rounds,302,Co-Q
@@ -60,13 +60,13 @@ Run the script from the Backblast Import folder with the Python packages listed 
 
 By default, the script uses staging and rolls back the changes. Replace `workouts.csv` with the path to your file.
 
-```bash
+```bash title="Staging · Dry run" wrap "--input_csv"
 python import_backblasts.py --input_csv workouts.csv
 ```
 
 To validate against production without saving changes, specify `--environment prod` and leave off `--commit`:
 
-```bash
+```bash title="Production · Dry run" wrap "--input_csv" "--environment prod"
 python import_backblasts.py --input_csv workouts.csv --environment prod
 ```
 
@@ -82,15 +82,11 @@ The script writes a timestamped log next to the CSV by default. To choose a diff
 
 **Check that the workouts aren’t already in the target database.** The importer creates new events rather than updating existing ones. Adding `--commit` saves the changes. Choose only the command for your intended environment.
 
-**Staging:**
-
-```bash
+```bash title="Staging · Save changes" wrap "--input_csv" del="--commit"
 python import_backblasts.py --input_csv workouts.csv --commit
 ```
 
-**Production:**
-
-```bash
+```bash title="Production · Save changes" wrap "--input_csv" del="--commit" "--environment prod"
 python import_backblasts.py --input_csv workouts.csv --environment prod --commit
 ```
 
