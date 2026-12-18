@@ -20,7 +20,8 @@ You need two separate permissions. They can belong to different people:
 
 1. Click your regional workspace name in Slack’s sidebar and select **Invite people to...**. On Mac, you can also choose **File** → **Invite People**.
 2. Select **Invite link**, then **Copy**. If you see **Copy invite link** instead, select it.
-3. Optional: Open **Edit link settings**. If your workspace offers it, choose **Never expires** to keep using the same link without an expiration date. Save your changes and copy the updated link.
+
+Some workspaces offer **Never expires** under **Edit link settings**. If you change the expiration setting, save your changes and copy the updated link.
 
 <div class="annotated-screenshot">
 <img src="/media/slack-invite-desktop.png" alt="Slack desktop invitation dialog with the Invite link tab selected and Copy beside the link." />
@@ -51,7 +52,9 @@ Slack’s Android app can’t create invite links. Use [Slack on desktop](#deskt
 
 Open the link privately and check that Slack names the right workspace. You don’t need to join or create a test profile.
 
-[Slack’s invitation guide](https://slack.com/help/articles/201330256-invite-new-members-to-your-workspace) lists a 30-day lifetime and up to 400 people per link. If you set an expiration date, replace the link before then. A link with no expiration date can still reach its usage limit or be deactivated.
+[Slack’s invitation guide](https://slack.com/help/articles/201330256-invite-new-members-to-your-workspace) lists a 30-day lifetime and up to 400 people per link. Even a link with no expiration date can reach its usage limit or be deactivated.
+
+**If your link has an expiration date**, repeat the [invitation steps](#create-the-workspace-invitation) before then to get a new link from Slack. Then [save the new link in **Downrange**](#save-the-link-for-fng) so future `/fng` emails use it.
 
 If you can’t create a link, ask a Slack workspace owner or admin for help. Slack hides this option when single sign-on (SSO) is enabled.
 
