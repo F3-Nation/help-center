@@ -7,27 +7,34 @@ topic: "Profiles and stats"
 apps: [me]
 ---
 
-Two profiles, one PAX? Choose the account you want to keep, then ask authorized support to bring your history together.
+If your attendance is split between F3 Nation profiles, request a merge into the profile you want to keep. Support performs the merge.
 
 ## Get started
 
-1. Choose one email you intend to keep for F3; a personal email avoids losing access when work or school accounts end.
-2. Before requesting a merge, update your logins in regional Slack workspaces to use that same email. The form links Slack’s change-email instructions.
-3. If you cannot access an old email or have already made a second Slack login, ask that region’s Slack workspace admin for help with the old account before requesting the merge.
-4. Open the Request to Merge F3 Profile form linked below. Read its instructions, enter the email to keep and the old emails, and indicate whether you want to discuss the process before action is taken.
-5. After the merge is completed, sign in to [https://me.f3nation.com](https://me.f3nation.com) and check the combined profile and history.
+1. Choose the email you want to keep for F3. Use an address you expect to keep access to.
+2. Update your regional Slack logins to use that email before requesting the merge. The request form links Slack’s change-email instructions.
+3. If you cannot access an old email or already created a second Slack login, ask your Regional ITQ for help with that workspace account first.
 
-<div class="annotated-screenshot">
-<img src="/media/profile-merge-email.png" alt="Blank New Email field on the profile merge request form." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:4.1%;top:63%;width:50%;height:15%"></span>
-</div>
+Unchanged Slack login emails can cause an old profile to be recreated after a merge.
 
-*New Email is the address you want to keep for F3.*
+## Request the merge
 
-:::caution
-PAX can request a merge; authorized support performs it. The form describes moving data into the retained profile and deleting old profiles. Unchanged Slack login emails can cause old profiles to be recreated. Do not post your email list in a public support channel.
-:::
+Open the [Request to Merge F3 Profile form](https://docs.google.com/forms/d/e/1FAIpQLSdCMxf-sC-lp-A6ybZNIx562Ky3B0gVPaCtJYBZE9La3r3MWA/viewform) and read its instructions.
+
+<section class="visual-walkthrough" aria-label="Profile merge request · Desktop">
+<p class="walkthrough-label">Profile merge request · Desktop</p>
+<ol>
+<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Choose the email to keep</h3><p>Enter it in <strong>New Email</strong>. In <strong>Old Email(s)</strong>, list the addresses for the profiles to merge.</p></div><a href="/media/profile-merge-fields.png"><img src="/media/profile-merge-fields.png" alt="Blank merge request fields including Questions?, New Email, Old Email(s), and Submit." /><span class="walkthrough-image-link">View the request fields</span></a></li>
+<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Review and submit</h3><p>Complete <strong>Commitment</strong>. Under <strong>Questions?</strong>, choose <strong>Yes</strong> if you want support to contact you before acting. Check the addresses, then select <strong>Submit</strong>.</p></div><a href="/media/profile-merge-form.png"><img src="/media/profile-merge-form.png" alt="Full blank Request to Merge F3 Profile form, from its instructions through Submit." /><span class="walkthrough-image-link">View the full merge request form</span></a></li>
+</ol>
+</section>
+
+The form describes moving the old profiles’ data into the retained profile and deleting the old profiles. Share the email list through the form, not a public Slack channel.
+
+## Check the result
+
+After support completes the merge, sign in to [F3 Me](https://me.f3nation.com/) using the retained email and check your profile. Check your combined attendance history in PAX Vault too.
 
 ## Helpful links
 
-- [F3 — Request to Merge F3 Profile](https://docs.google.com/forms/d/e/1FAIpQLSdCMxf-sC-lp-A6ybZNIx562Ky3B0gVPaCtJYBZE9La3r3MWA/viewform)
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
