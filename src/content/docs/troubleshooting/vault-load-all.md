@@ -7,13 +7,18 @@ topic: "Troubleshooting"
 apps: []
 ---
 
-The reviewed support threads reported **Load All** making event lists disappear on both desktop and phone. They did not establish a verified final fix.
+If **Load All** leaves your event list blank, reload the page first. A blank list does not by itself mean your attendance records were deleted.
 
 ## Keep your records intact
 
-1. Reload the profile page and check whether the initial event list returns.
-2. Note the profile page, approximate date you were trying to reach, and when you selected **Load All**.
-3. Tell your regional tech helper whether the initial list works and whether the problem repeats on another device or browser.
-4. If you also suspect a duplicate workout, keep that separate from the display symptom and ask support to check the underlying records.
+1. Reload the profile page and check whether the initial list returns.
+2. Note the date range you were trying to reach and when the problem happened.
+3. If possible, check whether it happens in another browser or on another device.
 
-Do not delete attendance, create replacement backblasts, or request a profile merge solely because this view is blank.
+## Ask for help
+
+Send your Regional ITQ the profile-page link, browser or device, time of the problem, and whether the initial list still works.
+
+If workouts are missing from the initial list too, use [the missing-attendance checks](../missing-stats/). A blank display alone is not a reason to delete attendance, post replacement backblasts, or merge profiles.
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
