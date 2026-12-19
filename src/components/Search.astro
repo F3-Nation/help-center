@@ -156,6 +156,8 @@ if (project.trailingSlash === 'never') dataAttributes['data-strip-trailing-slash
 				const { PagefindUI } = await import('@pagefind/default-ui');
 				new PagefindUI({
 					...pagefindUserConfig,
+					// Keep instruction-body matches visible, not just repeated heading words.
+					ranking: { ...pagefindUserConfig.ranking, termFrequency: 1 },
 					element: '#starlight__search',
 					baseUrl: import.meta.env.BASE_URL,
 					bundlePath: import.meta.env.BASE_URL.replace(/\/$/, '') + '/pagefind/',
