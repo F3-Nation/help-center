@@ -92,3 +92,21 @@
   & pre { padding: 0; }
   & pre .ec-line .code { padding-inline: 1rem; }
 }
+
+/* Reusable numbered walkthroughs; each image stays beside its instruction. */
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough{--walk-bg:#eef2f6;--walk-accent:#922424;padding:1rem;border-radius:14px;background:var(--walk-bg);color:#20212a;margin-block:1.5rem}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough.slack{--walk-bg:#f2edf7;--walk-accent:#643574}
+:is(.sl-markdown-content,#reader-content) .walkthrough-label{font-weight:700;margin:0 0 1rem;color:var(--walk-accent)}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough ol{list-style:none;padding:0;margin:0;display:grid;gap:1rem}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);align-items:center;gap:1rem;background:white;padding:1rem;border-radius:10px;box-shadow:0 3px 10px #00000012;margin:0}
+:is(.sl-markdown-content,#reader-content) .walkthrough-number{font-size:2rem;font-weight:800;color:var(--walk-accent);line-height:1}
+:is(.sl-markdown-content,#reader-content) .walkthrough-instruction h3{margin:.5rem 0;font-size:1.05rem;color:#20212a}
+:is(.sl-markdown-content,#reader-content) .walkthrough-instruction p{margin:0}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough img{width:100%;margin:0;border:1px solid #dedde3;border-radius:6px;box-shadow:none}
+:is(.sl-markdown-content,#reader-content) .walkthrough-image-link{display:block;font-size:.8rem;margin-top:.4rem;color:#643574;text-decoration:underline}
+@media(max-width:650px){:is(.sl-markdown-content,#reader-content) .visual-walkthrough li{grid-template-columns:minmax(0,1fr)}}
+
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough .annotated-screenshot{display:block;width:min(100%,340px);margin:0 auto}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough :is(strong,code){color:#20212a}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough a{color:#643574}
+:is(.sl-markdown-content,#reader-content) .visual-walkthrough code{background:#f0edf3;border-color:#d5cddd}

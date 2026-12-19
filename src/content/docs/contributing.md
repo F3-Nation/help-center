@@ -72,7 +72,7 @@ Use [Create, edit, or reschedule a single AO event](../admin/manage-single-event
 2. **Keep prerequisites short.** Use bullets for required access and anything the reader needs ready. Name the actual application role; distinguish it from a leadership title when that matters.
 3. **Show the whole path.** Start with the full command or entry point, then name the menus and buttons in order. When both Slack and the web UI support a task, show both paths in clearly labeled sections. Give each path’s required access, steps and result. If only part of the task is available in one tool, explain where to switch and why. Use the same path for related actions such as closing and reopening.
 4. **Write actions, not commentary.** Use short numbered steps, one action or closely related action group per step. Put field choices in bullets and several options in a small table. Give one short example where useful; remove repeated checks and explanations.
-5. **Include screenshots for each supported path.** Place them beside the relevant steps. Show how to reach the control as well as what to change. Use a consistent synthetic example throughout. Follow the [web UI capture standard](#web-ui-screenshots) or the [Slack capture standard](#standard-slack-preview-capture); keep complete relevant controls visible and explain any omitted fields in review evidence.
+5. **Include screenshots for each supported path.** Group related steps into [numbered visual walkthroughs](#numbered-visual-walkthroughs). Show how to reach the control as well as what to change. Use a consistent synthetic example throughout. Follow the [web UI capture standard](#web-ui-screenshots) or the [Slack capture standard](#standard-slack-preview-capture); keep complete relevant controls visible and explain any omitted fields in review evidence.
 6. **Finish with the result.** Say what to check after saving and what changed. Describe specific consequences briefly, without adding speculative warnings or implementation details.
 7. **Link related tasks.** Link from the handbook to the focused guide, and link to existing guides for closures or recurring changes instead of repeating them. End help instructions with “Still need help?” and [Find your Regional ITQ](../pax/organization-and-itqs/#quick-start-find-someone-who-can-help); keep fallback support instructions in that destination.
 8. **Make it findable.** Use reader terms naturally in the title, description, headings, and text—for example, “reschedule,” “change time,” and “move a workout.” The current homepage searches article text; do not add unsupported tag fields or a list of stuffed keywords. Try those searches in the preview and confirm the guide appears.
@@ -238,6 +238,25 @@ Remove personal contact details, private conversations, emergency information, i
 
 For Slack Block Kit screenshots and source-based UI previews, **use Slack’s Block Kit Builder** to render the source-generated payload with synthetic data. Do not substitute a custom HTML/CSS renderer or an AI-generated imitation. Record Builder provenance and verification limitations in review evidence; captures do not verify live interactions, permissions, or deployment. If the Builder is inaccessible, report the blocker and leave the capture pending rather than silently substituting another renderer. An alternative requires explicit maintainer approval.
 
+### Numbered visual walkthroughs
+
+For a multi-step task, give each decision its own tile: a step number, a short action heading, one sentence about what to do or notice, and a matching view of the control. Keep the words selectable and the instructions usable without images. Aim for **01 → 02 → 03**, not a quota. Split a longer task at a natural break; leave a simple check as text.
+
+For example, show how to find a recurring workout with the same synthetic record throughout:
+
+1. **Find the workout.** Enter part of the name in **Events**. Show the search, filters and matching row.
+2. **Open the row.** Select the workout name, not the three-dot menu. Highlight the row rather than repeating the whole search screen.
+3. **Check the record.** Match the name and AO in **Edit Event** before changing anything. Show both fields together.
+
+Put the expected result below the group. If readers can undo the change, explain how. Avoid a second list that repeats the tiles or a separate screenshot just to point out **Save Changes**.
+
+- **Group by app.** Label the group with the task and product. Use a pale blue-gray background with deep red numbers for F3 Admin and pale lavender with plum numbers for Slack. Keep the product name visible; color alone cannot identify the route.
+- **Keep the controls legible.** Pair text and image side by side when space allows. On narrow screens, stack each image directly below its step. Use consistent padding, rounded corners and a subtle drop shadow. Keep numbers, headings and captions out of the image so they can wrap and scale.
+- **Offer Desktop and Mobile for each visual route.** Start with the view that fits the screen and let readers switch independently within each group. Show the same task and result using each layout’s actual controls. A resized desktop capture is not a mobile view. If the steps are identical and text alone suffices, use one responsive checklist.
+- **Keep the full context available.** Pair detail crops with a descriptive link such as **View the full Edit Event form**. Prefer a zoomable dialog that closes with a visible button or Escape and returns focus to the link without losing the reader’s place. Keep a direct image link as a fallback.
+
+Use shared site controls where available. Otherwise, use clearly labeled Desktop and Mobile sections and ordinary full-image links, not article-specific scripts or styles. If a device view cannot be verified, show only the supported view and report the gap in review evidence. Follow the capture standards below for each view; a labeled illustration does not replace a required Slack capture.
+
 ### Web UI screenshots
 
 For both human and AI contributors, keep enough of the screen for readers to recognize where they are and what to select. Crop out browser chrome and unrelated content, not the context around the action.
@@ -289,6 +308,7 @@ Explain the reader-facing change, existing coverage you checked, supporting veri
 - [ ] Behavior and UI terminology verified, or limitations disclosed.
 - [ ] Source mapping added or updated under the tracking contract; review baseline reflects actual accuracy review, not scan progress.
 - [ ] Links, screenshots, examples, and citations safe for public reading.
+- [ ] Walkthroughs use the same example across steps. Desktop and Mobile views match their labels, or missing views are disclosed.
 - [ ] Web UI screenshots show the page or dialog context, not isolated controls.
 - [ ] Slack media follows the required Builder capture and annotated presentation standard above, including the F3 logo.
 - [ ] Build and link checks pass; changed pages inspected.
@@ -303,7 +323,7 @@ Use this checklist when reviewing an article or a proposed correction. Apply the
 - **Evidence:** Mark claims as verified, contradicted, or not yet verified. Distinguish code inspection from a live procedure test; implementation does not prove production deployment. Flag missing evidence rather than guessing.
 - **Source tracking:** Check the maintained mapping against the contract above: article path, source coverage, status, inspected revisions, review date, and limitations. Do not accept scan checkpoints as accuracy evidence; flag unmapped coverage.
 - **Clarity and formatting:** Check [consistent terminology](#use-consistent-terminology), the answer, step order, headings, tables, exact UI labels, command formatting, audience, and existing coverage against this guide.
-- **Rendered output:** Inspect changed pages on desktop and phone, both standalone and in the homepage reader. Open relevant tabs. Check screenshot readability, highlight alignment, alternative text, captions, and illustration labels.
+- **Rendered output:** Inspect changed pages on desktop and phone, both standalone and in the homepage reader. For [visual walkthroughs](#numbered-visual-walkthroughs), check the default view, switch each group both ways and verify neighboring groups stay put. Check keyboard access, visible selection, wrapping and contrast in light and dark themes. Open, zoom and dismiss any full-form dialog; confirm focus and reading position return. Check screenshot readability, highlight alignment, alternative text, captions, and illustration labels.
 - **Privacy:** Inspect text and images for personal information, real invitation links, private conversations, and credentials. Keep private provenance outside public submissions.
 - **Checks and handoff:** Confirm the documented build and link checks; use navigation tests when site behavior changes. Report what was actually checked and what remains uncertain. Maintainers own merge and publication decisions.
 
