@@ -201,7 +201,7 @@
       "status": "external-only",
       "sources": [],
       "accuracyReviewedAt": null,
-      "limitations": "Non-code evidence identified in the pinned article: Request to Merge F3 Profile form instructions and linked Slack email-change guidance. Original form-instruction review date unknown. Underlying form and merge process were not rechecked in this mapping backfill; human processing and current instructions remain external and unverified."
+      "limitations": "Non-code evidence identified in the pinned article: Request to Merge F3 Profile form instructions and linked Slack email-change guidance. Original form-instruction review date unknown. Underlying form and merge process were not rechecked in this mapping backfill; human processing and current instructions remain external and unverified. Targeted editorial refinement 2026-12-19: simplified existing checks and Regional ITQ routing; existing whole-article baseline retained. Current public merge form instructions and blank fields checked on 2026-12-19. New full-context desktop captures contain no entered data. No form submission, merge operation, or mobile-app capture."
     },
     {
       "article": "src/content/docs/pax/emergency-info-two-ways.mdx",
@@ -528,7 +528,7 @@
       "status": "external-only",
       "sources": [],
       "accuracyReviewedAt": null,
-      "limitations": "Non-code evidence identified in the pinned article: Vault support-thread reports, recorded there as reviewed 2026-12-06, not a live procedure test. Underlying reports were not independently re-reviewed in this backfill; PAX Vault implementation, current symptom and final fix remain unverified external dependencies."
+      "limitations": "Non-code evidence identified in the pinned article: Vault support-thread reports, recorded there as reviewed 2026-12-06, not a live procedure test. Underlying reports were not independently re-reviewed in this backfill; PAX Vault implementation, current symptom and final fix remain unverified external dependencies. Targeted editorial refinement 2026-12-19: simplified existing checks and Regional ITQ routing; existing whole-article baseline retained. Public PAX Vault landing page checked on 2026-12-19; authenticated profile page unavailable. Load All failure not reproduced and no current screenshot captured. Instructions conditional, not a claim that a current bug is confirmed."
     },
     {
       "article": "src/content/docs/troubleshooting/wrong-profile-name.md",
@@ -544,7 +544,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: wrong profile name; mapped areas: apps/me/**, apps/slackbot/features/user.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: wrong profile name; mapped areas: apps/me/**, apps/slackbot/features/user.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted editorial refinement 2026-12-19: simplified existing checks and Regional ITQ routing; existing whole-article baseline retained. F3 Me name/home-region controls spot-checked in profile-form.tsx at F3-Nation/f3-nation revision ce0e283643d97c23c0318cc4bfabc5057c80e2c3. No authenticated saves or new profile screenshots; links maintained illustrated profile guide."
     },
     {
       "article": "src/content/docs/pax/fng-follow-up.md",

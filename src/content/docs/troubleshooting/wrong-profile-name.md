@@ -7,19 +7,22 @@ topic: "Troubleshooting"
 apps: [me]
 ---
 
-Your Slack display name and F3 Nation profile are not the same setting. If a calendar or attendance record shows the wrong name or home region, check the F3 Nation profile first.
+Your Slack display name and F3 Nation profile are separate. To correct the name or home region shown in F3 tools, update your F3 Nation profile.
 
 ## Update your own profile
 
-1. Open [F3 Me](https://me.f3nation.com/) with your established F3 email.
-2. Review your **F3 Name** and **Home Region**. Select the region you intend to call home rather than assuming recent attendance will update it.
-3. Save the change and check for confirmation. Keep your home region in its own field rather than appending it to your F3 name.
-4. If attendance is split across identities, follow the [profile merge guide](/pax/duplicate-profile/).
+1. Sign in to [F3 Me](https://me.f3nation.com/) with the email you already use for F3.
+2. Under **Personal Information**, update **F3 Name** or **Home Region**.
+3. Select **Save Changes** and check for confirmation.
+
+Keep your region in **Home Region**, not in your F3 name. Changing your Slack display name alone does not update these fields.
+
+For the web and Slack paths, see [Update your profile details](../../pax/f3-me-quick-guide/).
 
 ## Need someone to help?
 
-Ask your Regional Admin privately. They may only be able to edit profiles within their assigned scope. A home-region change can move a record outside that scope; broader permissions are not a workaround.
+- **The saved value is correct, but another screen is old:** use the [delayed-updates checks](../changes-not-showing/).
+- **Your history is split between profiles:** use the [profile merge guide](../../pax/duplicate-profile/).
+- **You cannot save or find the right profile:** ask your Regional ITQ.
 
-Changing your name in Slack alone may not update the name shown in F3 Nation tools.
-
-A saved profile change may appear in statistics later than in the profile editor. Check the saved value first; do not create another account to make the display update.
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
