@@ -7,21 +7,30 @@ topic: "Troubleshooting"
 apps: [map]
 ---
 
-An event can be visible in regional tools without being available to public workout finders. Start with the event itself—not a second copy of it.
+Check the date, search filters, and event visibility. A private event will not appear in public workout searches.
 
-## Check these first
+<span id="check-these-first"></span>
 
-1. Confirm the event date, time, location, and region with the organizer.
-2. On [F3 Map](https://map.f3nation.com/), open **Filters** and check active day and time selections, including **This weekend**. On [F3 Near Me](https://f3near.me/), check the filters and search radius.
-3. Ask an Editor or Admin with access to the event to check whether the event is **private**. A resolved December 2026 support case traced a missing public event to that setting, not its category or distance.
-4. If the organizer wants public discovery, ask the Editor or Admin to update visibility through the supported editing flow. If privacy is intentional, leave it private.
-5. Reload the public listing and check again. If it still differs, report the event and the two views you compared.
+## Check the public search
 
-<div class="annotated-screenshot">
-<img src="/media/nearby-distance.png" alt="F3 Near Me distance choices from 10 to 100 miles." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:7.5%;top:24.5%;width:22%;height:65%"></span>
-</div>
+Confirm the event date, time, location, and region with the organizer.
 
-*Check your search distance; a wider radius does not make a private event public.*
+<section class="visual-walkthrough" aria-label="Public workout finders · Desktop">
+<p class="walkthrough-label">Public workout finders · Desktop</p>
+<ol>
+<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Check F3 Map filters</h3><p>On <a href="https://map.f3nation.com/">F3 Map</a>, open <strong>Filters</strong> and check the selected days and times.</p></div><a href="/media/map-filter-controls.png"><img src="/media/map-filter-controls.png" alt="F3 Map filter controls for narrowing workout results." /><span class="walkthrough-image-link">View F3 Map filters</span></a></li>
+<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Check the search distance</h3><p>On <a href="https://f3near.me/">F3 Near Me</a>, check the search location and distance. A wider radius does not make a private event public.</p></div><a href="/media/nearby-distance.png"><img src="/media/nearby-distance.png" alt="F3 Near Me distance choices from 10 to 100 miles." /><span class="walkthrough-image-link">View search distance options</span></a></li>
+</ol>
+</section>
+
+## Check event visibility
+
+- Ask an Editor or Admin with access to the event whether it is **private**.
+- If it should be public, ask them to correct its visibility. If privacy is intentional, leave it private.
+- Reload the listing and check the affected date again.
+
+If it is still missing, send your Regional ITQ the event details and the two views you compared.
 
 Do not publish a private event’s location or change its visibility just to make it appear in search.
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
