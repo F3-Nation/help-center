@@ -211,13 +211,14 @@
           "repository": "F3-Nation/f3-nation",
           "paths": [
             "apps/me/**",
-            "apps/slackbot/features/emergency.py"
+            "apps/slackbot/features/emergency.py",
+            "apps/slackbot/features/user.py"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: emergency info two ways; mapped areas: apps/me/**, apps/slackbot/features/emergency.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: emergency info two ways; mapped areas: apps/me/**, apps/slackbot/features/emergency.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Emergency Contact and Cross-Region Info Sharing help checked in apps/me/src/components/profile-form.tsx and Slack Enable Downrange Access? in apps/slackbot/features/user.py at F3-Nation/f3-nation ce0e283643d97c23c0318cc4bfabc5057c80e2c3. Existing synthetic Slack capture reused. Authenticated web capture, actual sharing access, and saves not tested."
     },
     {
       "article": "src/content/docs/pax/f3-me-quick-guide.mdx",
@@ -226,13 +227,14 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
-            "apps/me/**"
+            "apps/me/**",
+            "apps/slackbot/features/user.py"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: f3 me quick guide; mapped areas: apps/me/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: f3 me quick guide; mapped areas: apps/me/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Personal Information labels and save controls checked at F3-Nation/f3-nation ce0e283643d97c23c0318cc4bfabc5057c80e2c3. Existing Slack User Settings capture reused. Authenticated web capture and saves not tested."
     },
     {
       "article": "src/content/docs/pax/one-profile-many-workspaces.md",
@@ -322,7 +324,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: region pages quick guide; mapped areas: apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
+      "limitations": "Candidate responsibility: region pages quick guide; mapped areas: apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Public Region Pages directory search and Wichita page controls observed 2026-12-20. New directory search capture contains public region name only; no personal records or contact fields. Existing workout-filter capture reused. No geolocation permission granted; no mobile-app capture."
     },
     {
       "article": "src/content/docs/pax/slackbot-guide.md",
