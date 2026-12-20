@@ -7,27 +7,30 @@ topic: "F3 websites"
 apps: [region-pages]
 ---
 
-Going downrange or welcoming a visitor? Your region’s public workout page is an easy place to start.
+Find your region’s workouts and share one public link with visiting PAX. No account is needed to browse Region Pages.
 
 ## Get started
 
-1. Open [regions.f3nation.com](https://regions.f3nation.com). Search for a region, choose an alphabetical letter, or use Find regions near me if you want to allow location access.
-2. Open your region and bookmark or share that page’s URL. No account is needed to browse the public directory.
-3. Use Filter by Day and Filter by Workout Type to narrow the workout list. Read times, addresses, and notes.
-4. Use an address link for directions, Open Map for the regional map, or Visit Region Website and contact links when provided.
-5. For one-time changes or holidays, confirm the current plan with the region before traveling.
+<section class="visual-walkthrough" aria-label="Region Pages · Desktop">
+<p class="walkthrough-label">Region Pages · Desktop</p>
+<ol>
+<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Find your region</h3><p>Open <a href="https://regions.f3nation.com/">Region Pages</a> and enter the region’s name in <strong>Search regions</strong>. Select the matching result.</p></div><a href="/media/region-directory-search.png"><img src="/media/region-directory-search.png" alt="Available Regions directory searched for Wichita, with a matching result." /><span class="walkthrough-image-link">View the region search</span></a></li>
+<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Narrow the workout list</h3><p>Choose <strong>Filter by Day</strong> or <strong>Filter by Workout Type</strong>, then read the workout’s time, address, and notes.</p></div><a href="/media/region-workout-filters.png"><img src="/media/region-workout-filters.png" alt="Region workout page showing day and workout-type filters." /><span class="walkthrough-image-link">View the workout filters</span></a></li>
+</ol>
+</section>
 
-:::caution
-A public region page is not the Slack calendar where you sign up to Q. Do not assume member directories or every one-off event are available on every page.
-:::
+You can also browse by alphabetical letter. **Find regions near me** uses location access when you choose to allow it.
 
-<div class="annotated-screenshot">
-<img src="/media/region-workout-filters.png" alt="Public region page with day and workout-type filters." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:20.5%;width:79.2%;height:31.7%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:69.8%;width:39%;height:14.3%"></span>
-</div>
+## Share the page
 
-*Choose a day or workout type to narrow the list.*
+Copy your region page’s URL from the browser’s address bar. Visitors can open the same page without signing in.
+
+- Select an address for directions.
+- Select **Open Map** to see the region on F3 Map.
+- Use **Visit Region Website** or the contact links when shown.
+
+Region Pages helps you find workouts. To sign up to Q, use the [Slack calendar](../take-q/). For holiday or one-time changes, confirm the plan with the region before traveling.
 
 ## Helpful links
 
-- [Region Pages](https://regions.f3nation.com/)
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
