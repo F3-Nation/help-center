@@ -66,6 +66,23 @@
       "limitations": "Candidate responsibility: install connect; mapped areas: apps/slackbot/features/connect.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited."
     },
     {
+      "article": "src/content/docs/admin/schedule-widget.mdx",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/event-instance.ts",
+            "packages/api/src/router/api-key.ts"
+          ],
+          "accuracyReviewedRevision": "ce0e283643d97c23c0318cc4bfabc5057c80e2c3"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Checked public region and schedule contracts, key roles and anonymous live responses. The inspected source revision is not a deployment guarantee. Website builder guidance is based on vendor documentation, not authenticated editor tests."
+    },
+    {
       "article": "src/content/docs/admin/slackbot-guide.md",
       "status": "provisional",
       "sources": [
