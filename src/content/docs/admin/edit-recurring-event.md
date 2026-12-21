@@ -1,6 +1,6 @@
 ---
 title: "Edit a recurring AO event"
-description: "Change a recurring workout’s time, location, weekday, and other series settings."
+description: "Set or clear an end date, change a workout’s time, location or weekday, or switch to every other week."
 audience: "Editor or admin required"
 reviewStatus: "Expanded source review 2026-12-15 UTC; no production schedule change performed"
 topic: "Calendars and Qs"
@@ -21,35 +21,84 @@ F3 Admin requires **Editor permission or higher for the workout’s AO**, direct
 
 | Change | Route |
 | --- | --- |
-| Regular weekday, start/end date | F3 Admin **Events** |
+| Weekday or start date | F3 Admin **Events** |
+| End date | [F3 Admin](#end-a-series-in-f3-admin) or [Slack](#set-or-clear-an-end-date-in-slack) if you see **Series duration** |
+| Weekly to every other week | [End the weekly series and add its replacement in Slack](#change-a-weekly-event-to-every-other-week) |
 | Regular time or location | F3 Admin **Events**, or Slack’s **Manage Series** editor |
 | Series name, description, event type | F3 Admin **Events**, or Slack’s **Manage Series** editor |
 | Auto-preblasts, PAX Vault exclusion, special-event highlighting | Slack’s **Manage Series** editor |
 | Change just one date | [Follow the single-event editing guide](../manage-single-events/) |
 
+## Change a weekly event to every other week
+
+Neither F3 Admin nor the F3 Nation Slackbot lets you change **Interval** on an existing series. Keep the AO and location. End the weekly series, then have a Regional Admin create its replacement in Slack.
+
+If you created the weekly series by mistake and don’t need any of its dates, ask your Regional Admin to deactivate the **series**, not the AO, instead of setting an end date.
+
+**Before you end the series**, record upcoming Q assignments and check HCs, preblasts and one-date changes. Don’t assume they’ll move to the replacement series.
+
+### End a series in F3 Admin
+
+Choose the last day you want to keep. An end date of **December 31** includes the December 31 gathering. The series no longer appears on the F3 Map after that date. If you see **Series duration** in Slack, you can [end the series there instead](#set-or-clear-an-end-date-in-slack).
+
+<section class="visual-walkthrough" aria-label="F3 Admin · End the weekly series">
+<p class="walkthrough-label">F3 Admin · End the weekly series</p>
+<ol>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Open the weekly event</h3><p>In <a href="https://admin.f3nation.com/workouts">F3 Admin Events</a>, search for the event and select its row, not the three-dot menu.</p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-list-desktop.png" alt="Thursday Study in the Events search results for The Landing." /><span class="screenshot-highlight" aria-hidden="true" style="left:3.5%;top:63%;width:12%;height:8%"></span></span><details><summary>Mobile view</summary><span class="annotated-screenshot"><img src="/media/series-list-mobile.png" alt="Thursday Study in the Events search results for The Landing." /><span class="screenshot-highlight" aria-hidden="true" style="left:8%;top:65%;width:34%;height:6%"></span></span></details><p class="walkthrough-image-link">View the matching event: <a href="/media/series-list-desktop.png">Desktop</a> · <a href="/media/series-list-mobile.png">Mobile</a></p></div>
+</li>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Set the last weekly date</h3><p>In <strong>Edit Event</strong>, check <strong>Set an end date</strong>. Choose December 31, 2026, then select <strong>Save Changes</strong>.</p></div>
+<div><span class="annotated-screenshot"><picture><source media="(max-width: 650px)" srcset="/media/series-edit-mobile.png" /><img src="/media/series-edit-desktop.png" alt="Edit Event for Thursday Study with Set an end date checked and December 31, 2026 selected." /></picture><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:46.3%;width:41%;height:6.2%"></span></span><p class="walkthrough-image-link">View the full Edit Event form: <a href="/media/series-edit-desktop.png">Desktop</a> · <a href="/media/series-edit-mobile.png">Mobile</a></p></div>
+</li>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">03</span><h3>Confirm the date</h3><p>Check the date in <strong>End recurring workout?</strong> Select <strong>Confirm end date</strong> to save, or <strong>Keep editing</strong> to return without saving.</p></div>
+<div>
+<span class="annotated-screenshot"><picture><source media="(max-width: 650px)" srcset="/media/series-confirm-mobile.png" /><img src="/media/series-confirm-desktop.png" alt="End recurring workout? says the workout leaves the national map after December 31, 2026." /></picture></span>
+<p class="walkthrough-image-link">View the confirmation: <a href="/media/series-confirm-desktop.png">Desktop</a> · <a href="/media/series-confirm-mobile.png">Mobile</a></p>
+</div>
+</li>
+</ol>
+</section>
+
+If you see **End Date** without a checkbox, enter the date directly and save. Reopen the series to verify the saved date before adding a replacement.
+
+**To keep the series going**, uncheck **Set an end date** and select **Save Changes**. Clearing a date or leaving a saved date unchanged doesn’t require confirmation. To discard your changes, select **Cancel**.
+
+### Start the replacement in Slack
+
+<section class="visual-walkthrough slack" aria-label="Slack · Start the replacement series (desktop)">
+<p class="walkthrough-label">Slack · Start the replacement series (desktop)</p>
+<ol>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Choose Add Series</h3><p>Run <code>/f3-nation-settings</code> → <strong>Manage Schedules &amp; Events</strong> → <strong>Manage Series</strong> → <strong>Add Series</strong>. Use the same AO and location.</p></div>
+<div><span class="annotated-screenshot"><img src="/media/create-series-slack-menu.png" alt="Calendar Settings menu with Add Series above Edit or Deactivate Series." /><span class="screenshot-highlight" aria-hidden="true" style="left:50%;top:69%;width:46%;height:6%"></span></span><p>Choose the first menu item to set a new interval.</p></div>
+</li>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Choose every other Thursday</h3><p>Set <strong>Start Date</strong> to the first Thursday you’ll meet. Select <strong>Thursday</strong>, set <strong>Interval</strong> to <strong>Every Other</strong> and choose <strong>Week</strong> under <strong>Series Frequency</strong>. Review the details and select <strong>Submit</strong>.</p></div>
+<div>
+<span class="annotated-screenshot">
+<img src="/media/series-every-other.png" alt="Add a Series with January 7, 2027 as the start date, Thursday checked, Interval set to Every Other and Series Frequency set to Week." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:13.7%;width:90%;height:4%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:4.5%;top:35.5%;width:19%;height:2.5%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:54%;width:90%;height:18%"></span>
+</span>
+<a class="walkthrough-image-link" href="/media/series-every-other-full.png">View the full Add a Series form</a>
+</div>
+</li>
+</ol>
+</section>
+
+See the [every other Thursday example](../create-recurring-event/#example-every-other-thursday) to check which weeks to expect. For a January 7, 2027 start, check `/f3-calendar` for one event on January 7, none on January 14 and one on January 21. Compare Q assignments with your notes and arrange any needed reassignments.
+
 ## Edit in F3 Admin
 
-1. Open [F3 Admin Events](https://admin.f3nation.com/workouts) and sign in.
-2. Find the recurring workout using search and the **Region** and **AO** filters.
-3. Click its row to open **Edit Event**. The three-dot **Deactivate** action is not the edit form.
-4. Review the fields you intend to change: **Name**, **AO**, **Location**, **Day of Week**, **Event Types**, **Start Time**, **End Time**, **Start Date**, **End Date**, and **Description**. Leave unrelated fields alone.
+1. Sign in to [F3 Admin Events](https://admin.f3nation.com/workouts). Find the series by name, region or AO and select its row to open **Edit Event**.
+2. Confirm the **Name** and **AO**. Change only the fields you need, such as **Location**, **Event Types**, **Start Time** or **End Time**.
+3. Review any affected Q commitments and exceptions, select **Save Changes**, then reopen the record and check upcoming dates in Slack and your public listings.
 
-<div class="annotated-screenshot">
-<img src="/media/create-series-admin-schedule.png" alt="Schedule fields showing Day of Week, Event Types, start and end times, and schedule dates." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:4%;top:2%;width:92%;height:94%"></span>
-</div>
-
-*The schedule fields are shared with event creation. Change only the fields needed for your recurring workout.*
-
-5. Review the upcoming Q commitments and any single-date exceptions with your regional helper before saving a schedule change.
-6. Select **Save Changes**, reopen the record, and check upcoming dates in Slack and your public listings.
-
-<div class="annotated-screenshot">
-<img src="/media/create-series-admin-save.png" alt="Visibility, status, description, and the Save Changes button." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:51%;top:81%;width:44%;height:11%"></span>
-</div>
-
-*Review the details before selecting Save Changes.*
+[View the full Edit Event form on desktop](/media/series-edit-desktop.png) or [mobile](/media/series-edit-mobile.png).
 
 ## Edit a series in Slack
 
@@ -76,7 +125,7 @@ F3 Admin requires **Editor permission or higher for the workout’s AO**, direct
 
 4. Select the intended series to edit. Available fields include **AO**, **Default Location**, **Default Event Type**, **Default Event Tag**, **Start Time**, **End Time**, **Series Name**, and **Description**.
 
-The existing-series editor does not expose weekdays, frequency, interval, week-of-month, start date, or end date. For those changes, use F3 Admin or ask your Regional ITQ or Regional Admin.
+Use **F3 Admin** to change the weekday or start date. To change the interval, frequency or week of the month, [replace the series](#change-a-weekly-event-to-every-other-week). Neither editor offers those controls on an existing series.
 
 Review **Options** separately:
 
@@ -86,6 +135,24 @@ Review **Options** separately:
 - **Highlight on Special Events List** highlights the series in the calendar image channel when enabled.
 
 Save the intended change and inspect upcoming dates. Previously posted images and messages may still show the old schedule. Check tags before saving: the checked API-backed series editor cannot preload saved event tags, so an empty tag field is not proof the series never had one.
+
+### Set or clear an end date in Slack
+
+In **Edit a Series** or **Add a Series**, look for **Series duration**. If it’s missing when you edit, [use F3 Admin](#end-a-series-in-f3-admin).
+
+1. Check **Set an end date**. Choose an **End Date** on or after the start date.
+2. Under **Confirm end date**, check **End this series on the date above**. Slack labels this field optional, but a new or changed date requires confirmation. If you pick another date, confirm it again.
+3. Select **Submit**. Reopen the series to verify the date. If someone else changed it first, reopen the series and check their change before trying again.
+
+<div class="annotated-screenshot">
+<img src="/media/series-end-slack.png" alt="Edit a Series with Set an end date checked, December 31, 2026 selected and End this series on the date above checked." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:20%;width:41%;height:10%"></span>
+<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:61%;width:63%;height:10%"></span>
+</div>
+
+*The first checkbox shows the date picker. The second confirms the date you chose.* [View the full Edit a Series form (Slack desktop)](/media/series-end-slack-full.png).
+
+To remove a saved end date, uncheck **Set an end date** and select **Submit**. Clearing the date picker alone won’t keep the series going.
 
 ## Change a recurring workout’s day of the week
 
@@ -111,22 +178,14 @@ Coordinate with your Regional ITQ or Regional Admin if upcoming dates have HCs o
 4. Click the workout’s **row** to open **Edit Event**. Do **not** use the three-dot menu: that menu is for **Deactivate**, not editing the weekday.
 5. Select the new **Day of Week**.
 
-<div class="annotated-screenshot">
-<img src="/media/create-series-admin-schedule.png" alt="F3 Admin schedule fields with Day of Week set to Tuesday." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:12%;width:44%;height:18%"></span>
-</div>
+<a class="annotated-screenshot web-form" href="/media/series-edit-desktop.png">
+<picture><source media="(max-width: 650px)" srcset="/media/series-edit-mobile.png" /><img src="/media/series-edit-desktop.png" alt="Edit Event for Thursday Study with Day of Week set to Thursday." /></picture>
+<span class="screenshot-highlight" aria-hidden="true" style="left:6%;top:30.8%;width:42%;height:5.7%"></span>
+</a>
 
-*Choose the new weekday in Day of Week—Tuesday in this example. Leave the times and schedule dates unchanged unless you intend to change them too.*
+*Choose the new weekday under Day of Week. Leave the times and dates unchanged unless you intend to change them too.*
 
-6. Confirm you have recorded the future Q schedule and notified affected PAX. Leave the other settings unchanged and click **Save Changes**.
-
-<div class="annotated-screenshot">
-<img src="/media/create-series-admin-save.png" alt="Bottom of the F3 Admin event form with Save Changes beside Cancel." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:51%;top:81%;width:44%;height:11%"></span>
-</div>
-
-*After recording upcoming Q assignments and reviewing the new weekday, select Save Changes.*
-
+6. Confirm you have recorded the future Q schedule and notified affected PAX, then select **Save Changes**.
 7. Reopen the workout to confirm the weekday saved, then check the upcoming dates in [Slack’s calendar](../../pax/calendar-views/).
 
 ### Check the result
@@ -141,4 +200,6 @@ This guide does not confirm what happens to HCs, preblasts, or historical dates 
 
 If you cannot open or save the workout, ask your Regional ITQ or Regional Admin to check your AO or region permissions. If the saved weekday and upcoming Slack dates do not match, report the workout, AO, old and new weekday, and the dates you checked.
 
-For other series settings, see the [Regional Admin handbook](../slackbot-guide/#recurring-schedule-editor). For help finding the right person, see [F3 organizations and ITQs](../../pax/organization-and-itqs/).
+For other series settings, see the [Regional Admin handbook](../slackbot-guide/#recurring-schedule-editor).
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
