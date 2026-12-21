@@ -270,11 +270,11 @@ For regional app roles, see [Give someone Regional Admin or Editor access](../gi
 
 To add a repeating workout, follow [Create a recurring AO event](../create-recurring-event/).
 
-Choose the AO and default location, then its event type and optional tag. Set the start date and, if the schedule is temporary, an end date. A blank end date means it continues indefinitely. The form describes a one-hour default duration when no end time is provided.
+Choose the AO and default location, then its event type and optional tag. Set the start date. For an ongoing schedule, leave **Set an end date** unchecked or, if there’s no checkbox, leave **End Date** blank. The form describes a one-hour default duration when no end time is provided.
 
 When adding a series, select the weekdays, interval, and frequency. **Series Frequency** distinguishes Week from Month. **Which week of the month?** only applies to monthly schedules; **Last** means the last occurrence of that weekday, not necessarily a fixed fourth week. A blank series name defaults to the AO name plus event type.
 
-The Slack editor for an existing series does not offer the weekday, frequency, interval, week-of-month, start date, or end date fields. To change an existing workout’s weekday, use [Change a recurring workout’s day of the week](../edit-recurring-event/).
+If you see **Series duration**, you can [set or clear an end date in Slack](../edit-recurring-event/#set-or-clear-an-end-date-in-slack). Otherwise, [edit the end date in F3 Admin](../edit-recurring-event/#end-a-series-in-f3-admin). The Slack editor for an existing series does not offer weekday, frequency, interval, week-of-month or start date controls. To change an existing workout’s weekday, use [Change a recurring workout’s day of the week](../edit-recurring-event/).
 
 Review these independent options before saving:
 
