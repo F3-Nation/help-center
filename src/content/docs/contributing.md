@@ -252,10 +252,10 @@ Put the expected result below the group. If readers can undo the change, explain
 
 - **Group by app.** Label the group with the task and product. Use a pale blue-gray background with deep red numbers for F3 Admin and pale lavender with plum numbers for Slack. Keep the product name visible; color alone cannot identify the route.
 - **Keep the controls legible.** Pair text and image side by side when space allows. On narrow screens, stack each image directly below its step. Use consistent padding, rounded corners and a subtle drop shadow. Keep numbers, headings and captions out of the image so they can wrap and scale.
-- **Offer Desktop and Mobile for each visual route.** Start with the view that fits the screen and let readers switch independently within each group. Show the same task and result using each layout’s actual controls. A resized desktop capture is not a mobile view. If the steps are identical and text alone suffices, use one responsive checklist.
+- **Use Desktop and Mobile switch buttons for each visual route.** When both captures exist, put them in one switchable group—not consecutive Desktop and Mobile sections. Use the shared Starlight `Tabs` and `TabItem` components, with tabs labeled **Desktop** and **Mobile**, as in [Region Pages](../pax/region-pages-quick-guide/#get-started). Keep each group independent; switching device views must not change the app route or another group’s selection. Show the same task and result using each layout’s actual controls. A resized desktop capture is not a mobile view. If the steps are identical and text alone suffices, use one responsive checklist.
 - **Keep the full context available.** Pair detail crops with a descriptive link such as **View the full Edit Event form**. Prefer a zoomable dialog that closes with a visible button or Escape and returns focus to the link without losing the reader’s place. Keep a direct image link as a fallback.
 
-Use shared site controls where available. Otherwise, use clearly labeled Desktop and Mobile sections and ordinary full-image links, not article-specific scripts or styles. If a device view cannot be verified, show only the supported view and report the gap in review evidence. Follow the capture standards below for each view; a labeled illustration does not replace a required Slack capture.
+Use the shared tabs in an MDX article; do not add article-specific scripts or styles. Keep ordinary full-image links within each tab. Do not use separate stacked device sections as a substitute for the switch buttons. If a device view cannot be verified, show only the supported view and report the gap in review evidence. Follow the capture standards below for each view; a labeled illustration does not replace a required Slack capture.
 
 ### Web UI screenshots
 
@@ -308,7 +308,7 @@ Explain the reader-facing change, existing coverage you checked, supporting veri
 - [ ] Behavior and UI terminology verified, or limitations disclosed.
 - [ ] Source mapping added or updated under the tracking contract; review baseline reflects actual accuracy review, not scan progress.
 - [ ] Links, screenshots, examples, and citations safe for public reading.
-- [ ] Walkthroughs use the same example across steps. Desktop and Mobile views match their labels, or missing views are disclosed.
+- [ ] Walkthroughs use the same example across steps. Paired Desktop and Mobile captures use switch buttons within one group; both directions work in the standalone article and homepage reader. Views match their labels, or missing views are disclosed.
 - [ ] Web UI screenshots show the page or dialog context, not isolated controls.
 - [ ] Slack media follows the required Builder capture and annotated presentation standard above, including the F3 logo.
 - [ ] Build and link checks pass; changed pages inspected.
