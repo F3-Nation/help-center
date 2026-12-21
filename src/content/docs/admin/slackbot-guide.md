@@ -107,7 +107,7 @@ Set the reminder earlier than the posting times. The form labels times **CST**; 
 
 ## Change one date or the repeating schedule?
 
-A location is the physical venue, an AO is an organization, a series is the recurring workout definition, and an event instance is one date. Decide which you intend to change before saving. A one-day exception should not accidentally move every future workout.
+For a change on one date, edit the event instance. For a repeating change, edit the series. The [workout glossary](../../pax/workout-glossary/) shows how one AO can have three weekly series at the same location.
 
 [Choose the right management screen](../admin-quick-guide/)
 

@@ -1031,6 +1031,26 @@
       ],
       "accuracyReviewedAt": "2026-12-18",
       "limitations": "Compared host-region Slack calendar actions, backblast edit and follow-up checks, regional settings, and web position access. Not a complete access audit. No live role changes, submissions or deployment checks."
+    },
+    {
+      "article": "src/content/docs/pax/workout-glossary.md",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/_components/admin-nav-links.tsx",
+            "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
+            "apps/admin/src/app/workouts/workouts-table.tsx",
+            "apps/admin/src/app/event-instances/page.tsx",
+            "packages/db/drizzle/schema.ts",
+            "packages/api/src/router/event-instance.ts"
+          ],
+          "accuracyReviewedRevision": "ce0e283643d97c23c0318cc4bfabc5057c80e2c3"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Checked F3 Admin labels and schedule fields, organization and location records, and dated workouts with or without a series. Leadership terminology follows the organization guide. No live edits, permission tests, or deployment verification."
     }
   ]
 }
