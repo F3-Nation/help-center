@@ -1051,6 +1051,66 @@
       ],
       "accuracyReviewedAt": "2026-12-21",
       "limitations": "Checked F3 Admin labels and schedule fields, organization and location records, and dated workouts with or without a series. Leadership terminology follows the organization guide. No live edits, permission tests, or deployment verification."
+    },
+    {
+      "article": "src/content/docs/pax/password-vault.md",
+      "status": "provisional",
+      "sources": [],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+    },
+    {
+      "article": "src/content/docs/pax/password-vault-disclaimer.md",
+      "status": "provisional",
+      "sources": [],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+    },
+    {
+      "article": "src/content/docs/pax/password-vault-logins.md",
+      "status": "provisional",
+      "sources": [],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+    },
+    {
+      "article": "src/content/docs/pax/password-vault-two-step-login.md",
+      "status": "provisional",
+      "sources": [],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+    },
+    {
+      "article": "src/content/docs/admin/password-vault.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/admin/src/app/_components/modal/password-vault-field.tsx",
+            "apps/admin/src/app/_components/modal/org-editor-config.ts",
+            "apps/admin/src/app/_components/modal/admin-org-edit-modal.tsx",
+            "apps/admin/src/app/_components/modal/admin-manage-access-modal.tsx",
+            "apps/admin/src/app/_components/role-assignments-field.tsx",
+            "apps/admin/src/app/users/**",
+            "apps/admin/src/lib/roles.ts",
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/user.ts",
+            "packages/api/src/check-has-role-on-org.ts",
+            "packages/shared/src/app/permissions.ts"
+          ],
+          "accuracyReviewedRevision": "cf33a30e70c1a6a34aabbd7f8601a6ab6b20867d"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Checked F3 Admin forms and role checks. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+    },
+    {
+      "article": "src/content/docs/troubleshooting/password-vault.md",
+      "status": "provisional",
+      "sources": [],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
     }
   ]
 }

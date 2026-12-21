@@ -30,7 +30,8 @@ test('choosing a topic clears the query and shows that topic', async ({ page }) 
   await page.getByRole('button', { name: 'Handbooks', exact: true }).click();
   await expect(page.locator('#search')).toHaveValue('');
   await expect(page.locator('#heading')).toHaveText('Handbooks');
-  await expect(page.locator('#articles article:visible')).toHaveCount(2);
+  await expect(page.locator('#articles article:visible')).toHaveCount(3);
+  await expect(page.locator('[data-reader-link][href$="/pax/password-vault/"]')).toBeVisible();
 });
 
 test('phone search makes room for results and Done restores browsing', async ({ page }) => {
@@ -82,7 +83,8 @@ test('mobile topic dropdown replaces buttons and stays synchronized on desktop',
   await expect(page.locator('#topics')).not.toBeVisible();
   await page.locator('#topic-select').selectOption('Handbooks');
   await expect(page.locator('#heading')).toHaveText('Handbooks');
-  await expect(page.locator('#articles article:visible')).toHaveCount(2);
+  await expect(page.locator('#articles article:visible')).toHaveCount(3);
+  await expect(page.locator('[data-reader-link][href$="/pax/password-vault/"]')).toBeVisible();
   await page.setViewportSize({ width: 1200, height: 844 });
   await expect(page.getByRole('button', { name: 'Handbooks', exact: true })).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#topic-select')).not.toBeVisible();
