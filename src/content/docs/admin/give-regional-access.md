@@ -11,6 +11,8 @@ Use **Manage Access** in F3 Admin to give an existing F3 Nation user an applicat
 
 This is separate from making someone a Slack workspace admin or assigning a leadership position such as ITQ or Site Q.
 
+For shared logins, [assign a Password Vault role](../password-vault/#give-someone-access) on the region. **Admin** or **Editor** alone won’t give someone access to passwords.
+
 ## Before you start
 
 You must have Admin access for the organization whose roles you are changing, directly or through an organization above it. Editor access alone is not enough to grant roles. Choose the narrowest access needed: someone who only edits records may need **Editor**, not **Admin**.
@@ -40,3 +42,5 @@ Reopen **Manage Access** and confirm the role is listed against the correct regi
 If the region cannot be selected or saving is refused, ask an administrator for that region or an organization above it to check your authority. If the organizations fail to load, reload and try again rather than choosing a different region to get past the error.
 
 For reducing or ending access, see [Remove someone’s regional app access](../remove-regional-access/). For the distinction between tools, see the [handbook’s permissions section](../slackbot-guide/#permissions-who-administers-what).
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

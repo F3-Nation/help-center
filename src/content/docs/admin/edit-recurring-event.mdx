@@ -7,6 +7,8 @@ topic: "Calendars and Qs"
 apps: [admin, slackbot]
 ---
 
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
 Edit a recurring event when a change should apply to its repeating workout schedule, rather than one date. Check the AO and series before saving. For a weather cancellation on one date, use [Close or reopen an AO event](../close-workout/).
 
 > **You cannot change a recurring workout’s day of the week in the F3 Nation Slackbot.** Use [F3 Admin Events](https://admin.f3nation.com/workouts) to change the weekday. Slack can edit other series details, such as time and location.
@@ -41,26 +43,56 @@ If you created the weekly series by mistake and don’t need any of its dates, a
 
 Choose the last day you want to keep. An end date of **December 31** includes the December 31 gathering. The series no longer appears on the F3 Map after that date. If you see **Series duration** in Slack, you can [end the series there instead](#set-or-clear-an-end-date-in-slack).
 
+<Tabs>
+<TabItem label="Desktop">
+
 <section class="visual-walkthrough" aria-label="F3 Admin · End the weekly series">
 <p class="walkthrough-label">F3 Admin · End the weekly series</p>
 <ol>
 <li>
 <div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Open the weekly event</h3><p>In <a href="https://admin.f3nation.com/workouts">F3 Admin Events</a>, search for the event and select its row, not the three-dot menu.</p></div>
-<div><span class="annotated-screenshot"><img src="/media/series-list-desktop.png" alt="Thursday Study in the Events search results for The Landing." /><span class="screenshot-highlight" aria-hidden="true" style="left:3.5%;top:63%;width:12%;height:8%"></span></span><details><summary>Mobile view</summary><span class="annotated-screenshot"><img src="/media/series-list-mobile.png" alt="Thursday Study in the Events search results for The Landing." /><span class="screenshot-highlight" aria-hidden="true" style="left:8%;top:65%;width:34%;height:6%"></span></span></details><p class="walkthrough-image-link">View the matching event: <a href="/media/series-list-desktop.png">Desktop</a> · <a href="/media/series-list-mobile.png">Mobile</a></p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-list-desktop.png" alt="Thursday Study in the Events search results for The Landing." /><span class="screenshot-highlight" aria-hidden="true" style="left:3.5%;top:63%;width:12%;height:8%"></span></span><p class="walkthrough-image-link"><a href="/media/series-list-desktop.png">View the matching event</a></p></div>
 </li>
 <li>
 <div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Set the last weekly date</h3><p>In <strong>Edit Event</strong>, check <strong>Set an end date</strong>. Choose December 31, 2026, then select <strong>Save Changes</strong>.</p></div>
-<div><span class="annotated-screenshot"><picture><source media="(max-width: 650px)" srcset="/media/series-edit-mobile.png" /><img src="/media/series-edit-desktop.png" alt="Edit Event for Thursday Study with Set an end date checked and December 31, 2026 selected." /></picture><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:46.3%;width:41%;height:6.2%"></span></span><p class="walkthrough-image-link">View the full Edit Event form: <a href="/media/series-edit-desktop.png">Desktop</a> · <a href="/media/series-edit-mobile.png">Mobile</a></p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-edit-desktop.png" alt="Edit Event for Thursday Study with Set an end date checked and December 31, 2026 selected." /><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:46.3%;width:41%;height:6.2%"></span></span><p class="walkthrough-image-link"><a href="/media/series-edit-desktop.png">View the full Edit Event form</a></p></div>
 </li>
 <li>
 <div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">03</span><h3>Confirm the date</h3><p>Check the date in <strong>End recurring workout?</strong> Select <strong>Confirm end date</strong> to save, or <strong>Keep editing</strong> to return without saving.</p></div>
 <div>
-<span class="annotated-screenshot"><picture><source media="(max-width: 650px)" srcset="/media/series-confirm-mobile.png" /><img src="/media/series-confirm-desktop.png" alt="End recurring workout? says the workout leaves the national map after December 31, 2026." /></picture></span>
-<p class="walkthrough-image-link">View the confirmation: <a href="/media/series-confirm-desktop.png">Desktop</a> · <a href="/media/series-confirm-mobile.png">Mobile</a></p>
+<span class="annotated-screenshot"><img src="/media/series-confirm-desktop.png" alt="End recurring workout? says the workout leaves the national map after December 31, 2026." /></span>
+<p class="walkthrough-image-link"><a href="/media/series-confirm-desktop.png">View the confirmation</a></p>
 </div>
 </li>
 </ol>
 </section>
+
+</TabItem>
+<TabItem label="Mobile">
+
+<section class="visual-walkthrough" aria-label="F3 Admin · End the weekly series">
+<p class="walkthrough-label">F3 Admin · End the weekly series</p>
+<ol>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Open the weekly event</h3><p>In <a href="https://admin.f3nation.com/workouts">F3 Admin Events</a>, search for the event and select its row, not the three-dot menu.</p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-list-mobile.png" alt="Thursday Study in the Events search results for The Landing." /><span class="screenshot-highlight" aria-hidden="true" style="left:8%;top:65%;width:34%;height:6%"></span></span><p class="walkthrough-image-link"><a href="/media/series-list-mobile.png">View the matching event</a></p></div>
+</li>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Set the last weekly date</h3><p>In <strong>Edit Event</strong>, check <strong>Set an end date</strong>. Choose December 31, 2026, then select <strong>Save Changes</strong>.</p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-edit-mobile.png" alt="Edit Event for Thursday Study with Set an end date checked and December 31, 2026 selected." /><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:46.3%;width:41%;height:6.2%"></span></span><p class="walkthrough-image-link"><a href="/media/series-edit-mobile.png">View the full Edit Event form</a></p></div>
+</li>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">03</span><h3>Confirm the date</h3><p>Check the date in <strong>End recurring workout?</strong> Select <strong>Confirm end date</strong> to save, or <strong>Keep editing</strong> to return without saving.</p></div>
+<div>
+<span class="annotated-screenshot"><img src="/media/series-confirm-mobile.png" alt="End recurring workout? says the workout leaves the national map after December 31, 2026." /></span>
+<p class="walkthrough-image-link"><a href="/media/series-confirm-mobile.png">View the confirmation</a></p>
+</div>
+</li>
+</ol>
+</section>
+
+</TabItem>
+</Tabs>
 
 If you see **End Date** without a checkbox, enter the date directly and save. Reopen the series to verify the saved date before adding a replacement.
 
@@ -178,10 +210,24 @@ Coordinate with your Regional ITQ or Regional Admin if upcoming dates have HCs o
 4. Click the workout’s **row** to open **Edit Event**. Do **not** use the three-dot menu: that menu is for **Deactivate**, not editing the weekday.
 5. Select the new **Day of Week**.
 
+<Tabs>
+<TabItem label="Desktop">
+
 <a class="annotated-screenshot web-form" href="/media/series-edit-desktop.png">
-<picture><source media="(max-width: 650px)" srcset="/media/series-edit-mobile.png" /><img src="/media/series-edit-desktop.png" alt="Edit Event for Thursday Study with Day of Week set to Thursday." /></picture>
+<img src="/media/series-edit-desktop.png" alt="Edit Event for Thursday Study with Day of Week set to Thursday." />
 <span class="screenshot-highlight" aria-hidden="true" style="left:6%;top:30.8%;width:42%;height:5.7%"></span>
 </a>
+
+</TabItem>
+<TabItem label="Mobile">
+
+<a class="annotated-screenshot web-form" href="/media/series-edit-mobile.png">
+<img src="/media/series-edit-mobile.png" alt="Edit Event for Thursday Study with Day of Week set to Thursday." />
+<span class="screenshot-highlight" aria-hidden="true" style="left:6%;top:30.8%;width:42%;height:5.7%"></span>
+</a>
+
+</TabItem>
+</Tabs>
 
 *Choose the new weekday under Day of Week. Leave the times and dates unchanged unless you intend to change them too.*
 

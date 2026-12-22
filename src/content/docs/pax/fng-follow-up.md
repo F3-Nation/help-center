@@ -5,6 +5,7 @@ audience: "PAX"
 reviewStatus: "Source-reviewed draft; live flow not tested"
 topic: "Getting started"
 apps: [slackbot]
+taskQueries: ["/fng", "battle buddy"]
 ---
 
 Use the F3 Nation Slackbot’s `/fng` command in your region’s Slack workspace to register a newcomer (FNG) and invite him to Slack. **Creating a profile and sending the invitation can have different results.** Check both before trying again.

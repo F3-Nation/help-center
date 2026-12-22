@@ -5,6 +5,7 @@ audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
 topic: "Getting started"
 apps: [slackbot]
+taskQueries: ["Slack commands"]
 ---
 
 Use these commands with the F3 Nation Slackbot in your region’s Slack workspace.

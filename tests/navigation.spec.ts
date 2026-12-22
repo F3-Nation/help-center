@@ -316,3 +316,45 @@ test('broad searches lead to the handbook without overriding specific tasks or f
   await expect(first).toHaveAttribute('href', '/admin/password-vault/');
   await expect(page.locator('[data-reader-link][href="/pax/password-vault/"]')).toBeHidden();
 });
+
+test('Slack searches distinguish handbooks from specific tasks', async ({ page }) => {
+  const search = page.locator('#search');
+  const first = page.locator('#articles article:visible h3 a').first();
+  for (const [query, href] of [
+    ['Slack', '/pax/slackbot-guide/'],
+    ['Slackbot', '/pax/slackbot-guide/'],
+    ['Slackbot settings', '/admin/slackbot-guide/'],
+    ['admin slackbot', '/admin/slackbot-guide/'],
+    ['Slack commands', '/pax/open-tools/'],
+    ['/fng', '/pax/fng-follow-up/'],
+    ['battle buddy', '/pax/fng-follow-up/'],
+    ['FNG welcome email', '/admin/fng-welcome-email/'],
+  ]) {
+    await search.fill(query);
+    await expect(first).toHaveAttribute('href', href);
+  }
+  await search.fill('Slackbot');
+  await page.locator('#audience').selectOption('admin');
+  await expect(first).toHaveAttribute('href', '/admin/slackbot-guide/');
+});
+
+for (const action of ['create', 'edit']) {
+  test(`switch recurring event screenshots: ${action}`, async ({ page }) => {
+    const path = `/admin/${action}-recurring-event/`;
+    await page.locator(`#articles a[href="${path}"]`).click();
+    for (const selector of ['.reader-article:visible', '.sl-markdown-content']) {
+      if (selector === '.sl-markdown-content') await page.goto(path);
+      const article = page.locator(selector);
+      for (const device of ['Mobile', 'Desktop']) {
+        const tabs = article.getByRole('tab', { name: device, exact: true });
+        await expect(tabs).toHaveCount(action === 'create' ? 1 : 2);
+        for (const tab of await tabs.all()) await tab.click();
+        const images = article.locator('[role="tabpanel"]:visible img');
+        await expect(images).toHaveCount(action === 'create' ? 2 : 4);
+        for (const image of await images.all()) {
+          await expect(image).toHaveAttribute('src', new RegExp(device.toLowerCase() + '\\.png$'));
+        }
+      }
+    }
+  });
+}

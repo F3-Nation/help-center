@@ -44,6 +44,10 @@ When selecting a location for one **Event instance**, use its displayed address 
 
 *Use the address to distinguish locations with the same name.*
 
+## Manage shared passwords
+
+Use **Regions** to [turn on the Password Vault](../password-vault/#turn-on-the-vault) and **Manage Access** to [assign vault roles](../password-vault/#give-someone-access). Turning on the vault doesn’t give you access to its passwords.
+
 ## Annual review
 
 Use [the annual-review guide](../annual-review/) to find records due for review and record **Last Annual Review** dates on locations and events. The public due list does not require sign-in; editing records still requires the appropriate organization scope.
@@ -63,3 +67,5 @@ Application access is separate from leadership titles. Use **Manage Access** to 
 ## Helpful links
 
 - [F3 Admin](https://admin.f3nation.com/)
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

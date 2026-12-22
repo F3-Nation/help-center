@@ -17,7 +17,7 @@ Use filters to find workouts, save your usual view, or explore events in other r
 4. If workouts seem to disappear later, check your saved filters first. Use **Reset to default** when available to clear the saved view.
 
 <div class="annotated-screenshot">
-<img src="/media/calendar-filters.png" alt="Calendar filter controls and Save view button in an illustrative Block Kit preview with synthetic example data." />
+<img src="/media/calendar-filters.png" alt="Illustration of the calendar filters and Save view button." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:15.21%;width:44.69%;height:3.57%"></span>
 </div>
 
@@ -48,7 +48,7 @@ Use filters to find workouts, save your usual view, or explore events in other r
 To lead a workout you find, follow [Take the Q in a nearby region](../take-q/#take-the-q-in-a-nearby-region).
 
 <div class="annotated-screenshot">
-<img src="/media/calendar-options.png" alt="Special events only option in an illustrative Block Kit preview with synthetic example data." />
+<img src="/media/calendar-options.png" alt="Illustration of the Special events only option." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:24.56%;width:92.08%;height:4.60%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:34.94%;width:92.08%;height:4.60%"></span><span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:84.79%;width:25%;height:2.38%"></span>
 </div>
 
