@@ -7,8 +7,6 @@ topic: "Regional administration"
 apps: [admin]
 ---
 
-[← Back to the Password Vault handbook](../../pax/password-vault/)
-
 In [F3 Admin](https://admin.f3nation.com/), turning on the vault creates a shared collection for the region. **It doesn’t give you access to the passwords.** You need a vault role on that region, even if you’re a Regional Admin.
 
 ## Turn on the vault
@@ -86,3 +84,5 @@ In **Regions**, open the region, clear **Password vault**, select **Turn off**, 
 ## Still need help?
 
 [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
+
+[← Back to the Password Vault handbook](../../pax/password-vault/)
