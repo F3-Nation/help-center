@@ -97,6 +97,8 @@ rg '^topic:' src/content/docs
 
 Use `Handbooks` for the broad handbooks, not every short how-to. Propose a new topic to a maintainer only when existing topics do not fit a meaningful group of content. Topic metadata feeds the homepage filters; spelling variations can create unintended categories.
 
+For a handbook, optionally list broad homepage searches in the article metadata, for example `handbookQueries: [password, "password vault"]`. The handbook moves to the top only if it matches the search and active filters. The whole query must match after normal search processing, so “passwords” works like “password” but “forgot master password” keeps its usual ranking. Check both broad and specific searches in the preview.
+
 ## App labels
 
 Audience describes **who** an article is for; topic describes **what** it covers; `apps` describes **which products** its guidance applies to. App labels appear directly below the title separator in an opened article, in the homepage reader and on standalone articles. Editor/admin requirements follow the app labels in the same wrapping row; use audience metadata instead of adding a separate leading permission pill. Keep app and permission pills off the main article cards. App pills use distinct colors, with Region Pages retaining its purple label color; permission pills use black with white text. Always retain the text labels so meaning does not depend on color. The App filter combines with the role filter and search; only apps assigned to browsable articles appear as choices.
