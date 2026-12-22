@@ -106,6 +106,8 @@
           "repository": "F3-Nation/help-center",
           "paths": [
             "src/content/docs/contributing.md",
+            "src/content.config.ts",
+            "src/pages/index.astro",
             "AGENTS.md",
             "README.md",
             "src/components/Notices.astro",

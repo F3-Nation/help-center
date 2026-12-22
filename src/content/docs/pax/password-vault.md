@@ -4,6 +4,7 @@ description: "Accept an invitation, confirm access and find the shared logins fo
 audience: "PAX"
 reviewStatus: "Password Vault guidance reviewed; authenticated procedures not tested"
 topic: "Handbooks"
+handbookQueries: [password, "password vault"]
 apps: []
 ---
 

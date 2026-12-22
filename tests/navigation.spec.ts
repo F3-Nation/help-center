@@ -299,3 +299,20 @@ test('annual review preview is direct-link only and keeps the public guide', asy
   await page.goto('/admin/annual-review/');
   await expect(page.locator('h1')).toHaveText('Review your region’s workout listings each year');
 });
+
+test('broad searches lead to the handbook without overriding specific tasks or filters', async ({ page }) => {
+  const search = page.locator('#search');
+  const first = page.locator('#articles article:visible h3 a').first();
+  for (const query of ['password', 'Passwords', '  PASSWORD   vault! ']) {
+    await search.fill(query);
+    await expect(first).toHaveAttribute('href', '/pax/password-vault/');
+  }
+  await search.fill('forgot master password');
+  await expect(first).toHaveAttribute('href', '/troubleshooting/password-vault/');
+  await search.fill('two-step login');
+  await expect(first).toHaveAttribute('href', '/pax/password-vault-two-step-login/');
+  await search.fill('password');
+  await page.locator('#audience').selectOption('admin');
+  await expect(first).toHaveAttribute('href', '/admin/password-vault/');
+  await expect(page.locator('[data-reader-link][href="/pax/password-vault/"]')).toBeHidden();
+});
