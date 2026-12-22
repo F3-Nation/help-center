@@ -7,6 +7,8 @@ topic: "Getting started"
 apps: []
 ---
 
+[← Back to the Password Vault handbook](../password-vault/)
+
 By accepting an invitation, you acknowledge that you’ve read this disclaimer. This is a guide to your responsibilities, not a legal agreement. **Only store shared F3 accounts.** Never save personal email, banking or household passwords here.
 
 F3 Nation IT provides and maintains the vault at no cost to regions. It runs on Vaultwarden and works with Bitwarden clients. Access is by invitation only. There’s no public sign-up. Personal storage is off. Shared logins belong to the region and stay in its collection when someone leaves.

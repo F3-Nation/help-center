@@ -7,6 +7,8 @@ topic: "Getting started"
 apps: []
 ---
 
+[← Back to the Password Vault handbook](../password-vault/)
+
 Two-step login asks for more than your master password. F3 Nation requires it for people who administer the vault organization or manage its members or collections. They receive daily reminders until it’s on. It’s recommended for everyone else, including regional **Password Managers**. That F3 Admin role lets you edit passwords, not manage the vault organization.
 
 ## Add a second step
@@ -23,8 +25,6 @@ Email codes aren’t available for two-step login on this vault.
 ## Lost your phone or security key?
 
 Use the recovery code during sign-in. This turns off two-step login, so set it up again with your replacement device and save the new recovery code. If you’ve lost both the device and code, [contact Nation IT](../../troubleshooting/password-vault/#when-to-contact-nation-it).
-
-[Return to the Password Vault handbook](../password-vault/).
 
 ## Still need help?
 

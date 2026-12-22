@@ -7,6 +7,8 @@ topic: "Troubleshooting"
 apps: []
 ---
 
+[← Back to the Password Vault handbook](../../pax/password-vault/)
+
 **Signed in but the vault looks empty?** The account creation email isn’t confirmation that you can see your region’s logins. Look for the separate [membership confirmation](../../pax/password-vault/#join-your-first-region).
 
 ## Missing invitation or region
