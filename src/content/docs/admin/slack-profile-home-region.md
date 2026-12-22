@@ -30,7 +30,7 @@ If that email already matches an existing F3 Nation profile, the bot links the S
 
 `/fng` is an explicit onboarding action. When it creates a new profile, it sets the home region to the region connected to the submitting workspace. If the email already belongs to a profile, it leaves that profile unchanged.
 
-`/fng` can also email the regional Slack invitation and record onboarding contacts for follow-up. Automatic member synchronization is not the `/fng` welcome-email step and does not register the person for a workout. For the command's procedure, see [welcome an FNG](../../pax/slackbot-guide/#welcome-an-fng-with-fng).
+`/fng` can also email the regional Slack invitation and record onboarding contacts for follow-up. Automatic member synchronization is not the `/fng` welcome-email step and does not register the person for a workout. For the command's procedure, see [welcome an FNG](../../pax/fng-follow-up/).
 
 Record actual workout attendance in the correct [backblast](../../pax/backblast/) separately. Do not create attendance or run `/fng` merely to force a profile or home-region update.
 

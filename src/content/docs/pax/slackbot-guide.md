@@ -19,19 +19,11 @@ The F3 Nation Slackbot brings workout planning and attendance into your region�
 4. Choose **HC** to say you plan to attend, or **Take Q** when you intend to lead an open slot. An HC is not a completed attendance record.
 5. If you are the Q, write the preblast before the workout and complete the backblast afterward. Check the date, AO, and PAX before submitting.
 
-Forgot the commands? Mention **@F3 Nation** to get its quick-access buttons. The menu includes Open Calendar, Create Preblast, Help Menu, and Settings; linked users can also see My Stats.
+<span id="pick-the-right-door"></span>
 
-## Pick the right door
+## Open Slack tools
 
-| I want to… | Start here | What it does |
-| --- | --- | --- |
-| Find a workout or take the Q | `/f3-calendar` | Opens the workout calendar |
-| Tell PAX what’s coming | `/preblast` | Starts preblast creation |
-| Record a completed workout | `/backblast` | Starts a backblast |
-| Manage my profile or find settings | `/f3-nation-settings` | Opens settings appropriate to your access |
-| Find the quick-access menu | Mention @F3 Nation | Shows buttons in a response visible to you |
-
-A private response from the bot is not a channel announcement. Sending a slash command and publishing a preblast are different actions.
+Use the [Slack command list and quick-access buttons](../open-tools/) to open the calendar, settings, a preblast or a backblast. Opening a form does not publish a channel announcement.
 
 ## Find your workout
 
@@ -132,32 +124,20 @@ Visiting PAX can HC from another region’s calendar. Taking an open Q remotely 
 | Find a missing action | Check the event menu and correct date | Open More; a small display may put actions in a menu |
 | Return after changing a record | Close and reopen the relevant view | Close and reopen the relevant view; returning to an old message is not a refresh |
 
-If the bot stays on its loading screen, the source form suggests trying again after roughly **10 seconds** without an updated view. That is guidance for a stalled modal—not a statistics or calendar-image refresh time. Before retrying a submission, check whether the record was already saved to avoid duplicates.
+If the bot stays on its loading screen, try again after roughly **10 seconds** without an updated view. That is guidance for a stalled modal—not a statistics or calendar-image refresh time. Before retrying a submission, check whether the record was already saved to avoid duplicates.
 
 
 ## Welcome an FNG with `/fng`
 
-1. Confirm the person is new, rather than a visiting or returning PAX with an existing F3 Nation profile.
-2. Send `/fng` in your regional workspace.
-3. Enter the required **First name**, **Last name**, and **Email**. Double-check the email with him: it is used for the Slack invitation.
-4. Add an **F3 name** if he has been named; leave it blank otherwise. Add optional cell phone information and choose **Who brought him to F3?** if known.
-5. Read the form’s invitation status and select **Create**. Check the outcome before trying again.
+[Register an FNG and invite him to Slack](../fng-follow-up/). Record his attendance separately in the [backblast](../backblast/).
 
 ### Profile and Slack invitation
 
-For a new email address, the bot creates an F3 Nation profile with this region as his home region. It records you as his **battle buddy**—the person helping him get connected—and separately records whoever you selected as bringing him. If the email already belongs to an F3 Nation profile, the bot leaves that profile unchanged but can still send the regional Slack invitation.
-
-The invitation asks him to join Slack using the same email so his account can link to his F3 Nation profile. Without a usable regional invite link, a profile can still be created but no welcome email is sent. Ask a Regional Admin to check **Downrange** settings; creating the FNG again is not the remedy. If email delivery fails, the bot attempts to DM you the invite link to forward. Check the result before retrying.
+A profile can be created even if the email fails. [Check both results before retrying](../fng-follow-up/#check-the-profile-and-invitation).
 
 ### Follow-up until he joins Slack
 
-For a new profile with a recorded battle buddy, the bot sends follow-up Slack DMs to the battle buddy and whoever brought him while he has not joined the regional workspace. If those are the same person, he receives one DM, not two. These messages encourage a personal text or call and include the FNG's contact details and regional invitation link when available. They are not repeated emails to the FNG.
-
-By default, reminders are due after **3, 6 and 9 days**. Regional Admins can change the interval or turn reminders off; see [FNG follow-up settings](../../admin/slackbot-guide/#welcome-messages-and-fng-follow-up). Delivery depends on the scheduled job and successful Slack delivery, not an exact-time guarantee.
-
-When he joins, the Slack welcome process handles his welcome and the bot notifies his recorded contacts. Join reminders stop once his F3 Nation profile is linked to a Slack account in that workspace. Joining under a different, unlinked identity can prevent that recognition; ask support to check the linkage privately rather than creating another profile.
-
-Registering the FNG and recording his workout attendance are separate tasks. Include him in the correct backblast as well. Follow-ups track joining Slack, not returning for another workout. Do not paste his email or phone number into a public workout narrative.
+A reminder is about joining Slack, not returning for a workout. [Check why you received a reminder and when reminders stop](../fng-follow-up/#why-am-i-getting-battle-buddy-reminders).
 
 ## Strava: connection versus activity
 
@@ -170,7 +150,7 @@ When editing an activity through the supported form, **Activity Title** allows u
 
 ## Calendar controls, one by one
 
-The source-generated member preview exposes these controls when filters are expanded:
+Expand the filters to see the calendar controls:
 
 | Control | What it is for |
 | --- | --- |
@@ -178,7 +158,7 @@ The source-generated member preview exposes these controls when filters are expa
 | Show filters / Hide filters | Expands or collapses the filter controls |
 | Save view | Saves your preferred view for later calendar visits |
 | Nearby regions | Adds nearby regions from the offered list |
-| Other regions | Searches for additional regions; the inspected selector starts searching after two characters |
+| Other regions | Searches for additional regions; enter at least two characters to search |
 | Filter AOs | Narrows the list to selected AOs |
 | Filter Event Types | Narrows the list to types such as Bootcamp, Run, or Ruck |
 | Start Search Date | Chooses the starting date for the search |
@@ -188,14 +168,12 @@ The source-generated member preview exposes these controls when filters are expa
 
 Check the **Showing** summary after choosing filters. Multiple restrictions can combine to hide an otherwise valid workout. Expand the filters before assuming a record was deleted.
 
-An event row shows its time, workout/AO identity, Q, HC count, and status markers. In the source preview the legend distinguishes **you’re Q**, **you’re going**, **preblast**, and **special event**. These indicate different states, not four kinds of attendance credit.
+An event row shows its time, workout/AO identity, Q, HC count, and status markers. The legend distinguishes **you’re Q**, **you’re going**, **preblast**, and **special event**. These indicate different states, not four kinds of attendance credit.
 
 The event menu changes with the row: an open Q can offer **Take Q**, a noncommitted member can see **HC**, and a committed member can see **Un-HC**. **View Preblast** opens the workout’s preblast path. Only use actions on the date you actually intend to change.
 
 
-## Source notes
-
-Quick-access buttons and visibility: `apps/slackbot/features/help.py`. Commands and introductory usage: `apps/slackbot/utilities/default_help.json`. Profile fields: `apps/slackbot/features/user.py`. Inspected source revision: `b6564da4`; production deployment and job execution times were not verified.
+<span id="source-notes"></span>
 
 ## Update timing reference
 

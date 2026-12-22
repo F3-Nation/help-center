@@ -1,6 +1,6 @@
 ---
-title: "Open the F3 Nation tools in Slack"
-description: "Find calendars, settings, and workout posts in your region’s Slack workspace."
+title: "Slack commands for F3 Nation tools"
+description: "Open the calendar, change settings, write a preblast or backblast, or register an FNG."
 audience: "PAX"
 reviewStatus: "Draft guidance; live flow not tested"
 topic: "Getting started"
@@ -20,8 +20,11 @@ Use these commands with the F3 Nation Slackbot in your region’s Slack workspac
 | Open settings | `/f3-nation-settings` |
 | Write a preblast | `/preblast` |
 | Write a backblast | `/backblast` |
+| [Register a newcomer](../fng-follow-up/) | `/fng` |
 
-Regional settings require the appropriate app access.
+Forgot a command? Mention **@F3 Nation** in a channel. Only you see the reply with **Open Calendar**, **Create Preblast**, **Help Menu** and **Settings**. If your Slack account is linked to your F3 Nation profile, you can also see **My Stats**.
+
+If nothing opens, [check how you sent the command](../../troubleshooting/command-not-opening/). Regional settings require the appropriate app access.
 
 <div class="annotated-screenshot">
 <img src="/media/settings-doors.png" alt="Form excerpt illustration: The settings menu separates personal details from regional administration." />

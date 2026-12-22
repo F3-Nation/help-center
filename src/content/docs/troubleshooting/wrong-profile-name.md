@@ -11,13 +11,7 @@ Your Slack display name and F3 Nation profile are separate. To correct the name 
 
 ## Update your own profile
 
-1. Sign in to [F3 Me](https://me.f3nation.com/) with the email you already use for F3.
-2. Under **Personal Information**, update **F3 Name** or **Home Region**.
-3. Select **Save Changes** and check for confirmation.
-
-Keep your region in **Home Region**, not in your F3 name. Changing your Slack display name alone does not update these fields.
-
-For the web and Slack paths, see [Update your profile details](../../pax/f3-me-quick-guide/).
+[Update your profile in F3 Me or Slack](../../pax/f3-me-quick-guide/). In F3 Me, check **F3 Name** and **Home Region** under **Personal Information**. Keep the region out of your name. After saving, reopen the profile and check both values.
 
 ## Need someone to help?
 

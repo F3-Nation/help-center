@@ -14,10 +14,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <Tabs>
 <TabItem label="On the web">
 
-1. Sign in to [F3 Me](https://me.f3nation.com/) and find **Emergency Contact**.
-2. Update **Contact Name**, **Contact Phone**, and **Notes**.
-3. Review **Cross-Region Info Sharing**. When enabled, users can search for your emergency information from other Slack workspaces.
-4. Select **Save Changes** and check for confirmation.
+Sign in to [F3 Me](https://me.f3nation.com/) and find **Emergency Contact**.
 
 <Tabs>
 <TabItem label="Desktop">
@@ -29,7 +26,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">01</span>
 <h3>Review emergency details and sharing</h3>
-<p>Update the contact fields and review <strong>Cross-Region Info Sharing</strong>.</p>
+<p>Update <strong>Contact Name</strong>, <strong>Contact Phone</strong> and <strong>Notes</strong>. Turn on <strong>Cross-Region Info Sharing</strong> only if you want users in other Slack workspaces to be able to search for your emergency information.</p>
 </div>
 <a href="/media/f3-me-emergency-desktop.png">
 <img src="/media/f3-me-emergency-desktop.png" alt="F3 Me review emergency details and sharing." />
@@ -40,7 +37,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">02</span>
 <h3>Save your changes</h3>
-<p>Select <strong>Save Changes</strong> at the top of the page.</p>
+<p>For edited fields, select <strong>Save Changes</strong> at the top of the page.</p>
 </div>
 <a href="/media/f3-me-save-desktop.png">
 <img src="/media/f3-me-save-desktop.png" alt="F3 Me profile form with Save Changes in the top navigation and an edited About Me field." />
@@ -59,7 +56,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">01</span>
 <h3>Review emergency details and sharing</h3>
-<p>Update the contact fields and review <strong>Cross-Region Info Sharing</strong>.</p>
+<p>Update <strong>Contact Name</strong>, <strong>Contact Phone</strong> and <strong>Notes</strong>. Turn on <strong>Cross-Region Info Sharing</strong> only if you want users in other Slack workspaces to be able to search for your emergency information.</p>
 </div>
 <a href="/media/f3-me-emergency-mobile.png">
 <img src="/media/f3-me-emergency-mobile.png" alt="F3 Me review emergency details and sharing." />
@@ -70,7 +67,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">02</span>
 <h3>Save your changes</h3>
-<p>Select <strong>Save Changes</strong> at the top of the page.</p>
+<p>For edited fields, select <strong>Save Changes</strong> at the top of the page.</p>
 </div>
 <a href="/media/f3-me-save-mobile.png">
 <img src="/media/f3-me-save-mobile.png" alt="F3 Me profile form with Save Changes in the top navigation and an edited About Me field." />
@@ -82,13 +79,12 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 </TabItem>
 </Tabs>
 
+After saving the form, look for **Profile saved**. If saving fails, keep the page open and correct the error.
+
 </TabItem>
 <TabItem label="In Slack">
 
-1. In a channel in your region’s Slack workspace, type `/f3-nation-settings` and press **Send**.
-2. Select **User Settings** and find **Emergency Contact Information**.
-3. Update the contact details and review **Enable Downrange Access?** before submitting.
-
+In your region’s Slack workspace, send `/f3-nation-settings` and select **User Settings**. Find **Emergency Contact Information**.
 
 <section class="visual-walkthrough slack" aria-label="Slack · Desktop">
 <p class="walkthrough-label">Slack · Desktop</p>
@@ -97,12 +93,12 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">01</span>
 <h3>Review contact details and sharing</h3>
-<p>Check the contact details and <strong>Enable Downrange Access?</strong>, then submit the form.</p>
+<p>Update your contact details. Under <strong>Enable Downrange Access?</strong>, choose whether users in other Slack workspaces can search for your emergency information. Then select <strong>Submit</strong>.</p>
 </div>
 <a href="/media/user-settings-complete-desktop.png">
 <div class="annotated-screenshot">
 <img src="/media/user-settings-complete-desktop.png" alt="Complete Slack User Settings form with profile fields, emergency details, sharing choice, and Submit." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:49%;width:92%;height:10%">
+<span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:48.5%;width:92%;height:28%">
 </span>
 </div>
 <span class="walkthrough-image-link">View User Settings fields</span>
@@ -122,5 +118,6 @@ Emergency information is sensitive. Review sharing settings deliberately and nev
 ## Helpful links
 
 - [F3 Me profile](https://me.f3nation.com/)
+- [Update your profile or photo](../f3-me-quick-guide/)
 
 Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).

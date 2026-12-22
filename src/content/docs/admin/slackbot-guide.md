@@ -20,7 +20,7 @@ Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). A **R
 
 [Installation and regional connection](../install-connect/)
 
-Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a name change or [Split/Starfish a Region](../split-region/) if some AOs are moving.
+Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a name change or [Split a region (starfish)](../split-region/) if some AOs are moving.
 
 ## Settings menu: where each option belongs
 
@@ -163,13 +163,9 @@ The `/fng` invitation email has fixed app-defined wording, not a regional templa
 
 Welcome DMs and welcome channel posts have separate enable/disable controls. The DM has a configurable rich-text template; channel posts have their own channel selector. Use the welcome message to explain local channels, who can help, and how to find the calendar.
 
-For new profiles added with `/fng`, the submitter is recorded as the battle buddy; **Who brought him to F3?** records a separate contact when supplied. The battle-buddy reminder offers **Every 2 days**, **Every 3 days**, **Weekly**, or **Off**. The default interval is three days, with reminders due on days **3, 6 and 9** after profile creation. The reminder routine checks at **5 p.m. US Central**, including daylight-saving changes; scheduled execution and delivery can fail or be delayed.
+For battle-buddy reminders, choose **Every 2 days**, **Every 3 days** (default), **Weekly**, or **Off**. The scheduled check runs at 5 p.m. Central time. Failed deliveries can be retried for a limited time, so the schedule doesn’t guarantee delivery.
 
-Each contact can receive up to **three Slack DMs** while the FNG has not joined the regional workspace. A person recorded in both roles receives only one DM per reminder. The messages ask the contacts to text or call the FNG and include contact details and a usable invitation link when available. Failed deliveries can be retried during a limited catch-up window; do not promise exact delivery dates.
-
-When the FNG joins, the bot notifies his recorded contacts and stops reminders once his F3 Nation profile has a linked Slack account in that workspace. The welcome channel post and welcome DM use their separate controls above. These follow-ups are not recurring emails to the FNG, attendance tracking, or workout preblast/backblast reminders. Existing profiles are not enrolled by resubmitting `/fng` because that command leaves them unchanged.
-
-See [how to register an FNG and handle invitation problems](../../pax/slackbot-guide/#welcome-an-fng-with-fng).
+See [Register an FNG in Slack](../../pax/fng-follow-up/) for invitation problems and [who gets reminders and when they stop](../../pax/fng-follow-up/#why-am-i-getting-battle-buddy-reminders).
 
 ## Custom fields: collect consistent regional details
 
@@ -268,13 +264,9 @@ For regional app roles, see [Give someone Regional Admin or Editor access](../gi
 
 ### Recurring schedule editor
 
-To add a repeating workout, follow [Create a recurring AO event](../create-recurring-event/).
-
-Choose the AO and default location, then its event type and optional tag. Set the start date. For an ongoing schedule, leave **Set an end date** unchecked or, if there’s no checkbox, leave **End Date** blank. The form describes a one-hour default duration when no end time is provided.
-
-When adding a series, select the weekdays, interval, and frequency. **Series Frequency** distinguishes Week from Month. **Which week of the month?** only applies to monthly schedules; **Last** means the last occurrence of that weekday, not necessarily a fixed fourth week. A blank series name defaults to the AO name plus event type.
-
-If you see **Series duration**, you can [set or clear an end date in Slack](../edit-recurring-event/#set-or-clear-an-end-date-in-slack). Otherwise, [edit the end date in F3 Admin](../edit-recurring-event/#end-a-series-in-f3-admin). The Slack editor for an existing series does not offer weekday, frequency, interval, week-of-month or start date controls. To change an existing workout’s weekday, use [Change a recurring workout’s day of the week](../edit-recurring-event/).
+- **New schedule:** [Create a recurring AO event](../create-recurring-event/) covers weekdays, intervals, monthly patterns and end dates.
+- **Slack end time:** the form describes a one-hour workout if you leave the end time blank.
+- **Existing schedule:** [Edit a recurring AO event](../edit-recurring-event/) explains which changes need a replacement series. If **Series duration** is available, [set or clear the end date in Slack](../edit-recurring-event/#set-or-clear-an-end-date-in-slack). Otherwise, [use F3 Admin](../edit-recurring-event/#end-a-series-in-f3-admin).
 
 Review these independent options before saving:
 
@@ -298,11 +290,11 @@ These are separate controls, not two names for the same setting.
 | **Make event private** | The event editor describes this as hiding the event from Maps and Region Pages. In Slack Calendar Home, private events from other regions are excluded; home-region events are not excluded by that privacy check. | Private does not mean hidden everywhere in Slack. |
 | **Event Tag: Off-The-Books** | Excludes the event from generated Slack calendar images. | The tag does not itself exclude the event from the interactive Slack calendar list. Other scope, date, and view filters still apply. |
 
-The inspected image-generation query filters Off-The-Books tags, not the Private setting. Making an event private is therefore not a substitute for tagging it Off-The-Books, and choosing Off-The-Books is not a substitute for privacy settings. Choose each control for its intended purpose, not simply to make an event appear or disappear.
+Slack calendar images exclude **Off-The-Books** events, not events marked only as private. Making an event private is therefore not a substitute for tagging it Off-The-Books, and choosing Off-The-Books is not a substitute for privacy settings. Choose each control for its intended purpose, not simply to make an event appear or disappear.
 
 For example, a synthetic “Sunrise Loop” event tagged Off-The-Books may remain in the appropriate Slack calendar list while being absent from the generated image. That difference is intentional, not proof of a stale image.
 
-This comparison is based on the event-editor labels, Calendar Home scope/query logic, and calendar-image query in the inspected source. F3 Near Me behavior has not been independently verified here; do not extend this comparison to attendance, notifications, or reporting.
+This comparison covers the Slack calendar list and generated images. Don’t use it to predict what appears in F3 Near Me, attendance, notifications or reports.
 
 
 <div class="annotated-screenshot">
@@ -396,9 +388,7 @@ When the displayed feels-like temperature is below 32°F, the Gloom Misery Index
 
 [Missing Backblasts](../../pax/missing-backblasts/) excludes closed workouts. If a workout is closed after you opened the list, its **Notify Q** action skips the reminder and refreshes the list with a notice. Do not reopen a legitimately closed workout just to make it appear in the report.
 
-## Source notes
-
-This reference was checked against Nation application source revision `b6564da4`. The settings menu and blast/email/welcome form definitions are in `apps/slackbot/utilities/slack/forms.py`; access checks and initial values are in `apps/slackbot/features/config.py`; calendar configuration is in `apps/slackbot/features/calendar/config.py`. The revision describes inspected source, not a verified production deployment.
+<span id="source-notes"></span>
 
 ## Update timing reference
 

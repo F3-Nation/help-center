@@ -14,10 +14,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <Tabs>
 <TabItem label="On the web">
 
-1. Open [me.f3nation.com](https://me.f3nation.com) and sign in with your established F3 email.
-2. Under **Personal Information**, review **F3 Name**, **First Name**, **Last Name**, **Phone**, and **Home Region**.
-3. Under **About Me**, review **F3 Name Origin**, **My F3 Why**, **Start Date**, and **Who Brought You?**. Use the profile avatar control to update your picture.
-4. Select **Save Changes** and wait for **Profile saved**. If saving fails, keep the page open and resolve the error.
+Sign in to [F3 Me](https://me.f3nation.com/) with your established F3 email. Change only the details you need.
 
 <Tabs>
 <TabItem label="Desktop">
@@ -29,7 +26,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">01</span>
 <h3>Update your photo</h3>
-<p>Select <strong>Change avatar</strong> to choose a picture.</p>
+<p>Select <strong>Change avatar</strong> to choose a picture. The photo saves separately from the rest of the form.</p>
 </div>
 <a href="/media/f3-me-avatar-desktop.png">
 <img src="/media/f3-me-avatar-desktop.png" alt="F3 Me update your photo." />
@@ -40,7 +37,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">02</span>
 <h3>Review personal information</h3>
-<p>Update your name, phone, and home region.</p>
+<p>Under <strong>Personal Information</strong>, check <strong>F3 Name</strong>, <strong>First Name</strong>, <strong>Last Name</strong>, <strong>Phone</strong> and <strong>Home Region</strong>.</p>
 </div>
 <a href="/media/f3-me-personal-desktop.png">
 <img src="/media/f3-me-personal-desktop.png" alt="F3 Me review personal information." />
@@ -51,7 +48,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">03</span>
 <h3>Tell your F3 story</h3>
-<p>Review the fields under <strong>About Me</strong>.</p>
+<p>Under <strong>About Me</strong>, review <strong>F3 Name Origin</strong>, <strong>My F3 Why</strong>, <strong>Start Date</strong> and <strong>Who Brought You?</strong>.</p>
 </div>
 <a href="/media/f3-me-about-desktop.png">
 <img src="/media/f3-me-about-desktop.png" alt="F3 Me About Me section." />
@@ -62,7 +59,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">04</span>
 <h3>Save your changes</h3>
-<p>Select <strong>Save Changes</strong> at the top of the page.</p>
+<p>For edited fields, select <strong>Save Changes</strong> at the top of the page.</p>
 </div>
 <a href="/media/f3-me-save-desktop.png">
 <img src="/media/f3-me-save-desktop.png" alt="F3 Me profile form with Save Changes in the top navigation and an edited About Me field." />
@@ -81,7 +78,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">01</span>
 <h3>Update your photo</h3>
-<p>Select <strong>Change avatar</strong> to choose a picture.</p>
+<p>Select <strong>Change avatar</strong> to choose a picture. The photo saves separately from the rest of the form.</p>
 </div>
 <a href="/media/f3-me-avatar-mobile.png">
 <img src="/media/f3-me-avatar-mobile.png" alt="F3 Me update your photo." />
@@ -92,7 +89,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">02</span>
 <h3>Review personal information</h3>
-<p>Update your name, phone, and home region.</p>
+<p>Under <strong>Personal Information</strong>, check <strong>F3 Name</strong>, <strong>First Name</strong>, <strong>Last Name</strong>, <strong>Phone</strong> and <strong>Home Region</strong>.</p>
 </div>
 <a href="/media/f3-me-personal-mobile.png">
 <img src="/media/f3-me-personal-mobile.png" alt="F3 Me review personal information." />
@@ -103,7 +100,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">03</span>
 <h3>Tell your F3 story</h3>
-<p>Review the fields under <strong>About Me</strong>.</p>
+<p>Under <strong>About Me</strong>, review <strong>F3 Name Origin</strong>, <strong>My F3 Why</strong>, <strong>Start Date</strong> and <strong>Who Brought You?</strong>.</p>
 </div>
 <a href="/media/f3-me-about-mobile.png">
 <img src="/media/f3-me-about-mobile.png" alt="F3 Me About Me section." />
@@ -114,7 +111,7 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">04</span>
 <h3>Save your changes</h3>
-<p>Select <strong>Save Changes</strong> at the top of the page.</p>
+<p>For edited fields, select <strong>Save Changes</strong> at the top of the page.</p>
 </div>
 <a href="/media/f3-me-save-mobile.png">
 <img src="/media/f3-me-save-mobile.png" alt="F3 Me profile form with Save Changes in the top navigation and an edited About Me field." />
@@ -126,13 +123,12 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 </TabItem>
 </Tabs>
 
+After saving the form, look for **Profile saved**. If saving fails, keep the page open and correct the error.
+
 </TabItem>
 <TabItem label="In Slack">
 
-1. In a channel in your region’s Slack workspace, type `/f3-nation-settings` and press **Send**.
-2. Select **User Settings**. Update your name, home region, or photo. Other fields include **Start Date Override**, name origin, and your why.
-3. Submit the form to save.
-
+In your region’s Slack workspace, send `/f3-nation-settings` and select **User Settings**.
 
 <section class="visual-walkthrough slack" aria-label="Slack · Desktop">
 <p class="walkthrough-label">Slack · Desktop</p>
@@ -141,12 +137,12 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 <div class="walkthrough-instruction">
 <span class="walkthrough-number" aria-hidden="true">01</span>
 <h3>Update your profile</h3>
-<p>Review your name and home region in <strong>User Settings</strong>, then submit the form.</p>
+<p>Check <strong>Username</strong> and <strong>Home Region</strong>. Use <strong>New Profile Picture</strong> for a photo or <strong>Start Date Override</strong> to correct your start date. Review your F3 name origin and why you joined, then select <strong>Submit</strong>.</p>
 </div>
 <a href="/media/user-settings-complete-desktop.png">
 <div class="annotated-screenshot">
 <img src="/media/user-settings-complete-desktop.png" alt="Complete Slack User Settings form with profile fields, emergency details, sharing choice, and Submit." />
-<span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:6%;width:92%;height:25%">
+<span aria-hidden="true" class="screenshot-highlight" style="left:4%;top:4.5%;width:92%;height:31%">
 </span>
 </div>
 <span class="walkthrough-image-link">View User Settings fields</span>
@@ -160,11 +156,12 @@ import { Tabs, TabItem } from "@astrojs/starlight/components";
 </Tabs>
 
 :::caution
-Email is not editable in the F3 Me form. Use the support direction shown there; use the profile merge request for duplicate accounts. Changing your F3 Nation profile is distinct from editing a Slack workspace profile.
+Email is not editable in the F3 Me form. Use the support direction shown there; use the [profile merge request](../duplicate-profile/) for duplicate accounts. Changing your F3 Nation profile is distinct from editing a Slack workspace profile.
 :::
 
 ## Helpful links
 
 - [F3 Me profile](https://me.f3nation.com/)
+- [Update emergency contact information and sharing](../emergency-info-two-ways/)
 
 Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).

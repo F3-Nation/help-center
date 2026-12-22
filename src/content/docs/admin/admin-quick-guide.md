@@ -15,7 +15,7 @@ Need to update regional records? Start with the right screen, check your scope, 
 1. Open [admin.f3nation.com](https://admin.f3nation.com) and sign in with the account that has the required Editor or Admin assignment.
 2. Use My Users for users in your scope. Check the exact person and home region before editing; All Users visibility does not imply permission to edit everyone.
 3. Use Locations for physical venues, Events for workout definitions, and Event instances for individual dates. Check whether you intend one date or a recurring change before saving.
-4. Use Positions for leadership assignments and the organization screens for the appropriate part of the hierarchy. See [Rename a region](../rename-region/) or [Split/Starfish a Region](../split-region/).
+4. Use Positions for leadership assignments and the organization screens for the appropriate part of the hierarchy. See [Rename a region](../rename-region/) or [Split a region (starfish)](../split-region/).
 5. Use Requests to review submitted changes where your permissions allow. API Keys is an admin tool, not needed for ordinary PAX tasks.
 6. For Slack channels, welcome messages, and posting settings, use the F3 Nation Slackbot settings rather than F3 Admin.
 
@@ -50,7 +50,7 @@ Use [the annual-review guide](../annual-review/) to find records due for review 
 
 ## Keep the place and the workout distinct
 
-An **AO** is the workout organization, a **Location** is the physical meeting place, and an **Event** describes the workout. Before adding records, check whether the AO or location already exists. Another meeting day does not necessarily mean another physical venue.
+Use the [workout glossary](../../pax/workout-glossary/) to distinguish the AO, location, recurring series and individual workout date. Before adding records, check whether the AO or location already exists. Another meeting day does not necessarily mean another physical venue.
 
 Use the location’s **Description** for arrival instructions: the entrance, parking area, and exact meeting point. For example: “Meet at the east entrance, beside the playing field.” Check the coordinates as well as the street address; a campus address alone may lead visitors to the wrong entrance.
 
@@ -58,7 +58,7 @@ Keep workout expectations in the event information: the activity and equipment a
 
 For a one-date move, use **Event instances**, not a change to the whole recurring workout. For a different regular weekday, follow [Change a recurring workout’s weekday](../edit-recurring-event/). Do not assume changing an AO’s region safely transfers every associated event and location; confirm the affected records and organization scope before planning a move.
 
-Application access is separate from leadership titles. See [Give someone Regional Admin or Editor access](../give-regional-access/) rather than following an older F3 Map access screen.
+Application access is separate from leadership titles. Use **Manage Access** to [give someone Regional Admin or Editor access](../give-regional-access/) or [remove or reduce regional access](../remove-regional-access/).
 
 ## Helpful links
 

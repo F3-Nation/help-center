@@ -1,5 +1,5 @@
 ---
-title: "Make the Slack calendar work for you"
+title: "Save Slack calendar filters and find nearby workouts"
 description: "Save your usual filters or explore workouts in nearby regions."
 audience: "PAX"
 reviewStatus: "Slack thread guidance reviewed 2026-12-06; not a live procedure test"
@@ -55,12 +55,12 @@ To lead a workout you find, follow [Take the Q in a nearby region](../take-q/#ta
 *Select Special events only under Other options.*
 
 
-## Edit a preblast for another region
+<span id="edit-a-preblast-for-another-region"></span>
+<span id="change-a-recurring-workouts-weekday"></span>
 
-Already the Q or Co-Q? Follow [Write a preblast for a Q in another region](../preblast/#write-a-preblast-for-a-q-in-another-region) to edit it from your home calendar. The guide explains access and where the message is posted.
+## Related tasks
 
-## Change a recurring workout’s weekday
-
-Calendar filters change what you see, not the workout’s schedule. For a regular time, location, or weekday change, see [Edit a recurring AO event](../../admin/edit-recurring-event/).
+- Already the Q or Co-Q? [Edit a preblast for another region](../preblast/#write-a-preblast-for-a-q-in-another-region) from your home calendar.
+- Filters change what you see, not the schedule. To change a regular time, location or weekday, [edit the recurring AO event](../../admin/edit-recurring-event/).
 
 Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).

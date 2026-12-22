@@ -38,7 +38,7 @@ In a channel in your region’s Slack workspace, use the **F3 Nation** app.
 
 The calendar opens after you run the command or select the named shortcut.
 
-For other commands, see [Open the F3 Nation tools in Slack](../../pax/open-tools/).
+For other commands, see [Slack commands for F3 Nation tools](../../pax/open-tools/).
 
 ## If nothing opens
 

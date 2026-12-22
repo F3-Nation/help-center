@@ -8,7 +8,7 @@ test('related articles stay in the reader and Escape restores results', async ({
   const handbook = page.locator('[data-reader-link][href$="/pax/slackbot-guide/"]');
   await handbook.click();
   await page.getByRole('link', { name: 'Calendar views and filters', exact: true }).click();
-  await expect(page.locator('#reader-title')).toHaveText('Make the Slack calendar work for you');
+  await expect(page.locator('#reader-title')).toHaveText('Save Slack calendar filters and find nearby workouts');
   await expect(page).toHaveURL(/\/$/);
   await expect(page.locator('#reader-new-tab')).toHaveAttribute('href', /\/pax\/calendar-views\/$/);
   await page.keyboard.press('Escape');

@@ -11,6 +11,8 @@ Check the date, search filters, and event visibility. A private event will not a
 
 <span id="check-these-first"></span>
 
+If the workout is missing only in Slack, check the [interactive calendar filters](../blank-calendar/) or the [generated calendar image](../changes-not-showing/#an-event-is-missing-from-a-slack-calendar-image).
+
 ## Check the public search
 
 Confirm the event date, time, location, and region with the organizer.

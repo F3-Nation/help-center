@@ -7,13 +7,11 @@ topic: "Troubleshooting"
 apps: []
 ---
 
-Searched the help center and still stuck? You don’t need to figure it out alone. Here’s where to ask and what to share so someone can help you get back to the gloom.
+Start with your Regional ITQ. If you need more help, choose a Nation Slack channel below and [share what you’ve already tried](#give-helpers-a-starting-point).
 
 ## Start with your region
 
-Use the [organization and ITQ guide](../../pax/organization-and-itqs/) to find your regional technology helper. Ask your Regional ITQ or tech helper in your region’s Slack workspace. They can check local setup, help with permissions, and connect you with Nation support when needed.
-
-Not sure who that is? Ask your AO or regional leadership to point you in the right direction.
+[Find your Regional ITQ or the next person to contact](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help). Ask in your region’s Slack workspace about local setup or permissions.
 
 <span id="ask-in-f3-nation-slack"></span>
 
