@@ -82,7 +82,7 @@ Saving the link doesn’t resend earlier emails. If the FNG already has a profil
 | `/fng` reported no Slack invite link | Save the link above, then send it privately to the FNG. |
 | Slackbot couldn’t send the email | Ask the person who ran `/fng` to check their direct messages or the command result for the link to forward. |
 | Slack won’t accept the invitation | If the link expired, reached its limit, or was deactivated, create a replacement, save it in **Downrange**, and send the new link privately. |
-| He joined Slack but reminders continue | Check [how Slackbot recognizes a new member](../../pax/slackbot-guide/#follow-up-until-he-joins-slack) before replacing the link. |
+| He joined Slack but reminders continue | Check [how Slackbot recognizes a new member](../../pax/fng-follow-up/#why-am-i-getting-battle-buddy-reminders) before replacing the link. |
 
 ## Still need help?
 

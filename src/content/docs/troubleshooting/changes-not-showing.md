@@ -9,6 +9,8 @@ apps: [slackbot, me]
 
 If a change looks wrong or is missing, first check whether it saved. Then check the place that still shows the old information.
 
+Missing a workout on **F3 Map or F3 Near Me**? [Check the public listing and visibility settings](../missing-public-event/).
+
 ## Quick check
 
 1. Reopen the editor and check the saved value.

@@ -7,9 +7,12 @@ topic: Calendars and Qs
 apps: [slackbot, admin]
 ---
 
-Create a one-off event with Slack’s **Manage Single Events** or F3 Admin’s **Event instances**. Use the Slack editing steps below to reschedule a workout or edit one date. It does not change the recurring schedule.
+Use this guide for **one workout date**, not the [recurring schedule](../edit-recurring-event/).
 
-To [change one workout’s time or location](../../pax/change-workout-start/), you can also use F3 Admin. A Site Q, Regional Admin, or the workout’s Q or Co-Q can change the start time or location through a Slack preblast, but not the end time.
+- **Add a one-off workout:** create it [in Slack](#create-a-single-event) or [in F3 Admin](#create-a-single-event-in-f3-admin).
+- **Reschedule a workout or change its end time:** [open Manage Single Events](#open-manage-single-events) in Slack, then [edit the original date](#reschedule-or-edit-one-workout).
+- **Change just the start time or location:** [use F3 Admin or edit the preblast](../../pax/change-workout-start/). A Site Q, Regional Admin or the workout’s Q or Co-Q can use the preblast route. It keeps the original end time.
+- **Cancel or restore one date:** [close or reopen the workout](../close-workout/).
 
 ## Before you start
 
@@ -76,34 +79,57 @@ For a repeating workout, use [Create a recurring AO event](../create-recurring-e
 
 ## Create a single event in F3 Admin
 
-1. Open [F3 Admin Event instances](https://admin.f3nation.com/event-instances) and sign in. Select **Add Event Instance**.
-2. Choose **Region** and **AO**, then enter **Start date** and the workout’s times. Choose **Location** and **Event types** as needed.
+Sign in to [F3 Admin Event instances](https://admin.f3nation.com/event-instances) and select **Add Event Instance**. This example is a Saturday workout on January 9, from 7 to 8 a.m.
 
-<div class="annotated-screenshot">
+<section class="visual-walkthrough" aria-label="F3 Admin · Create a one-off workout (desktop)">
+<p class="walkthrough-label">F3 Admin · Create a one-off workout (desktop)</p>
+<ol>
+<li>
+<div class="walkthrough-instruction">
+<span class="walkthrough-number" aria-hidden="true">01</span>
+<h3>Set the date and place</h3>
+<p>Choose <strong>Region</strong> and <strong>AO</strong>, then enter <strong>Start date</strong> and the workout’s times. Choose <strong>Location</strong> and <strong>Event types</strong> as needed.</p>
+</div>
+<a href="/media/create-single-admin-details.png">
+<span class="annotated-screenshot">
 <img src="/media/create-single-admin-details.png" alt="Add Event Instance showing an example region, AO, date, time, location, and event type." />
 <span class="screenshot-highlight" aria-hidden="true" style="left:4%;top:34%;width:92%;height:39%"></span>
+</span>
+<span class="walkthrough-image-link">View the workout details</span>
+</a>
+</li>
+<li>
+<div class="walkthrough-instruction">
+<span class="walkthrough-number" aria-hidden="true">02</span>
+<h3>Keep it separate from a series</h3>
+<p>Leave <strong>Series</strong> unselected and <strong>Series exception</strong> set to <strong>None</strong>. This workout won’t repeat.</p>
 </div>
-
-*Example: a one-off Saturday workout, January 9, from 7–8 AM.*
-
-3. For a standalone workout, leave **Series** unselected and **Series exception** set to **None**. Adding an event instance does not create a repeating schedule.
-
-<div class="annotated-screenshot">
+<a href="/media/create-single-admin-series.png">
+<span class="annotated-screenshot">
 <img src="/media/create-single-admin-series.png" alt="Optional Series left unselected and Series exception set to None." />
 <span class="screenshot-highlight" aria-hidden="true" style="left:4%;top:3%;width:92%;height:92%"></span>
+</span>
+<span class="walkthrough-image-link">View the series fields</span>
+</a>
+</li>
+<li>
+<div class="walkthrough-instruction">
+<span class="walkthrough-number" aria-hidden="true">03</span>
+<h3>Review and save</h3>
+<p>Check <strong>Visibility</strong>, <strong>Status</strong> and <strong>Highlight</strong>. Add a <strong>Name</strong> and <strong>Description</strong> if useful, then select <strong>Save</strong>.</p>
 </div>
-
-*Leave the series association empty for a standalone event.*
-
-4. Review **Visibility**, **Status**, and **Highlight**. Add **Name** and **Description** if useful; an empty name defaults from the AO and event type.
-5. Select **Save**. Check the saved date in **Event instances** and `/f3-calendar`.
-
-<div class="annotated-screenshot">
+<a href="/media/create-single-admin-save.png">
+<span class="annotated-screenshot">
 <img src="/media/create-single-admin-save.png" alt="Single-event visibility, status, highlight, example name, description, and Save." />
 <span class="screenshot-highlight" aria-hidden="true" style="left:51%;top:88%;width:44%;height:8%"></span>
-</div>
+</span>
+<span class="walkthrough-image-link">View the final fields and Save button</span>
+</a>
+</li>
+</ol>
+</section>
 
-*Review the single workout’s details and save it.*
+If you leave the name blank, it defaults to the AO name and event type. Check the saved date in **Event instances** and `/f3-calendar`.
 
 <span id="other-fields-and-options"></span>
 

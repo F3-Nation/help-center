@@ -1,21 +1,13 @@
 ---
 title: "Posting downrange: get a Slack invite to another region"
-description: "Traveling or travelling? Use the F3 Nation Slackbot’s Downrange menu to join another region’s Slack workspace before your visit."
+description: "Use the F3 Nation Slackbot’s Downrange menu to join another region’s Slack workspace before your visit."
 audience: "PAX"
 reviewStatus: "Source checked 2026-12-12; invitation delivery not live-tested"
 topic: "Getting started"
 apps: [slackbot]
 ---
 
-Traveling (or travelling) to another region? Posting downrange means working out with another F3 region while you travel. Use the F3 Nation Slackbot’s **Downrange** menu to find a Slack invite or request one from the destination region’s Regional Admins.
-
-<span id="another-option-ask-in-the-nation-slack"></span>
-
-## Another option: ask in the F3 Nation Slack workspace
-
-Visit the [F3 Nation Slack workspace](https://f3nation.slack.com/), join the `#downrange` channel, and ask for help getting an invite to the region you plan to visit. Include your F3 name, home region, destination, and visit dates. This is a community-help option, separate from the app’s **Downrange** menu below; a reply is not guaranteed.
-
-If you cannot access the Nation workspace, use the **Nation’s Slack** link on the [F3 Nation PAX page](https://f3nation.com/pax) or ask your home region for help joining.
+Posting downrange means working out with another F3 region while traveling. Use the F3 Nation Slackbot’s **Downrange** menu to find a Slack invite or request one from the destination region’s Regional Admins.
 
 ## Before you start
 
@@ -45,7 +37,7 @@ Follow the option shown for that region:
 
 1. Open the displayed invite link.
 2. Follow Slack’s prompts to join the destination workspace. Where practical, use your established F3 email address to help keep your F3 Nation profile linked.
-3. If the link fails, return to Downrange and choose **Request Invite Instead** when offered.
+3. If the link fails, [get a replacement invitation](../../troubleshooting/downrange-invite/).
 
 ### You can request an invite
 
@@ -73,12 +65,20 @@ If the app says it cannot read your email, check that access with your regional 
 
 After accepting the invitation, confirm that you can switch to the destination’s Slack workspace. Read its welcome and workout information before your visit. Use the [Slack calendar guide](../calendar-views/) to find workouts; an invite request alone does not HC you or assign you the Q.
 
+<span id="another-option-ask-in-the-nation-slack"></span>
+
+## Another option: ask in the F3 Nation Slack workspace
+
+Visit the [F3 Nation Slack workspace](https://f3nation.slack.com/), join the `#downrange` channel, and ask for help getting an invite to the region you plan to visit. Include your F3 name, home region, destination, and visit dates. This is a community-help option, separate from the app’s **Downrange** menu above; a reply is not guaranteed.
+
+If you cannot access the Nation workspace, use the **Nation’s Slack** link on the [F3 Nation PAX page](https://f3nation.com/pax) or ask your home region for help joining.
+
 ## If you cannot get in
 
 - **Downrange is missing:** ask your Regional ITQ or Regional Admin to check that the workspace is connected to the correct F3 region.
 - **The region is not known to be on Slack:** use the contact information shown, when available, to ask the region how visitors should connect. The app’s message is not proof that the region has no workspace.
 - **No Regional Admins found in Slack:** contact the destination through another available channel rather than repeating the same request.
-- **A shared or approved invite fails:** see [My Downrange Slack invite does not work](../../troubleshooting/downrange-invite/). Use **That link didn’t work** when offered on an approved invite.
+- **A shared or approved invite fails:** see [My Downrange Slack invite does not work](../../troubleshooting/downrange-invite/).
 - **No response yet:** contact the destination region if you need help. This guide does not promise an approval or response time.
 
 Keep invite links and personal contact details out of public posts and screenshots. Joining another workspace should not require creating a second F3 Nation profile; see [one profile across workspaces](../one-profile-many-workspaces/).

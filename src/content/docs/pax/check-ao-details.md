@@ -9,6 +9,8 @@ apps: [map, region-pages]
 
 The best workout listing gets a new guy to the flag—not just the right parking lot.
 
+Not sure which details belong to the AO, the location or the schedule? See the [workout glossary](../workout-glossary/).
+
 ## Do a quick details check
 
 1. Compare the AO’s time, address, workout type, and notes across [F3 Map](https://map.f3nation.com/), your public region page, and the regional website.

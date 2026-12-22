@@ -13,13 +13,13 @@ Looking for a workout, updating your profile, or planning your next Q? Start wit
 
 - **[F3 Map](https://map.f3nation.com/)** — explore workout locations on a map.
 - **[F3 Near Me](https://f3near.me/)** — find workouts near you.
-- **[Region Pages](https://regions.f3nation.com/)** — browse a region’s public workout listing and share it with a friend or visiting PAX.
+- **[Region Pages](https://regions.f3nation.com/)** — [find and share a region’s public workout page](../region-pages-quick-guide/) with a friend or visiting PAX.
 
 Before heading to an unfamiliar AO, check the time, address, and local notes. Confirm holiday or one-time changes with the region.
 
 ## Update your profile
 
-**[F3 Me](https://me.f3nation.com/)** is the place for your profile, photo, personal details, and emergency contact information. Sign in with your established F3 email.
+**[F3 Me](https://me.f3nation.com/)** is the place for your profile, photo, personal details, and emergency contact information. See how to [update your profile and photo](../f3-me-quick-guide/) or [review your emergency contact details](../emergency-info-two-ways/).
 
 ## Check your attendance and stats
 

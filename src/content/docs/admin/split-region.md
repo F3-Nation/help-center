@@ -1,5 +1,5 @@
 ---
-title: "Split/Starfish a Region"
+title: "Split a region (starfish)"
 description: "Decide which region keeps the existing Slack connection, add the other regions and move each AO to its new region in F3 Admin."
 audience: "Editor or admin required"
 reviewStatus: "Source-reviewed draft; authenticated changes not tested"
@@ -78,38 +78,8 @@ If a move fails or a workout appears at the wrong location, note the AO, both re
 
 ## Connect a new Slack workspace
 
-Skip this step for the workspace staying with the original region. For a new workspace, first confirm the destination region exists in F3 Admin. Then ask someone with Slack app installation permission to [install the F3 Nation Slackbot](../install-connect/).
+Keep the original workspace connected to the region staying there. For each new workspace, confirm the destination region exists in F3 Admin, then [install the Slackbot and request a connection](../install-connect/). Select the new region, such as Example South, not the region keeping the original workspace.
 
-1. In the **new workspace**, run `/f3-nation-settings`. Select **Migration Settings**. If you see **Region Info** instead, check which workspace you’re in before continuing.
-
-<div class="annotated-screenshot">
-<img src="/media/region-slack-migration.png" alt="F3 Nation Settings with Migration Settings at the top left." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:31%;width:43%;height:9%"></span>
-</div>
-
-*Start in the workspace that needs a connection.*
-
-2. Select **Connect to an existing region**. You’re requesting a workspace connection, not moving AOs.
-
-<div class="annotated-screenshot">
-<img src="/media/region-slack-connect.png" alt="Connect your workspace with the Connect to an existing region button." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:77%;width:43%;height:14%"></span>
-</div>
-
-*Use the region you added in F3 Admin.*
-
-3. In **Search for a region**, type at least three characters and select the destination, such as Example South. Choose the agreed migration date in **Start Date**.
-4. Select **Request Connection** and wait for approval.
-
-<div class="annotated-screenshot">
-<img src="/media/region-slack-request.png" alt="Connect existing region form showing Search for a region, Start Date and Request Connection." />
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:22%;width:90%;height:6%"></span>
-<span class="screenshot-highlight" aria-hidden="true" style="left:5%;top:41%;width:90%;height:6%"></span>
-<span class="screenshot-highlight" aria-hidden="true" style="left:65%;top:89%;width:30%;height:6%"></span>
-</div>
-
-*Check the destination and start date before requesting approval.*
-
-5. After approval, check the [AO channels and posting settings](../slackbot-guide/#quick-start-for-a-regional-admin) and confirm upcoming workouts appear in the intended workspace.
+After approval, confirm the moved AOs’ workouts appear in the right workspace.
 
 Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).
