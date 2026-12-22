@@ -19,7 +19,7 @@ Use the Slack calendar to sign up to lead a workout.
 6. [Write a preblast](../preblast/) to explain the workout and required gear.
 
 <div class="annotated-screenshot">
-<img src="/media/calendar-filters.png" alt="Illustrative calendar filter controls with synthetic example data." />
+<img src="/media/calendar-filters.png" alt="Illustration of the calendar filters and Save view button." />
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:77.3%;width:37.3%;height:2.38%"></span>
 <span aria-hidden="true" class="screenshot-highlight" style="left:3.96%;top:66.5%;width:92.08%;height:4.5%"></span>
 </div>

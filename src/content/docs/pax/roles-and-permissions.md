@@ -39,4 +39,8 @@ On the F3 Admin website, access depends on your role and the organization it cov
 
 An Admin role at the Nation level can apply to organizations below it in F3 Admin. Slackbot checks for **Admin** on the region itself when you open regional settings. If you need [regional access](../../admin/give-regional-access/), check which organization your role covers.
 
+## Password Vault access
+
+**Admin** or **Editor** access alone doesn’t let you read shared passwords. A **Password Reader** can view the region’s shared logins. A **Password Manager** can also add and edit them. An Admin can [assign a vault role for the region](../../admin/password-vault/#give-someone-access).
+
 Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).

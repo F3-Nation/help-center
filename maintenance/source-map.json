@@ -8,6 +8,8 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/admin/src/app/_components/modal/password-vault-field.tsx",
+            "apps/admin/src/lib/roles.ts",
             "apps/admin/**",
             "packages/api/**",
             "apps/slackbot/features/config.py",
@@ -72,6 +74,7 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/slackbot/features/help.py",
             "apps/slackbot/**",
             "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
             "apps/admin/src/app/workouts/workouts-table.tsx",
@@ -105,6 +108,7 @@
         {
           "repository": "F3-Nation/help-center",
           "paths": [
+            "tests/navigation.spec.ts",
             "src/content/docs/contributing.md",
             "src/content.config.ts",
             "src/pages/index.astro",
@@ -160,6 +164,7 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/slackbot/tests/features/calendar/test_home.py",
             "apps/slackbot/features/calendar/**",
             "apps/admin/src/app/_components/modal/admin-workouts-modal.tsx",
             "apps/admin/src/app/workouts/workouts-table.tsx",
@@ -263,6 +268,7 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/slackbot/features/help.py",
             "apps/slackbot/**",
             "apps/slackbot/features/downrange.py",
             "apps/slackbot/features/config.py",
@@ -336,6 +342,7 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/slackbot/features/help.py",
             "apps/slackbot/**",
             "apps/slackbot/features/downrange.py",
             "apps/slackbot/features/config.py",
@@ -364,7 +371,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: take q; mapped areas: apps/slackbot/features/calendar/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted 2026-12-14 review of competing-Q signup refusal in Calendar Home at f905c9147d7b736f1d5e63302e425ca49cabd423 and regression tests in release commit ee1ceb734015ca708ac75d2e7dffd56442042eb1. Tests inspected, not executed. Existing whole-article baseline retained. Targeted follow-up at f905c9147d7b736f1d5e63302e425ca49cabd423 on 2026-12-14: HC/Un-HC guards for planned Q and Co-Q records inspected. Whole-article review baseline unchanged. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Editorial refinement on 2026-12-15 UTC: simplified existing commands and calendar steps, linked Regional ITQ help; prior whole-article accuracy baseline retained. Changed Take Q wording checked against calendar/home.py at 4a710665211445dc2cf63085eabfcdce6cff6e5b; no live signup or new media capture. Nearby-region signup subsection checked against calendar/home.py menu and remote-action handler at the same revision: host setting and open-Q checks, saved assignment and home-calendar refresh. No live cross-region signup or release/deployment verification. Prior article-wide baseline retained."
+      "limitations": "Candidate responsibility: take q; mapped areas: apps/slackbot/features/calendar/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted 2026-12-14 review of competing-Q signup refusal in Calendar Home at f905c9147d7b736f1d5e63302e425ca49cabd423 and regression tests in release commit ee1ceb734015ca708ac75d2e7dffd56442042eb1. Tests inspected, not executed. Existing whole-article baseline retained. Targeted follow-up at f905c9147d7b736f1d5e63302e425ca49cabd423 on 2026-12-14: HC/Un-HC guards for planned Q and Co-Q records inspected. Whole-article review baseline unchanged. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Editorial refinement on 2026-12-15 UTC: simplified existing commands and calendar steps, linked Regional ITQ help; prior whole-article accuracy baseline retained. Changed Take Q wording checked against calendar/home.py at 4a710665211445dc2cf63085eabfcdce6cff6e5b; no live signup or new media capture. Nearby-region signup subsection checked against calendar/home.py menu and remote-action handler at the same revision: host setting and open-Q checks, saved assignment and home-calendar refresh. No live cross-region signup or release/deployment verification. Prior article-wide baseline retained. Editorial only: clarified calendar image description."
     },
     {
       "article": "src/content/docs/pax/track-preruns.md",
@@ -380,7 +387,7 @@
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: track preruns; mapped areas: apps/slackbot/features/backblast.py, apps/slackbot/features/calendar/event_preblast.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Creation discoverability titles/cross-links updated 2026-12-15; existing accuracy baseline retained."
+      "limitations": "Candidate responsibility: track preruns; mapped areas: apps/slackbot/features/backblast.py, apps/slackbot/features/calendar/event_preblast.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Creation discoverability titles/cross-links updated 2026-12-15; existing accuracy baseline retained. Editorial only: linked to regional support."
     },
     {
       "article": "src/content/docs/pax/visiting-pax-attendance.md",
@@ -407,6 +414,8 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/admin/src/app/_components/modal/password-vault-field.tsx",
+            "apps/admin/src/lib/roles.ts",
             "apps/homepage/**",
             "apps/map/**",
             "apps/me/**",
@@ -558,6 +567,7 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/slackbot/utilities/routing.py",
             "apps/slackbot/features/fng.py",
             "apps/slackbot/scripts/fng_reminders.py",
             "apps/slackbot/scripts/hourly_runner.py"
@@ -587,7 +597,7 @@
       "limitations": "Substantive source review of automatic member creation/linking, email prerequisites, missing-home-region precedence and existing-region preservation, and differences from /fng; independently reviewed against the same pinned source. Hourly scheduling is not a completion deadline. No production deployment, job health, live Slack onboarding or email delivery verified. Linked articles retain their own separate review coverage."
     },
     {
-      "article": "src/content/docs/admin/edit-recurring-event.md",
+      "article": "src/content/docs/admin/edit-recurring-event.mdx",
       "status": "provisional",
       "sources": [
         {
@@ -614,7 +624,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-12",
-      "limitations": "Read-only source review traced weekday controls, editor scope, Slack edit exclusions and future-instance recreation. No authenticated production save or schedule change performed; deployed UI, sign-in and downstream refresh were not re-tested. Historical UI evidence predates this review. Record upcoming Q assignments before changing the schedule. Expanded 2026-12-15 UTC into recurring-event guide, preserving URL and weekday subsection. Targeted source review at 4a710665211445dc2cf63085eabfcdce6cff6e5b: admin-workouts-modal, Slack series editor, config permission gate and API cascade-service structural fields. No live edit or save. Prior baseline retained. Renamed 2026-12-15 with a redirect from the former weekday URL. Reused schedule/save field captures from the creation guide; no new live edit or save verification and no accuracy baseline advance. Reused existing Builder settings entry and calendar-menu screenshots for the Slack editing route; highlights identify Manage Schedules & Events and Edit or Deactivate Series. No creation-form screenshot is presented as an existing-series editor. Targeted review 2026-12-21 at ce0e283643d97c23c0318cc4bfabc5057c80e2c3: existing-series interval restrictions, end date, replacement and future dates. Ran the schedule helper for both Thursday start dates. Captured the local Events page and full Edit Event dialog at desktop and phone widths with synthetic data; no live save. Reused Slack navigation captures. On 2026-12-21, rendered the synthetic Add a Series payload from that revision in light-mode Slack Block Kit Builder with the F3 logo. Desktop schedule detail retains the start date and recurrence fields. No live Slack submission. Earlier review baseline retained. Targeted end-date review 2026-12-21: 38fc49a64c7e38381fd9bce439fe24eb8e0b5222 is an unmerged revision, not verified in production. Earlier accuracy baseline retained. Updated duration controls captured from local Admin forms with synthetic queries and Slack Block Kit Builder desktop previews with the F3 logo. Slack details omit unrelated fields; full forms linked. No live saves."
+      "limitations": "Read-only source review traced weekday controls, editor scope, Slack edit exclusions and future-instance recreation. No authenticated production save or schedule change performed; deployed UI, sign-in and downstream refresh were not re-tested. Historical UI evidence predates this review. Record upcoming Q assignments before changing the schedule. Expanded 2026-12-15 UTC into recurring-event guide, preserving URL and weekday subsection. Targeted source review at 4a710665211445dc2cf63085eabfcdce6cff6e5b: admin-workouts-modal, Slack series editor, config permission gate and API cascade-service structural fields. No live edit or save. Prior baseline retained. Renamed 2026-12-15 with a redirect from the former weekday URL. Reused schedule/save field captures from the creation guide; no new live edit or save verification and no accuracy baseline advance. Reused existing Builder settings entry and calendar-menu screenshots for the Slack editing route; highlights identify Manage Schedules & Events and Edit or Deactivate Series. No creation-form screenshot is presented as an existing-series editor. Targeted review 2026-12-21 at ce0e283643d97c23c0318cc4bfabc5057c80e2c3: existing-series interval restrictions, end date, replacement and future dates. Ran the schedule helper for both Thursday start dates. Captured the local Events page and full Edit Event dialog at desktop and phone widths with synthetic data; no live save. Reused Slack navigation captures. On 2026-12-21, rendered the synthetic Add a Series payload from that revision in light-mode Slack Block Kit Builder with the F3 logo. Desktop schedule detail retains the start date and recurrence fields. No live Slack submission. Earlier review baseline retained. Targeted end-date review 2026-12-21: 38fc49a64c7e38381fd9bce439fe24eb8e0b5222 is an unmerged revision, not verified in production. Earlier accuracy baseline retained. Updated duration controls captured from local Admin forms with synthetic queries and Slack Block Kit Builder desktop previews with the F3 logo. Slack details omit unrelated fields; full forms linked. No live saves. Presentation only: grouped existing Admin captures by device; no new workflow or live save tested."
     },
     {
       "article": "src/content/docs/pax/downrange-slack-invite.md",
@@ -651,7 +661,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-13",
-      "limitations": "Read-only source inspection of fixed invitation email, configurable welcome DM form/save and team-join delivery. No authenticated UI, live email/Slack delivery or deployed-revision verification. Related links retain their own review scope."
+      "limitations": "Read-only source inspection of fixed invitation email, configurable welcome DM form/save and team-join delivery. No authenticated UI, live email/Slack delivery or deployed-revision verification. Related links retain their own review scope. Editorial only: linked to regional support."
     },
     {
       "article": "src/content/docs/admin/attendance-api-migration.md",
@@ -676,6 +686,8 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "packages/shared/src/app/permissions.ts",
+            "docs/specs/admin-region-password-vault.md",
             "apps/admin/src/app/_components/modal/admin-manage-access-modal.tsx",
             "apps/admin/src/app/_components/modal/admin-users-modal.tsx",
             "apps/admin/src/app/_components/role-assignments-field.tsx",
@@ -689,7 +701,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-14",
-      "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access. Regional Admin terminology checked 2026-12-16 against F3-Nation/f3-nation a03678391a44e1922b23925b92c1c2991b5c2a79: Admin role label and organization assignment. No live actions or article-wide review."
+      "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access. Regional Admin terminology checked 2026-12-16 against F3-Nation/f3-nation a03678391a44e1922b23925b92c1c2991b5c2a79: Admin role label and organization assignment. No live actions or article-wide review. Password Vault role distinctions checked separately on 2026-12-21 at a586c0db4ec85521b5c5692b790db395a533cabe. Prior baseline retained; other permissions not rechecked at this revision. No live access changes tested."
     },
     {
       "article": "src/content/docs/admin/remove-regional-access.md",
@@ -698,6 +710,8 @@
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "packages/shared/src/app/permissions.ts",
+            "docs/specs/admin-region-password-vault.md",
             "apps/admin/src/app/_components/modal/admin-manage-access-modal.tsx",
             "apps/admin/src/app/_components/modal/admin-users-modal.tsx",
             "apps/admin/src/app/_components/role-assignments-field.tsx",
@@ -711,7 +725,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-14",
-      "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access."
+      "limitations": "Local draft. Read-only role editor, user table, grant-organization hook and API grant/removal authorization reviewed. No authenticated save, real permission change, deployment or cross-tool session-refresh verification. Direct and ancestor Admin authorization independently source-reviewed. Manage Access form observed in production on 2026-12-14 without submitting changes. Documentation image uses display-only synthetic identity and region labels, not saved records; it does not verify granting or revoking access. Password Vault role distinctions checked separately on 2026-12-21 at a586c0db4ec85521b5c5692b790db395a533cabe. Prior baseline retained; other permissions not rechecked at this revision. No live access changes tested."
     },
     {
       "article": "src/content/docs/admin/annual-review.md",
@@ -732,7 +746,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-14",
-      "limitations": "Targeted source inspection of cycle rules, public listing, form field handling and save contract. Public due-list headings and controls observed on 2026-12-14; no authenticated saves, deactivation procedure or production writes tested. Source/spec permissions checked; no live permission test. No new screenshots or real records published. Public due-list capture on 2026-12-14 uses actual apps.f3nation.com UI with browser-local API response interception: three synthetic Example records, no server writes. No production record text captured in published media. Filters highlighted and checked in article layouts. Authenticated Last Annual Review field capture completed as noted below. Authenticated Admin field excerpt captured 2026-12-14 from an unsaved Add Location form with example date only. No surrounding record/account data captured; unsaved form discarded. No submit, save or live persistence test. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history."
+      "limitations": "Targeted source inspection of cycle rules, public listing, form field handling and save contract. Public due-list headings and controls observed on 2026-12-14; no authenticated saves, deactivation procedure or production writes tested. Source/spec permissions checked; no live permission test. No new screenshots or real records published. Public due-list capture on 2026-12-14 uses actual apps.f3nation.com UI with browser-local API response interception: three synthetic Example records, no server writes. No production record text captured in published media. Filters highlighted and checked in article layouts. Authenticated Last Annual Review field capture completed as noted below. Authenticated Admin field excerpt captured 2026-12-14 from an unsaved Add Location form with example date only. No surrounding record/account data captured; unsaved form discarded. No submit, save or live persistence test. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Editorial only: linked to regional support."
     },
     {
       "article": "src/content/docs/admin/close-workout.md",
@@ -800,7 +814,7 @@
       "limitations": "Source-reviewed settings access, menu path, event filters, single-instance create/update, options, and API deactivation. Screenshots are native Slack Block Kit Builder renders of source-derived excerpts with synthetic data and capture-only F3 branding; the edit excerpt omits unrelated AO, type, tag, name, and options fields. No live save, production deployment, or downstream public-site refresh was tested. Creation discoverability titles/cross-links updated 2026-12-15; existing accuracy baseline retained. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity."
     },
     {
-      "article": "src/content/docs/admin/create-recurring-event.md",
+      "article": "src/content/docs/admin/create-recurring-event.mdx",
       "status": "provisional",
       "sources": [
         {
@@ -829,7 +843,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-15",
-      "limitations": "Creation form, menu routing, and series submission source inspected. No authenticated creation, production deployment confirmation, or live end-to-end permission/API validation performed. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity. Targeted review 2026-12-21 at ce0e283643d97c23c0318cc4bfabc5057c80e2c3: weekly web form, Slack interval choices and alternating dates. Ran the schedule helper for both Thursday start dates. Captured the local Events page and full Add Event dialog at desktop and phone widths with synthetic data; no live save. Reused Slack navigation captures. On 2026-12-21, rendered the synthetic Add a Series payload from that revision in light-mode Slack Block Kit Builder with the F3 logo. Desktop schedule detail retains the start date and recurrence fields. No live Slack submission. Earlier review baseline retained. Targeted end-date review 2026-12-21: 38fc49a64c7e38381fd9bce439fe24eb8e0b5222 is an unmerged revision, not verified in production. Earlier accuracy baseline retained. Updated duration controls captured from local Admin forms with synthetic queries and Slack Block Kit Builder desktop previews with the F3 logo. Slack details omit unrelated fields; full forms linked. No live saves."
+      "limitations": "Creation form, menu routing, and series submission source inspected. No authenticated creation, production deployment confirmation, or live end-to-end permission/API validation performed. Web creation forms observed 2026-12-15 in authenticated F3 Admin v2.14.0; source form submission and editor permission checks inspected at 4a710665211445dc2cf63085eabfcdce6cff6e5b. Examples entered without submitting, then cancelled; no production records changed. Screenshots use the actual web forms with displayed region/AO/location replaced by synthetic values. Slack excerpts generated from source ORM and SERIES_FORM at that pin and rendered in light-mode Block Kit Builder, with repository F3 logo, no Preview in Slack. Excerpts cover details, weekly/monthly pattern, name/options; unrelated fields omitted per excerpt, native controls retained. Calendar menu excerpt includes general settings and location/AO/series/single-event rows; later rows omitted, Builder-added Submit removed, dropdown repositioned within capture. Captures do not verify save, API execution, downstream delivery, or production source parity. Targeted review 2026-12-21 at ce0e283643d97c23c0318cc4bfabc5057c80e2c3: weekly web form, Slack interval choices and alternating dates. Ran the schedule helper for both Thursday start dates. Captured the local Events page and full Add Event dialog at desktop and phone widths with synthetic data; no live save. Reused Slack navigation captures. On 2026-12-21, rendered the synthetic Add a Series payload from that revision in light-mode Slack Block Kit Builder with the F3 logo. Desktop schedule detail retains the start date and recurrence fields. No live Slack submission. Earlier review baseline retained. Targeted end-date review 2026-12-21: 38fc49a64c7e38381fd9bce439fe24eb8e0b5222 is an unmerged revision, not verified in production. Earlier accuracy baseline retained. Updated duration controls captured from local Admin forms with synthetic queries and Slack Block Kit Builder desktop previews with the F3 logo. Slack details omit unrelated fields; full forms linked. No live saves. Presentation only: grouped existing Admin captures by device; no new workflow or live save tested."
     },
     {
       "article": "src/content/docs/admin/rename-region.md",
@@ -1022,11 +1036,14 @@
     },
     {
       "article": "src/content/docs/pax/roles-and-permissions.md",
-      "status": "verified",
+      "status": "provisional",
       "sources": [
         {
           "repository": "F3-Nation/f3-nation",
           "paths": [
+            "apps/admin/src/lib/roles.ts",
+            "packages/shared/src/app/permissions.ts",
+            "docs/specs/admin-region-password-vault.md",
             "apps/slackbot/utilities/database/special_queries.py",
             "apps/slackbot/utilities/routing.py",
             "apps/slackbot/utilities/slack/forms.py",
@@ -1042,7 +1059,7 @@
         }
       ],
       "accuracyReviewedAt": "2026-12-18",
-      "limitations": "Compared host-region Slack calendar actions, backblast edit and follow-up checks, regional settings, and web position access. Not a complete access audit. No live role changes, submissions or deployment checks."
+      "limitations": "Compared host-region Slack calendar actions, backblast edit and follow-up checks, regional settings, and web position access. Not a complete access audit. No live role changes, submissions or deployment checks. Password Vault role distinctions checked separately on 2026-12-21 at a586c0db4ec85521b5c5692b790db395a533cabe. Prior baseline retained; other permissions not rechecked at this revision. No live access changes tested."
     },
     {
       "article": "src/content/docs/pax/workout-glossary.md",

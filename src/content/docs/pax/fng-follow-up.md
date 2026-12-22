@@ -5,6 +5,7 @@ audience: "PAX"
 reviewStatus: "Source-reviewed draft; live flow not tested"
 topic: "Getting started"
 apps: [slackbot]
+taskQueries: ["/fng", "battle buddy"]
 ---
 
 `/fng` creates an F3 Nation profile for a new guy and emails your region's Slack invitation when a usable invite link is configured. For a new profile, it records you as his **battle buddy** and can remind you and whoever brought him to help him join Slack.

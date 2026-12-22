@@ -97,7 +97,9 @@ rg '^topic:' src/content/docs
 
 Use `Handbooks` for the broad handbooks, not every short how-to. Propose a new topic to a maintainer only when existing topics do not fit a meaningful group of content. Topic metadata feeds the homepage filters; spelling variations can create unintended categories.
 
-For a handbook, optionally list broad homepage searches in the article metadata, for example `handbookQueries: [password, "password vault"]`. The handbook moves to the top only if it matches the search and active filters. The whole query must match after normal search processing, so “passwords” works like “password” but “forgot master password” keeps its usual ranking. Check both broad and specific searches in the preview.
+For a handbook, optionally list broad homepage searches in the article metadata, for example `handbookQueries: [password, "password vault"]`. The handbook moves to the top only if it matches the search and active filters. The whole query must match after normal search processing, so “passwords” works like “password” but “forgot master password” keeps its usual ranking. When both handbooks list the same query, the PAX handbook comes first unless the reader filters to admins. Check both broad and specific searches in the preview.
+
+For a focused guide, use `taskQueries` only when a specific search leads readers to the wrong article. For example, `taskQueries: ["/fng", "battle buddy"]` points those searches to registration and follow-up, not regional setup. The same whole-query and filter rules apply. Check that longer searches still find related tasks.
 
 ## App labels
 

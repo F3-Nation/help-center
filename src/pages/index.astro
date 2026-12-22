@@ -9,7 +9,7 @@ const docs = (await getCollection('docs')).filter(e => e.id.startsWith('pax/') |
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const rows = docs.map(e => ({
  title: e.data.title, summary: e.data.description || '', audience: e.data.audience,
- topic: e.data.topic!, apps: e.data.apps, handbookQueries: e.data.handbookQueries,
+ topic: e.data.topic!, apps: e.data.apps, preferredQueries: e.data.handbookQueries ?? e.data.taskQueries,
  href: `${base}/${e.id.replace(/\.(md|mdx)$/, '')}/`, text: e.body || '', status: e.data.reviewStatus,
 }));
 const rendered = await Promise.all(docs.map(async (entry) => ({ entry, ...(await renderEntry(entry)) })));
@@ -28,7 +28,7 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p>
 <p id="permissions-suggestion" hidden>Looking for your role’s permissions? <a class="search-section" href={`${base}/pax/roles-and-permissions/#slackbot-permissions`}>F3 roles and permissions: Who can do what?</a></p>
 <p id="search-hint" role="status" hidden>Add a topic to your search, like “backblast” or “calendar”.</p>
-<div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-handbook-queries={JSON.stringify(r.handbookQueries)} data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
+<div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-preferred-queries={JSON.stringify(r.preferredQueries)} data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
 <footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
 <dialog id="reader" aria-labelledby="reader-title">
 <div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><div class="reader-share"><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a><button id="reader-copy" type="button">Copy link to article</button><span id="reader-copy-status" role="status"></span><input id="reader-copy-fallback" aria-label="Article link to copy" readonly hidden /></div></div>
@@ -151,9 +151,9 @@ const index=cards.map((card, order)=>{
    passages.push({text:node.textContent.replace(/\s+/g,' ').trim(),heading,anchor:node.closest('[role="tabpanel"]')?node.id:anchor});
   }
  });
- const queries: string[] = JSON.parse(card.dataset.handbookQueries ?? '[]');
- const handbookQueries = queries.map(query => queryWords(query).join(' '));
- return {card,link,order,passages,handbookQueries,title:link.textContent||'',text:section?.textContent||card.dataset.search||''};
+ const queries: string[] = JSON.parse(card.dataset.preferredQueries ?? '[]');
+ const preferredQueries = queries.map(query => queryWords(query).join(' '));
+ return {card,link,order,passages,preferredQueries,title:link.textContent||'',text:section?.textContent||card.dataset.search||''};
 });
 function highlighted(target:HTMLElement,text:string,pattern:RegExp) {
  target.replaceChildren();
@@ -196,12 +196,14 @@ function render(){
    highlighted(excerpt,(start?'…':'')+text+(end<best.text.length?'…':''),highlights);box.append(jump,excerpt);
   }
   item.card.hidden=!show;
-  // Prefer the handbook only for a whole normalized query, never for a longer task.
-  const preferred=show && item.handbookQueries.includes(query);
+  // Prefer the designated guide only for a whole normalized query.
+  // When both handbooks match, lead with PAX unless filtered to admins.
+  const preferred=show && item.preferredQueries.includes(query)
+    ? (item.card.dataset.audience==='PAX' ? 2 : 1) : 0;
   return {...item,show,preferred,score:bestScore+words.reduce((n,w)=>n+(w.test(item.title)?8:0),0)};
  });
  scored.sort((a,b)=>words.length
-  ? Number(b.preferred)-Number(a.preferred) || b.score-a.score || a.order-b.order
+  ? b.preferred-a.preferred || b.score-a.score || a.order-b.order
   : a.order-b.order
  ).forEach(item=>document.querySelector('#articles')!.append(item.card));
  const suggestion=document.querySelector<HTMLElement>('#permissions-suggestion')!;

@@ -11,6 +11,8 @@ Use **Manage Access** in F3 Admin to remove an organization role. **Do not delet
 
 Removing an app role is separate from removing Slack membership, changing the Slack workspace admin role, or ending a leadership position. Review those separately when handing over a responsibility.
 
+If the person also has access to shared passwords, [review their Password Vault roles](../password-vault/#remove-access). Removing access doesn’t change passwords they’ve already copied.
+
 ## Before you start
 
 You must have Admin access for the organization where the role is being removed, directly or through an organization above it. Editor access alone is not enough. Confirm the right person, region and role.
@@ -43,3 +45,5 @@ If the person still has access, check for an Admin assignment on an organization
 If you cannot change the assignment, contact an administrator with the required organizational scope. Do not delete the user, change their home region, or create a second profile to work around access controls.
 
 For granting access, see [Give someone Regional Admin or Editor access](../give-regional-access/). For the difference between app access, Slack administration and leadership titles, see the [handbook’s permissions section](../slackbot-guide/#permissions-who-administers-what).
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

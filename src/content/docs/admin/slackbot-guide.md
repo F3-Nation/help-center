@@ -5,6 +5,7 @@ audience: "Admin required"
 reviewStatus: "Source-reviewed draft; production UI and deployment timing not fully verified"
 topic: "Handbooks"
 apps: [slackbot]
+handbookQueries: [slack, slackbot, "F3 Nation Slackbot", "Slackbot handbook", "admin slackbot", "slackbot admin", "regional admin handbook", "slackbot settings"]
 ---
 
 Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). A **Regional Admin** has the **Admin** role for a region in F3 Nation. Being a Slack workspace admin alone does not grant that role.

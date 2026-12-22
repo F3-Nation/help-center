@@ -13,4 +13,6 @@ For local information, social links, and getting-started guidance after someone 
 
 The DM is sent when someone joins the workspace, if enabled. It cannot replace the invitation email for someone who has not joined Slack yet. Welcome channel posts are another separate delivery path.
 
-For invitation-link setup, see [Set up the Slack invite link used for FNGs](../fng-invite-setup/). For registration and reminder behavior, see [How /fng welcomes a new guy and handles follow-ups](../../pax/fng-follow-up/).
+For invitation-link setup, see [Set up the Slack invite link used for FNGs](../fng-invite-setup/). For registration and reminder behavior, see [Register an FNG and follow up on his invitation](../../pax/fng-follow-up/).
+
+Still need help? [Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

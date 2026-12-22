@@ -7,6 +7,8 @@ topic: Calendars and Qs
 apps: [slackbot, admin]
 ---
 
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
 For **every other week** or a **monthly** schedule, use the F3 Nation Slackbot. For a weekly series, use either Slack or F3 Admin. For just one date, [create a single event](../manage-single-events/#create-a-single-event) instead. PAX can also [create a one-off event with a preblast or backblast](../../pax/track-preruns/).
 
 ## Before you start
@@ -33,19 +35,42 @@ For **every other week** or a **monthly** schedule, use the F3 Nation Slackbot. 
 
 Open [F3 Admin Events](https://admin.f3nation.com/workouts) and sign in. Use this form for **every** Thursday, not every other Thursday.
 
+<Tabs>
+<TabItem label="Desktop">
+
 <section class="visual-walkthrough" aria-label="F3 Admin · Weekly event">
 <p class="walkthrough-label">F3 Admin · Weekly event</p>
 <ol>
 <li>
 <div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Check for an existing series</h3><p>Search by name and check the filters. If the event isn’t already scheduled, select <strong>Add Event</strong>.</p></div>
-<div><span class="annotated-screenshot"><img src="/media/series-new-desktop.png" alt="Events search for Thursday with no matches and Add Event at the top right." /><span class="screenshot-highlight" aria-hidden="true" style="left:87.7%;top:5%;width:10.3%;height:8%"></span></span><details><summary>Mobile view</summary><span class="annotated-screenshot"><img src="/media/series-new-mobile.png" alt="Events search for Thursday with no matches and Add Event at the top right." /><span class="screenshot-highlight" aria-hidden="true" style="left:69%;top:5%;width:27%;height:8%"></span></span></details><p class="walkthrough-image-link">View the Events search: <a href="/media/series-new-desktop.png">Desktop</a> · <a href="/media/series-new-mobile.png">Mobile</a></p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-new-desktop.png" alt="Events search for Thursday with no matches and Add Event at the top right." /><span class="screenshot-highlight" aria-hidden="true" style="left:87.7%;top:5%;width:10.3%;height:8%"></span></span><p class="walkthrough-image-link"><a href="/media/series-new-desktop.png">View the Events search</a></p></div>
 </li>
 <li>
 <div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Set the weekly schedule</h3><p>Enter the <strong>Name</strong>, <strong>Region</strong>, <strong>AO</strong> and <strong>Location</strong>. Choose <strong>Day of Week</strong> and <strong>Event Types</strong>, then set the times and <strong>Start Date</strong>. For an ongoing series, leave <strong>Set an end date</strong> unchecked.</p></div>
-<div><span class="annotated-screenshot"><picture><source media="(max-width: 650px)" srcset="/media/series-add-mobile.png" /><img src="/media/series-add-desktop.png" alt="Add Event for Thursday Study at The Landing, starting January 7, 2027, from 6:30 to 7:30 PM." /></picture><span class="screenshot-highlight" aria-hidden="true" style="left:6%;top:34%;width:42%;height:7.5%"></span><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:53%;width:42%;height:3.5%"></span></span><p class="walkthrough-image-link">View the full Add Event form: <a href="/media/series-add-desktop.png">Desktop</a> · <a href="/media/series-add-mobile.png">Mobile</a></p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-add-desktop.png" alt="Add Event for Thursday Study at The Landing, starting January 7, 2027, from 6:30 to 7:30 PM." /><span class="screenshot-highlight" aria-hidden="true" style="left:6%;top:34%;width:42%;height:7.5%"></span><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:53%;width:42%;height:3.5%"></span></span><p class="walkthrough-image-link"><a href="/media/series-add-desktop.png">View the full Add Event form</a></p></div>
 </li>
 </ol>
 </section>
+
+</TabItem>
+<TabItem label="Mobile">
+
+<section class="visual-walkthrough" aria-label="F3 Admin · Weekly event">
+<p class="walkthrough-label">F3 Admin · Weekly event</p>
+<ol>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Check for an existing series</h3><p>Search by name and check the filters. If the event isn’t already scheduled, select <strong>Add Event</strong>.</p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-new-mobile.png" alt="Events search for Thursday with no matches and Add Event at the top right." /><span class="screenshot-highlight" aria-hidden="true" style="left:69%;top:5%;width:27%;height:8%"></span></span><p class="walkthrough-image-link"><a href="/media/series-new-mobile.png">View the Events search</a></p></div>
+</li>
+<li>
+<div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Set the weekly schedule</h3><p>Enter the <strong>Name</strong>, <strong>Region</strong>, <strong>AO</strong> and <strong>Location</strong>. Choose <strong>Day of Week</strong> and <strong>Event Types</strong>, then set the times and <strong>Start Date</strong>. For an ongoing series, leave <strong>Set an end date</strong> unchecked.</p></div>
+<div><span class="annotated-screenshot"><img src="/media/series-add-mobile.png" alt="Add Event for Thursday Study at The Landing, starting January 7, 2027, from 6:30 to 7:30 PM." /><span class="screenshot-highlight" aria-hidden="true" style="left:6%;top:34%;width:42%;height:7.5%"></span><span class="screenshot-highlight" aria-hidden="true" style="left:51.5%;top:53%;width:42%;height:3.5%"></span></span><p class="walkthrough-image-link"><a href="/media/series-add-mobile.png">View the full Add Event form</a></p></div>
+</li>
+</ol>
+</section>
+
+</TabItem>
+</Tabs>
 
 For a temporary series, check **Set an end date** and choose the last day to include. If you see only **End Date**, leave it blank for an ongoing series.
 

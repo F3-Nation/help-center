@@ -5,6 +5,7 @@ audience: "PAX"
 reviewStatus: "Source-reviewed draft; production UI and deployment timing not fully verified"
 topic: "Handbooks"
 apps: [slackbot]
+handbookQueries: [slack, slackbot, "F3 Nation Slackbot", "Slackbot handbook"]
 ---
 
 The F3 Nation Slackbot brings workout planning and attendance into your region’s Slack workspace. Start here, then follow the detailed guides for the task in front of you.
