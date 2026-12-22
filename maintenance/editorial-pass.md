@@ -43,7 +43,7 @@ Each batch needs source checks for changed behavioral claims, maintained source 
 | [open-tools](../src/content/docs/pax/open-tools.md) | pax | 213 | First batch published in PR 28 |
 | [organization-and-itqs](../src/content/docs/pax/organization-and-itqs.md) | pax | 1089 | Inventory only; review pending |
 | [preblast](../src/content/docs/pax/preblast.md) | pax | 719 | Second batch published in PR 30 |
-| [region-pages-quick-guide](../src/content/docs/pax/region-pages-quick-guide.md) | pax | 222 | Inventory only; review pending |
+| [region-pages-quick-guide](../src/content/docs/pax/region-pages-quick-guide.mdx) | pax | 222 | Inventory only; review pending |
 | [slackbot-guide](../src/content/docs/pax/slackbot-guide.md) | pax | 2164 | Inventory only; review pending |
 | [take-q](../src/content/docs/pax/take-q.md) | pax | 362 | First batch published in PR 28 |
 | [track-preruns](../src/content/docs/pax/track-preruns.md) | pax | 456 | Inventory only; review pending |
