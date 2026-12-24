@@ -910,13 +910,21 @@
             "apps/slackbot/utilities/slack/orm.py",
             "apps/slackbot/features/connect.py",
             "apps/slackbot/features/calendar/ao.py",
-            "apps/slackbot/features/region.py"
+            "apps/slackbot/features/region.py",
+            "apps/slackbot/features/backblast.py",
+            "apps/slackbot/features/calendar/home.py",
+            "apps/slackbot/features/user.py",
+            "apps/slackbot/scripts/update_slack_users.py",
+            "apps/slackbot/utilities/helper_functions.py",
+            "apps/me/src/components/profile-form.tsx",
+            "apps/me/src/hooks/useProfileForm.ts",
+            "apps/me/src/app/api/profile/route.ts"
           ],
-          "accuracyReviewedRevision": "a03678391a44e1922b23925b92c1c2991b5c2a79"
+          "accuracyReviewedRevision": "e4e21241ff6dcf9c4fd6e8b6a49ed879eb7a7271"
         }
       ],
-      "accuracyReviewedAt": "2026-12-16",
-      "limitations": "Reviewed region creation, AO destination access and location handling. Historical report grouping and individual workspace configurations were not verified. Reviewed Slack AO scope and connection request/approval. Builder-only Close controls omitted on connection screens. Admin capture shows unavailable parent access. Full Admin dialogs and tables with browser-local example values, unrelated data and logos removed and Slack Block Kit Builder previews from source with F3 icon, 2026-12-16. No saves, Slack submissions or deployment verification. Editorial review 2026-12-21: Connection instructions and their existing Slack previews now maintained in the installation guide. No change to the AO transfer procedure."
+      "accuracyReviewedAt": "2026-12-24",
+      "limitations": "Reviewed Admin access, AO moves and location exceptions, Slack connection approval and start date, profile matching, home region edits, channel settings and Take Q. Launch order and calendar copies are operational advice from the Starfish/Swarming Instructions, not transfer guarantees. Existing Admin captures use synthetic examples and show an unavailable parent selector. No live split, workspace configuration, Q continuity, historical reports or production deployment verified."
     },
     {
       "article": "src/content/docs/pax/change-workout-start.md",
