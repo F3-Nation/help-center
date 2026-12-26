@@ -5,7 +5,7 @@ body{background:var(--surface);color:var(--ink)}a{color:var(--link)}
 header{background:#0c0c0c;color:white;border-bottom:3px solid #b52324;flex-wrap:wrap}
 header .brand{color:white;font-size:1rem}header .brand img{filter:invert(1)}
 header .pilot{color:#f3c4c4;background:#362123}
-header .theme-picker{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:.8rem;color:#ddd}
+header .theme-picker{display:flex;align-items:center;gap:8px;font-size:.8rem;color:#ddd}
 .theme-picker select{width:auto;background:#202124;border:1px solid #72777b;color:#fff;padding:7px 10px;border-radius:3px}
 .hero{background:#121212;background-image:linear-gradient(120deg,transparent 68%,#202020 68%);border-bottom:5px solid #b52324}
 .hero h1{text-transform:uppercase;font-weight:900;letter-spacing:-.035em;font-size:clamp(2.3rem,5vw,4.4rem)}

@@ -1,0 +1,64 @@
+---
+title: "What’s new: annual review progress and same-day workouts"
+description: "See which records still need review, confirm details in F3 Admin and spot more workouts at the same location."
+releaseDate: "2026-12-21"
+sidebar: { hidden: true }
+audience: "PAX"
+topic: "F3 websites"
+apps: [homepage, admin, map]
+reviewStatus: "Release and public dashboard checked; authenticated saves not tested"
+---
+
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
+**December 21, 2026** · You can now see how much of your region’s annual review is complete. On F3 Map, a desktop preview also tells you when there’s more than one workout at the same place on the same day.
+
+## Check your region’s progress
+
+1. Open [Last Reviewed](https://apps.f3nation.com/last-reviewed/) and choose your region under **Org**. Keep **Include sub-orgs** checked to include your AOs.
+2. Under **Review progress**, look for **Due for review**. Select **View records due** to see which listings still need attention.
+
+<Tabs>
+<TabItem label="Desktop">
+
+<a class="annotated-screenshot web-form" href="/media/review-progress-desktop.png" aria-label="Open the full-size desktop screenshot of review progress">
+<img src="/media/review-progress-desktop.png" alt="Review progress showing the percentage complete and the numbers meeting the requirement and still due." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:41%;top:47%;width:55%;height:9%"></span>
+</a>
+
+</TabItem>
+<TabItem label="Mobile">
+
+<a class="annotated-screenshot web-form" href="/media/review-progress-mobile.png" aria-label="Open the full-size mobile screenshot of review progress">
+<img src="/media/review-progress-mobile.png" alt="Review progress showing the percentage complete and the numbers meeting the requirement and still due." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:35%;top:45%;width:60%;height:10%"></span>
+</a>
+
+</TabItem>
+</Tabs>
+
+*The example shows nationwide totals. Your region’s numbers change as records are added and reviewed.*
+
+**Records edited per week** measures edits, not completed reviews. A new record can count toward progress from its creation date, even if nobody has checked it separately.
+
+## For Editors and Admins: confirm a listing
+
+In F3 Admin, check every field in the location or event before selecting **Is everything accurate?** and saving. That records today’s date. Leave the box unchecked if you’re only making an edit. [Follow the annual review steps](../../admin/annual-review/).
+
+## Find another workout at the same location
+
+On [F3 Map](https://map.f3nation.com/) on desktop, look for a note like **+1 more workout on Friday**. Select **Click to see all** to open the location details. The count depends on your [active filters](../check-ao-details/#read-workout-details-on-f3-map).
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
+
+## App versions in this release
+
+| App | Version |
+| --- | --- |
+| F3 Me | 2.6.2 |
+| F3 Map | 7.14.0 |
+| F3 Admin | 2.15.0 |
+| Region Pages | 0.3.2 |
+| Sign-in | 2.10.2 |
+| F3 Nation website | 1.13.0 |
+| API | 7.2.0 |

@@ -50,7 +50,7 @@ Use **Regions** to [turn on the Password Vault](../password-vault/#turn-on-the-v
 
 ## Annual review
 
-Use [the annual-review guide](../annual-review/) to find records due for review and record **Last Annual Review** dates on locations and events. The public due list does not require sign-in; editing records still requires the appropriate organization scope.
+Use [the annual-review guide](../annual-review/) to find records due for review and confirm location and event details with **Is everything accurate?**. The public due list does not require sign-in; editing records still requires the appropriate organization scope.
 
 ## Keep the place and the workout distinct
 

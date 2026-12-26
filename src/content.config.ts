@@ -6,6 +6,7 @@ export const collections = {
   docs: defineCollection({
     loader: docsLoader(),
     schema: docsSchema({ extend: z.object({ apps: z.array(z.enum(appIds)).refine(apps => new Set(apps).size === apps.length, 'App labels must be unique.'), audience: z.string(), reviewStatus: z.string(), topic: z.string().min(1).optional(),
+      releaseDate: z.iso.date().optional(),
       taskQueries: z.array(z.string().trim().min(1)).optional(),
       handbookQueries: z.array(z.string().trim().min(1)).optional(),
     }).superRefine((data, ctx) => {
