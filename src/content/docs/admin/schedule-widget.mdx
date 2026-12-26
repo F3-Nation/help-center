@@ -1,0 +1,55 @@
+---
+title: Add a live workout schedule to your region’s website
+description: Build a schedule widget, preview your region’s workouts and copy the HTML without an API key.
+audience: Website and integration owners
+reviewStatus: Draft; awaiting maintainer review
+topic: Regional administration
+apps: [api]
+---
+
+import ScheduleBuilder from '../../../components/ScheduleBuilder.astro';
+
+You can show upcoming workouts on your region’s website without an F3 Nation sign-in or API key. You’ll need permission to edit the website and a place to paste HTML that runs JavaScript.
+
+## Build your schedule widget
+
+1. Under **Select region**, replace the Wichita example with your region. The number beside its name is the region ID. The widget fills it in for you.
+2. Choose a **Header color** and, if you want, change the **Schedule title**. Enter your region’s public HTTPS website address to make the title a link.
+3. Check the preview. Closed workouts stay visible with a line through them unless you select **Hide closed workouts**.
+4. Select **Copy embed code**. To copy manually, open **View embed code** and copy all the HTML.
+
+<ScheduleBuilder />
+
+## Add it to your website
+
+Paste the code once, where you want the schedule to appear. Use an HTML editor, not a text block that displays the code to visitors.
+
+- **WordPress:** Use a [Custom HTML block](https://wordpress.com/support/wordpress-editor/blocks/custom-html-block/). WordPress.com requires a paid plan with hosting features activated for scripts.
+- **Squarespace:** Use a [Code block](https://support.squarespace.com/hc/en-us/articles/206543167-Code-blocks) set to **HTML** on a plan that supports JavaScript.
+- **Wix:** Use [Embed HTML](https://support.wix.com/en/article/wix-editor-embedding-a-site-or-a-widget) and adjust the frame height so the schedule fits.
+- **Plain HTML:** Paste the code inside the page’s body where the schedule should go.
+
+Preview the page on a phone and a computer. Check the region, dates and start times against a workout you know. To change the design later, copy the updated code and replace the old block.
+
+## What visitors see
+
+Each page load requests up to 150 public workouts starting on the visitor’s current date. Times are shown as scheduled, without converting to the visitor’s time zone. Scroll inside the schedule to see later dates.
+
+- **Q open** means no planned Q or Co-Q is listed. **Preblast** means an announcement was posted.
+- **Closed** applies to that date, not the entire series. The public schedule doesn’t include the closure reason.
+- **Time changed** marks a one-day change. The time shown is the updated start time.
+
+## Replace an older widget
+
+If your old website code contains a bearer token or API key, replace the entire block. Don’t paste the key into this widget. Treat a key that appeared in public page code as exposed. Ask its owner to revoke it and replace it in any other integrations that still need it.
+
+## If the schedule is blank or incomplete
+
+- **Code appears instead of workouts:** Check that the editor allows scripts and isn’t set to display code as text.
+- **The preview works but the site stays blank:** Ask your website maintainer whether the site blocks inline JavaScript or connections to `api.f3nation.com`.
+- **A workout is missing:** Check the region ID and **Hide closed workouts** setting. Private workouts aren’t included. In a busy region, later dates may fall beyond the first 150 results.
+- **The schedule won’t load:** Refresh the page. If it still fails, note the region ID, page address and error message. Don’t send credentials.
+
+## Still need help?
+
+[Find your Regional ITQ](../../pax/organization-and-itqs/#quick-start-find-someone-who-can-help).

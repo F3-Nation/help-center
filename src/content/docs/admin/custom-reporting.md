@@ -26,6 +26,8 @@ Do not post service-account keys, tokens, or private PAX records in Slack or put
 
 ## Show your region’s public schedule
 
+To add a schedule without writing code, [build a live workout schedule widget](../schedule-widget/).
+
 A website maintainer can use the public Calendar Home schedule endpoint to show upcoming workouts and Qs without an API key: `GET /v1/event-instance/calendar-home-schedule`. The request requires `regionOrgId`; optional filters include `aoOrgIds`, `startDate`, `eventTypeIds`, and `openQOnly`. Ask your Regional ITQ or website maintainer to confirm the region’s numeric ID and the current API contract before building the connection.
 
 Anonymous requests return only eligible active, non-private workouts under active organizations, series, and locations. They do not provide personalized attendance: `userId` is ignored without a session, and internal `meta` is not returned. This read-only schedule API does not authorize attendance writes or expose private workouts.
