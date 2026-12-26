@@ -1,0 +1,32 @@
+---
+const id = import.meta.env.PROD ? import.meta.env.PUBLIC_GTM_ID?.trim() : '';
+const path = Astro.url.pathname;
+---
+<script is:inline data-gtm-id={id || ''} data-page-path={path}>
+  (() => {
+    const { gtmId, pagePath } = document.currentScript.dataset;
+    if (!/^GTM-[A-Z0-9]+$/.test(gtmId) || location.origin !== 'https://help.f3nation.com') return;
+    if (pagePath.startsWith('/preview/') || pagePath !== location.pathname.replace(/\/?$/, '/')) return;
+
+    const layer = window.dataLayer = window.dataLayer || [];
+    // Make clean defaults available even to tags that initialize on container load.
+    layer.push({ 'gtm.start': Date.now(), event: 'gtm.js',
+      page_location: location.origin + pagePath, page_referrer: '' });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.referrerPolicy = 'no-referrer';
+    tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtmId;
+    document.head.append(tag);
+
+    // Only use generated paths, never search input, clicked URLs or document.referrer.
+    function view(path) {
+      layer.push({ event: 'help_page_view', page_location: location.origin + path, page_referrer: '' });
+    }
+    view(pagePath);
+    document.addEventListener('help:article-open', ({ target }) => {
+      if (target instanceof HTMLElement && target.matches('.reader-article[data-href]')) {
+        view(target.dataset.href);
+      }
+    });
+  })();
+</script>

@@ -1,4 +1,5 @@
 ---
+import Analytics from '../components/Analytics.astro';
 import AppBadges from '../components/AppBadges.astro';
 import { appLabels, appIds } from '../data/apps';
 import SiteBrand from '../components/SiteBrand.astro';
@@ -20,6 +21,7 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>F3 Tech Help</title><link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`}/><link rel="stylesheet" href={`${base}/pilot.css`}/><style>.article-card{padding:14px 16px}.article-card h3{font-size:1.14rem;line-height:1.4;margin:0 0 6px}.article-card h3 a{color:var(--ink);text-decoration:none}.article-card h3 a:hover{text-decoration:underline}.article-card p{color:var(--muted);margin:0;font-size:.94rem}.article-card .review-status{margin-top:12px;font-size:.8rem}@media(max-width:700px){.article-card{padding:12px}}.demo-label{font-size:.8rem;color:#50616b}</style></head>
 <body><a class="skip" href="#results">Skip to articles</a><header><SiteBrand /><ThemePicker /></header>
+<Analytics />
 <div class="homepage-notices"><Notices articleIds={new Set(docs.map(e=>e.id.replace(/\.(md|mdx)$/, '')))} base={base} /></div>
 <style>.homepage-notices{background:rgb(12, 12, 12);padding:12px 28px 1px}.homepage-notices:has(#notices[hidden]){display:none}@media(max-width:600px){.homepage-notices{padding:8px 16px 1px}}</style>
 <section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
@@ -76,12 +78,14 @@ document.addEventListener('click', event => {
  if(!section) return;
  event.preventDefault();
  ++copyAttempt; copyStatus.textContent = ''; copyFallback.hidden = true;
+ const openingArticle = !reader.open || section.hidden;
  if(!reader.open) opener=link;
  sections.forEach(item=>item.hidden=item!==section);
  const titleLink=[...document.querySelectorAll<HTMLAnchorElement>('#articles [data-reader-link]')].find(item=>new URL(item.href).pathname===url.pathname);
  document.querySelector('#reader-title')!.textContent=titleLink?.textContent||link.textContent;
  document.querySelector('#reader-new-tab')!.setAttribute('href',url.hash.startsWith('#search-passage-') ? url.origin+url.pathname : url.href);
  if(!reader.open) reader.showModal();
+ if(openingArticle) section.dispatchEvent(new Event('help:article-open', { bubbles: true }));
  document.body.style.overflow='hidden';reader.scrollTop=0;
  if(url.hash){
   let id='';try{id=decodeURIComponent(url.hash.slice(1));}catch{return;}
