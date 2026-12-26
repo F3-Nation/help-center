@@ -173,3 +173,38 @@ change DNS or claim the custom domain is live solely because a build passed.
 ### Browser regression checks
 
 After building, run `npx playwright install chromium` once, then `npm run test:e2e`. The tests start an isolated static preview on loopback port 8961 and stop it afterward; leave that port free. They cover related-article navigation, search excerpts and section jumps, and clearing search when selecting a topic.
+
+## Optional article analytics
+
+Tracking is off by default. The Pages build on `main` reads the repository
+Actions variable `PUBLIC_GTM_ID` (a public Google Tag Manager container ID
+starting with `GTM-`, **not** a GA4 measurement ID). Only the HTTPS production
+origin loads the container. Preview articles are excluded.
+
+Before enabling, confirm privacy and consent requirements with the site owner.
+GTM can run third-party code and read the page, including search inputs. Leave
+the variable unset until the container has been reviewed and any required
+consent controls are in place.
+
+1. In the Help Center container, configure the Google tag for the GA4 web
+   stream with `send_page_view` set to boolean `false`. Disable enhanced
+   measurement (including history and site search), user-provided data
+   collection and any other automatic tracking. Do not fire a second page
+   view on All Pages.
+2. Create data layer variables for `page_location` and `page_referrer`. Map
+   them to the same Google tag configuration fields and GA4 event parameters.
+   Use a GA4 event tag named `page_view` with a Custom Event trigger matching
+   `help_page_view`. The site supplies a clean URL and empty referrer; do
+   not fall back to the browser URL or referrer. Initialize the Google tag
+   with those values available before sending the event.
+3. Verify with synthetic data in a controlled test environment. Inspect the
+   outgoing GA requests, not just the data layer. Check for one view per
+   page load or newly opened reader article, with no search text, query,
+   fragment, original referrer or personal information. Automated tests
+   block GTM and cannot verify the published container.
+4. To enable, set the variable and rebuild and publish through the normal
+   Pages process. To disable, remove the variable and rebuild and republish.
+   After activation, verify two distinct article paths in GA4 Realtime.
+5. In GA4's **Pages and screens** report, select the date range, choose
+   **Page path and screen class**, exclude the homepage (`/`) and sort by
+   **Views** descending. Reader opens and direct visits use the same path.
