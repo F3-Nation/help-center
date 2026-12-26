@@ -4,6 +4,7 @@ description: "Help FNGs and visitors reach the right flag at the right time."
 audience: "PAX"
 reviewStatus: "December 2026 Slack discussion and operations map guidance reviewed"
 topic: "Getting started"
+taskQueries: ["share a workout"]
 apps: [map, region-pages]
 ---
 
@@ -50,5 +51,12 @@ Use **Get directions** for the meeting location. **Add to calendar** downloads a
 </div>
 
 *Use Nearby workouts to return to the list, or Get directions and the calendar icon to plan your visit.*
+
+## Share a workout or an area
+
+- **One workout:** Open its details on [F3 Map](https://map.f3nation.com/). Leave the details open and copy the address from your browser. The link opens that workout.
+- **An area:** Close the workout details, then pan or zoom to show the area you want. Copy the browser address to share that view.
+
+Open the link in a new tab before sending it. Check that it shows the intended workout or area.
 
 Regional editors can use [the annual-review guide](../../admin/annual-review/) to find records due for review and record completed checks.

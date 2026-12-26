@@ -37,6 +37,8 @@ Keep private COT details out of the Moleskine: that text can appear publicly in 
 
 Open the original backblast's edit action and confirm the event before saving. When editing is locked, the Q, Co-Qs, original poster, Site Qs, and Regional Admins can still edit the posted backblast. For an older event, move the calendar search start date backward. For date or event-tag corrections, ask your Regional ITQ for help with [single-event settings](../../admin/manage-single-events/).
 
+If someone changes the workout date, location or photo while you’re editing, saving a text-only correction keeps those updates. If you both need to change the attendance list, reopen the latest backblast before editing so you start with their changes.
+
 Site Qs and Regional Admins can also [find missing backblasts and remind the Q](../missing-backblasts/).
 
 A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same workout, ask your Regional ITQ to check the linked event. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
