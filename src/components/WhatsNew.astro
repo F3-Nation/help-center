@@ -1,0 +1,10 @@
+---
+import { getReleases } from '../data/releases';
+const [latest] = await getReleases();
+---
+{latest && <a class="whats-new" href={latest.href}>What’s New?</a>}
+<style>
+.whats-new{display:inline-flex;align-items:center;min-height:44px;margin-left:auto;padding-inline:.5rem;color:white;font:700 .94rem Arial, sans-serif;white-space:nowrap;text-decoration:none}
+.whats-new:hover,.whats-new:focus-visible{text-decoration:underline;text-underline-offset:5px}
+@media(max-width:700px){.whats-new{font-size:.85rem;padding-inline:.25rem}}
+</style>

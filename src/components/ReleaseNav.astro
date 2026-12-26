@@ -1,0 +1,19 @@
+---
+import type { getReleases } from '../data/releases';
+interface Props { id: string; releases: Awaited<ReturnType<typeof getReleases>> }
+const { id, releases } = Astro.props;
+const index = releases.findIndex(release => release.id === id);
+const older = releases[index + 1];
+const newer = releases[index - 1];
+---
+{index >= 0 && <nav class="release-nav" aria-label="Release history" data-pagefind-ignore>
+  <span>{index === 0 ? 'Latest release' : 'Archived release'} · {releases[index].label}</span>
+  {older && <a href={older.href}>← Previous release</a>}
+  {releases.length > 1 && <a href="/releases/">All releases</a>}
+  {newer && <a href={newer.href}>Next release →</a>}
+</nav>}
+<style>
+.release-nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.75rem 1rem;margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line,var(--sl-color-hairline));font-size:.95rem}
+.release-nav span{flex-basis:100%;font-weight:700}
+.release-nav a{color:var(--link,var(--sl-color-text-accent));text-underline-offset:3px}
+</style>

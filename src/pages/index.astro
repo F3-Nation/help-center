@@ -1,14 +1,18 @@
 ---
+import WhatsNew from '../components/WhatsNew.astro';
+import ReleaseNav from '../components/ReleaseNav.astro';
+import { getReleases } from '../data/releases';
 import AppBadges from '../components/AppBadges.astro';
 import { appLabels, appIds } from '../data/apps';
 import SiteBrand from '../components/SiteBrand.astro';
 import ThemePicker from '../components/ThemePicker.astro';
 import Notices from '../components/Notices.astro';
 import { getCollection, render as renderEntry } from 'astro:content';
+const releases = await getReleases();
 const docs = (await getCollection('docs')).filter(e => e.id.startsWith('pax/') || e.id.startsWith('admin/') || e.id.startsWith('troubleshooting/'));
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const rows = docs.map(e => ({
- title: e.data.title, summary: e.data.description || '', audience: e.data.audience,
+ releaseDate: e.data.releaseDate, title: e.data.title, summary: e.data.description || '', audience: e.data.audience,
  topic: e.data.topic!, apps: e.data.apps, preferredQueries: e.data.handbookQueries ?? e.data.taskQueries,
  href: `${base}/${e.id.replace(/\.(md|mdx)$/, '')}/`, text: e.body || '', status: e.data.reviewStatus,
 }));
@@ -19,7 +23,7 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 ---
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>F3 Tech Help</title><link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`}/><link rel="stylesheet" href={`${base}/pilot.css`}/><style>.article-card{padding:14px 16px}.article-card h3{font-size:1.14rem;line-height:1.4;margin:0 0 6px}.article-card h3 a{color:var(--ink);text-decoration:none}.article-card h3 a:hover{text-decoration:underline}.article-card p{color:var(--muted);margin:0;font-size:.94rem}.article-card .review-status{margin-top:12px;font-size:.8rem}@media(max-width:700px){.article-card{padding:12px}}.demo-label{font-size:.8rem;color:#50616b}</style></head>
-<body><a class="skip" href="#results">Skip to articles</a><header><SiteBrand /><ThemePicker /></header>
+<body><a class="skip" href="#results">Skip to articles</a><header><SiteBrand /><WhatsNew /><ThemePicker /></header>
 <div class="homepage-notices"><Notices articleIds={new Set(docs.map(e=>e.id.replace(/\.(md|mdx)$/, '')))} base={base} /></div>
 <style>.homepage-notices{background:rgb(12, 12, 12);padding:12px 28px 1px}.homepage-notices:has(#notices[hidden]){display:none}@media(max-width:600px){.homepage-notices{padding:8px 16px 1px}}</style>
 <section class="hero"><div class="eyebrow">LESS SEARCHING. MORE TIME IN THE GLOOM.</div><h1>A little help. <br/>A stronger region.</h1><p>Practical answers for PAX, Qs, and the people keeping F3 tech running.</p><div class="searchbox"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="What do you need help with?" aria-label="What do you need help with?"/><button id="clear">Clear</button><button id="search-done">Done</button></div></section>
@@ -28,12 +32,12 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <div class="results-head"><div><div class="eyebrow">THE KNOWLEDGE BASE</div><h2 id="heading">All articles</h2></div><span id="count" role="status">{rows.length} articles</span></div><p class="demo-label">Find your answer. Get back to the gloom.</p>
 <p id="permissions-suggestion" hidden>Looking for your role’s permissions? <a class="search-section" href={`${base}/pax/roles-and-permissions/#slackbot-permissions`}>F3 roles and permissions: Who can do what?</a></p>
 <p id="search-hint" role="status" hidden>Add a topic to your search, like “backblast” or “calendar”.</p>
-<div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-preferred-queries={JSON.stringify(r.preferredQueries)} data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
+<div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-release={r.releaseDate} data-preferred-queries={JSON.stringify(r.preferredQueries)} data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
 <footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
 <dialog id="reader" aria-labelledby="reader-title">
 <div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><div class="reader-share"><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a><button id="reader-copy" type="button">Copy link to article</button><span id="reader-copy-status" role="status"></span><input id="reader-copy-fallback" aria-label="Article link to copy" readonly hidden /></div></div>
 <div class="reader-heading"><div class="reader-brand"><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="44" height="44"/><span class="eyebrow">TECH HELP · GUIDE</span></div><h2 id="reader-title"></h2></div>
-<div id="reader-content">{rendered.map(({entry, Content}) => <section class="reader-article" data-href={`${base}/${entry.id.replace(/\.(md|mdx)$/, '')}/`} hidden><AppBadges apps={entry.data.apps} audience={entry.data.audience} /><Content /></section>)}</div>
+<div id="reader-content">{rendered.map(({entry, Content}) => <section class="reader-article" data-href={`${base}/${entry.id.replace(/\.(md|mdx)$/, '')}/`} hidden><AppBadges apps={entry.data.apps} audience={entry.data.audience} />{entry.data.releaseDate ? <><div class="release-body"><Content /></div><ReleaseNav id={entry.id} releases={releases} /></> : <Content />}</section>)}</div>
 </dialog>
 <script>
 const reader = document.querySelector<HTMLDialogElement>('#reader')!;
@@ -153,7 +157,7 @@ const index=cards.map((card, order)=>{
  });
  const queries: string[] = JSON.parse(card.dataset.preferredQueries ?? '[]');
  const preferredQueries = queries.map(query => queryWords(query).join(' '));
- return {card,link,order,passages,preferredQueries,title:link.textContent||'',text:section?.textContent||card.dataset.search||''};
+ return {card,link,order,passages,preferredQueries,title:link.textContent||'',text:(section?.querySelector('.release-body') ?? section)?.textContent || card.dataset.search || ''};
 });
 function highlighted(target:HTMLElement,text:string,pattern:RegExp) {
  target.replaceChildren();
@@ -167,7 +171,8 @@ function highlighted(target:HTMLElement,text:string,pattern:RegExp) {
 }
 function render(){
  topicSelect.value=topic;
- const terms=queryWords(input.value);
+ const releaseSearch = /^what[’']?s new[?!.]*$/i.test(input.value.trim());
+ const terms=queryWords(releaseSearch ? 'what’s new' : input.value);
  const query=terms.join(' ');
  const patterns=terms.map(wordPattern);
  const needsTopic=input.value.trim()!=='' && !patterns.length;
@@ -203,7 +208,9 @@ function render(){
   return {...item,show,preferred,score:bestScore+words.reduce((n,w)=>n+(w.test(item.title)?8:0),0)};
  });
  scored.sort((a,b)=>words.length
-  ? b.preferred-a.preferred || b.score-a.score || a.order-b.order
+  ? b.preferred-a.preferred || (releaseSearch
+    ? (b.card.dataset.release || '').localeCompare(a.card.dataset.release || '')
+    : Number(!!a.card.dataset.release) - Number(!!b.card.dataset.release)) || b.score-a.score || a.order-b.order
   : a.order-b.order
  ).forEach(item=>document.querySelector('#articles')!.append(item.card));
  const suggestion=document.querySelector<HTMLElement>('#permissions-suggestion')!;
