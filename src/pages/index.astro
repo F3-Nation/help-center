@@ -1,4 +1,5 @@
 ---
+import PrivacyLink from '../components/PrivacyLink.astro';
 import Analytics from '../components/Analytics.astro';
 import WhatsNew from '../components/WhatsNew.astro';
 import ReleaseNav from '../components/ReleaseNav.astro';
@@ -35,7 +36,7 @@ const topics = [...new Set(rows.map(r=>r.topic))].sort((a, b) => Number(b === 'H
 <p id="permissions-suggestion" hidden>Looking for your role’s permissions? <a class="search-section" href={`${base}/pax/roles-and-permissions/#slackbot-permissions`}>F3 roles and permissions: Who can do what?</a></p>
 <p id="search-hint" role="status" hidden>Add a topic to your search, like “backblast” or “calendar”.</p>
 <div id="empty" hidden><p>No matching articles. Try another phrase.</p><button id="reset">Clear all filters</button></div><div id="articles">{rows.map(r=><article data-release={r.releaseDate} data-preferred-queries={JSON.stringify(r.preferredQueries)} data-apps={r.apps.join(" ")} data-topic={r.topic} data-audience={r.audience} data-search={`${r.title} ${r.summary} ${r.text}`.toLowerCase()}><div class="article-card"><h3><a data-reader-link href={r.href}>{r.title}</a></h3><div class="search-match" hidden></div><p hidden={!r.summary || normalized(r.summary) === normalized(r.title)}>{r.summary}</p></div></article>)}</div></section></main>
-<footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a></footer>
+<footer><span>F3 Tech Help</span><a class="source-link" href={`${base}/contributing/`}>Contributor guide</a><PrivacyLink /></footer>
 <dialog id="reader" aria-labelledby="reader-title">
 <div class="reader-toolbar"><button id="reader-close" autofocus>← Back to results</button><div class="reader-share"><a id="reader-new-tab" target="_blank" rel="noopener">Open in new tab ↗</a><button id="reader-copy" type="button">Copy link to article</button><span id="reader-copy-status" role="status"></span><input id="reader-copy-fallback" aria-label="Article link to copy" readonly hidden /></div></div>
 <div class="reader-heading"><div class="reader-brand"><img src={`${base}/media/f3-logo.svg`} alt="F3 Nation" width="44" height="44"/><span class="eyebrow">TECH HELP · GUIDE</span></div><h2 id="reader-title"></h2></div>
