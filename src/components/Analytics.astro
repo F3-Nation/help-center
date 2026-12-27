@@ -1,26 +1,50 @@
 ---
-const id = import.meta.env.PROD ? import.meta.env.PUBLIC_GTM_ID?.trim() : '';
+const id = import.meta.env.PROD ? import.meta.env.PUBLIC_GA_MEASUREMENT_ID?.trim() : '';
 const path = Astro.url.pathname;
 ---
-<script is:inline data-gtm-id={id || ''} data-page-path={path}>
+<script is:inline data-ga-id={id || ''} data-page-path={path}>
   (() => {
-    const { gtmId, pagePath } = document.currentScript.dataset;
-    if (!/^GTM-[A-Z0-9]+$/.test(gtmId) || location.origin !== 'https://help.f3nation.com') return;
-    if (pagePath.startsWith('/preview/') || pagePath !== location.pathname.replace(/\/?$/, '/')) return;
+    const { gaId, pagePath } = document.currentScript.dataset;
+    if (!/^G-[A-Z0-9]{10}$/.test(gaId) || location.origin !== 'https://help.f3nation.com') return;
+    const currentPath = location.pathname.replace(/\/index\.html$/, '/').replace(/\/?$/, '/');
+    if (pagePath.startsWith('/preview/') || pagePath !== currentPath) return;
 
-    const layer = window.dataLayer = window.dataLayer || [];
-    // Make clean defaults available even to tags that initialize on container load.
-    layer.push({ 'gtm.start': Date.now(), event: 'gtm.js',
-      page_location: location.origin + pagePath, page_referrer: '' });
-    const tag = document.createElement('script');
-    tag.async = true;
-    tag.referrerPolicy = 'no-referrer';
-    tag.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtmId;
-    document.head.append(tag);
+    const layer = [];
+    function gtag() { layer.push(arguments); }
+
+    // Some tag settings run during initialization, before the config command.
+    const defaults = {
+      send_page_view: false,
+      page_location: location.origin + pagePath,
+      page_referrer: '',
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    };
+    gtag('set', defaults);
+    gtag('js', new Date());
+    gtag('config', gaId, defaults);
+
+    // Enhanced site search reads the document URL even with page_location set.
+    // Give the tag a clean document while queuing any early reader opens.
+    const frame = document.createElement('iframe');
+    frame.hidden = true;
+    frame.dataset.analytics = '';
+    frame.referrerPolicy = 'no-referrer';
+    frame.src = '/analytics.html';
+    frame.addEventListener('load', () => {
+      const doc = frame.contentDocument;
+      if (doc?.URL !== location.origin + '/analytics.html') return;
+      frame.contentWindow.dataLayer = layer;
+      const tag = doc.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
+      doc.head.append(tag);
+    }, { once: true });
+    document.body.append(frame);
 
     // Only use generated paths, never search input, clicked URLs or document.referrer.
     function view(path) {
-      layer.push({ event: 'help_page_view', page_location: location.origin + path, page_referrer: '' });
+      gtag('event', 'page_view', { page_location: location.origin + path, page_referrer: '' });
     }
     view(pagePath);
     document.addEventListener('help:article-open', ({ target }) => {

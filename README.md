@@ -176,35 +176,27 @@ After building, run `npx playwright install chromium` once, then `npm run test:e
 
 ## Optional article analytics
 
-Tracking is off by default. The Pages build on `main` reads the repository
-Actions variable `PUBLIC_GTM_ID` (a public Google Tag Manager container ID
-starting with `GTM-`, **not** a GA4 measurement ID). Only the HTTPS production
-origin loads the container. Preview articles are excluded.
+The Help Center uses GA4 directly, without a Tag Manager container. Tracking
+is off by default. Only the HTTPS production site loads the Google tag.
+Local builds served on loopback, preview hosts and preview articles do not.
 
-Before enabling, confirm privacy and consent requirements with the site owner.
-GTM can run third-party code and read the page, including search inputs. Leave
-the variable unset until the container has been reviewed and any required
-consent controls are in place.
-
-1. In the Help Center container, configure the Google tag for the GA4 web
-   stream with `send_page_view` set to boolean `false`. Disable enhanced
-   measurement (including history and site search), user-provided data
-   collection and any other automatic tracking. Do not fire a second page
-   view on All Pages.
-2. Create data layer variables for `page_location` and `page_referrer`. Map
-   them to the same Google tag configuration fields and GA4 event parameters.
-   Use a GA4 event tag named `page_view` with a Custom Event trigger matching
-   `help_page_view`. The site supplies a clean URL and empty referrer; do
-   not fall back to the browser URL or referrer. Initialize the Google tag
-   with those values available before sending the event.
-3. Verify with synthetic data in a controlled test environment. Inspect the
-   outgoing GA requests, not just the data layer. Check for one view per
-   page load or newly opened reader article, with no search text, query,
-   fragment, original referrer or personal information. Automated tests
-   block GTM and cannot verify the published container.
-4. To enable, set the variable and rebuild and publish through the normal
-   Pages process. To disable, remove the variable and rebuild and republish.
-   After activation, verify two distinct article paths in GA4 Realtime.
-5. In GA4's **Pages and screens** report, select the date range, choose
-   **Page path and screen class**, exclude the homepage (`/`) and sort by
-   **Views** descending. Reader opens and direct visits use the same path.
+1. Confirm the Help Center web stream and the site's privacy and consent
+   requirements before activation. Leave tracking off if consent controls
+   are needed but not yet in place. Disable enhanced measurement (including
+   history, site search and scroll), advertising features and user-provided
+   data collection. Automatic events can duplicate views or measure the
+   hidden frame instead of the article.
+2. For an approved rollout, set the repository Actions variable
+   `PUBLIC_GA_MEASUREMENT_ID` to the public web stream ID (`G-` followed by
+   ten uppercase letters or digits). The Pages build on `main` reads it.
+   To disable, remove the variable. Either change requires a new build and
+   publication through the normal Pages process.
+3. Check a direct article and a different article in the homepage reader.
+   Verify one `page_view` per open in GA4 Realtime and inspect network
+   requests with synthetic data. Check that URLs omit queries and fragments,
+   referrers are empty and search text is absent. The tag runs in a blank
+   same-origin frame so automatic search detection sees a clean URL.
+   This is not a security sandbox; review Google tag settings when they change.
+4. In **Pages and screens**, select a date range, choose **Page path and
+   screen class**, filter to article paths and sort by **Views** descending.
+   Reader opens and standalone visits use the same article path.
