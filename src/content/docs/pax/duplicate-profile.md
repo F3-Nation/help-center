@@ -1,39 +1,39 @@
 ---
-title: "My stats are split between two profiles. What should I do?"
-description: "Bring split attendance and history back into one profile."
+title: "How do I change my F3 email or merge profiles?"
+description: "Choose one email for F3, update your regional Slack logins and request help with split attendance or an email change."
 audience: "PAX"
-reviewStatus: "Form instructions reviewed; merge process not performed"
+reviewStatus: "Form instructions reviewed; no request submitted"
 topic: "Profiles and stats"
 apps: [me]
 ---
 
-If your attendance is split between F3 Nation profiles, request a merge into the profile you want to keep. Support performs the merge.
+Use the [F3 email change or profile merge form](https://docs.google.com/forms/d/e/1FAIpQLSdCMxf-sC-lp-A6ybZNIx562Ky3B0gVPaCtJYBZE9La3r3MWA/viewform) for either request. F3 Nation IT checks your profiles and may contact you to confirm ownership before making changes.
+
+- **Change my email address.** Choose this if you have one F3 profile and want to sign in with a different email.
+- **Merge multiple F3 profiles.** Choose this if your beatdowns, positions, admin roles or achievements are split between profiles. A merge brings them together under the email you choose.
+- **I’m not sure. Please check my profiles.** Choose this if you’re missing stats in PAX Vault and don’t know whether you have a second profile.
 
 ## Get started
 
-1. Choose the email you want to keep for F3. Use an address you expect to keep access to.
-2. Update your regional Slack logins to use that email before requesting the merge. The request form links Slack’s change-email instructions.
-3. If you cannot access an old email or already created a second Slack login, ask your Regional ITQ for help with that workspace account first.
+Choose a personal email you expect to keep. You could lose access to a work or school address.
 
-Unchanged Slack login emails can cause an old profile to be recreated after a merge.
+If you use Slack for F3, [change your Slack email](https://slack.com/help/articles/207262907-Change-your-email-address) in **each regional workspace** to match the address you want to keep. An old Slack login can cause the Slackbot to recreate an old profile after a merge.
 
-## Request the merge
+If you’ve lost access or already have a second login, ask a Slack admin in that region to deactivate the old login. If you need help, say so on the form.
 
-Open the [Request to Merge F3 Profile form](https://docs.google.com/forms/d/e/1FAIpQLSdCMxf-sC-lp-A6ybZNIx562Ky3B0gVPaCtJYBZE9La3r3MWA/viewform) and read its instructions.
+<span id="request-the-merge"></span>
 
-<section class="visual-walkthrough" aria-label="Profile merge request · Desktop">
-<p class="walkthrough-label">Profile merge request · Desktop</p>
-<ol>
-<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">01</span><h3>Choose the email to keep</h3><p>Enter it in <strong>New Email</strong>. In <strong>Old Email(s)</strong>, list the addresses for the profiles to merge.</p></div><a href="/media/profile-merge-fields.png"><img src="/media/profile-merge-fields.png" alt="Blank merge request fields including Questions?, New Email, Old Email(s), and Submit." /><span class="walkthrough-image-link">View the request fields</span></a></li>
-<li><div class="walkthrough-instruction"><span class="walkthrough-number" aria-hidden="true">02</span><h3>Review and submit</h3><p>Complete <strong>Commitment</strong>. Under <strong>Questions?</strong>, choose <strong>Yes</strong> if you want support to contact you before acting. Check the addresses, then select <strong>Submit</strong>.</p></div><a href="/media/profile-merge-form.png"><img src="/media/profile-merge-form.png" alt="Full blank Request to Merge F3 Profile form, from its instructions through Submit." /><span class="walkthrough-image-link">View the full merge request form</span></a></li>
-</ol>
-</section>
+## Submit your request
 
-The form describes moving the old profiles’ data into the retained profile and deleting the old profiles. Share the email list through the form, not a public Slack channel.
+1. Read the instructions, confirm the **Commitment** and choose the type of help you need.
+2. Enter your **F3 Name** and **Home Region**. Under **Questions?**, choose **Yes** if you want IT to contact you before making changes.
+3. In **New Email**, enter the address you want to keep. In **Old Email(s)**, enter your current address if you’re changing it, or list the other addresses you’ve used for F3 or Slack, separated by commas. If you’re unsure, share what you remember.
+4. Tell IT whether every F3 Slack workspace uses the new email. You can also indicate that you don’t use Slack or need help.
+5. Add any missing posts, affected regions or inboxes you can’t access. Don’t include passwords or sign-in codes. Check the addresses and select **Submit**.
 
 ## Check the result
 
-After support completes the merge, sign in to [F3 Me](https://me.f3nation.com/) using the retained email and check your profile. Check your combined attendance history in PAX Vault too.
+After IT completes the update, sign in to [F3 Me](https://me.f3nation.com/) with the email you chose and check your profile. After a merge, also check your attendance in PAX Vault.
 
 ## Helpful links
 
