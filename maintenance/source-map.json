@@ -232,8 +232,8 @@
       "article": "src/content/docs/pax/duplicate-profile.md",
       "status": "external-only",
       "sources": [],
-      "accuracyReviewedAt": null,
-      "limitations": "Non-code evidence identified in the pinned article: Request to Merge F3 Profile form instructions and linked Slack email-change guidance. Original form-instruction review date unknown. Underlying form and merge process were not rechecked in this mapping backfill; human processing and current instructions remain external and unverified. Targeted editorial refinement 2026-12-19: simplified existing checks and Regional ITQ routing; existing whole-article baseline retained. Current public merge form instructions and blank fields checked on 2026-12-19. New full-context desktop captures contain no entered data. No form submission, merge operation, or mobile-app capture."
+      "accuracyReviewedAt": "2026-12-27",
+      "limitations": "Reviewed the public F3 email change or profile merge form instructions, choices and blank fields on 2026-12-27. No submission, account change, Slack login update or merge performed."
     },
     {
       "article": "src/content/docs/pax/emergency-info-two-ways.mdx",
