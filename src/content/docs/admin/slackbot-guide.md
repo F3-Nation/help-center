@@ -321,11 +321,13 @@ To [assign or remove a Site Q or regional leader](../leadership-assignments/), u
 
 ## Kotter reports: who receives what?
 
-The weekly schedule has an enable switch, a send day, and a send hour labelled CST. The form describes Monday at 08:00 as its fallback when day/hour are unspecified.
+When AO reports are enabled, Slackbot sends each matching Site Q a **separate Slack direct message (DM), not an email**. The report includes only Kotters who posted most often at that AO during the home AO capture period.
 
-**AO reports to Site Qs** go to matching Site Qs based on the AO the Kotter posts at most. Rows with no Site Q match are not sent as AO reports. This is different from sending the full regional list.
+[Check or assign Site Qs](../leadership-assignments/) for each AO, not the region. If Slackbot can’t match any of an AO’s Site Qs to a Slack account in the region’s workspace, it skips that AO’s report.
 
-For the **full list**, select Regional Admins, individual recipients, or both. **Group** sends a shared conversation; **Individual** sends separate DMs. Merely enabling weekly reports does not select full-list recipients.
+Run `/f3-nation-settings` in Slack and select **Kotter Reports**. Enable weekly reports and select **Yes** for **Enable AO reports to Site Qs?** Choose the send day and hour (CST). The form lists Monday at 8 a.m. CST as the default.
+
+For the **full regional list**, select Regional Admins, individual recipients, or both. **Group** sends the list to a shared conversation. **Individual** sends separate DMs. These options don’t affect AO reports. Merely enabling weekly reports does not select full-list recipients.
 
 | Threshold | Form-described default | Meaning |
 | --- | --- | --- |
