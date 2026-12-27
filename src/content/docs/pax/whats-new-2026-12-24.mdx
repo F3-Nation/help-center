@@ -1,0 +1,54 @@
+---
+title: "What’s new: review categories and directory filters"
+description: "Compare active records by type and read long position names in the F3 organization directory."
+releaseDate: "2026-12-24"
+sidebar: { hidden: true }
+audience: "PAX"
+topic: "F3 websites"
+apps: [homepage]
+reviewStatus: "Website deployment, source and public dashboard checked"
+---
+
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
+**December 24, 2026 (UTC)** · The F3 Nation website now shows only the review categories that have active records in your selected organization. A category with nothing left to review still appears if it has active records.
+
+## See which records count
+
+1. Open [Last Reviewed](https://apps.f3nation.com/last-reviewed/) and select **By type** under **Review progress**. **Whole nation** shows every category.
+2. Choose your region under **Org**. Use **Include sub-orgs** to include its AOs. Compare the number meeting the requirement with the total for each category.
+
+<Tabs>
+<TabItem label="Desktop">
+
+<a class="annotated-screenshot web-form" href="/media/review-by-type-desktop.png" aria-label="Open the full-size desktop screenshot of review categories">
+<img src="/media/review-by-type-desktop.png" alt="Nationwide review totals by category, including Area &amp; Above." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:84%;top:8%;width:10%;height:7%"></span>
+</a>
+
+</TabItem>
+<TabItem label="Mobile">
+
+<a class="annotated-screenshot web-form" href="/media/review-by-type-mobile.png" aria-label="Open the full-size mobile screenshot of review categories">
+<img src="/media/review-by-type-mobile.png" alt="Nationwide review totals by category, including Area &amp; Above." />
+<span aria-hidden="true" class="screenshot-highlight" style="left:78%;top:7%;width:16%;height:8%"></span>
+</a>
+
+</TabItem>
+</Tabs>
+
+*In the nationwide view, **Area & Above** groups areas, territories, sectors and the nation. You won’t see that row when you select just a region.*
+
+For example, **12 of 12** with **0 due** means every active record in that category meets the requirement. A missing category means there are no active records of that type in the selected scope. [See how to complete an annual review](../../admin/annual-review/).
+
+## Read long names in the directory
+
+In the [F3 organization directory](https://apps.f3nation.com/org/), open **Table** and check the **Position** or **Role** filter. Long options wrap inside the menu so you can read the organization name when two positions have the same title.
+
+Still need help? [Find your Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help).
+
+## App version in this release
+
+| App | Version |
+| --- | --- |
+| F3 Nation website | 1.14.0 |

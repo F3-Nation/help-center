@@ -1,0 +1,36 @@
+---
+import { getReleases } from '../data/releases';
+const [latest] = await getReleases();
+---
+{latest && (
+  <a class="whats-new" href={latest.href}>
+    <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M3 9h5l12-5v16L8 15H3zM8 9v6m-4 0 2 6h4l-2-6" />
+    </svg>
+    What’s New?
+  </a>
+)}
+<style>
+  .whats-new {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    min-height: 44px;
+    margin-left: auto;
+    padding-inline: .9rem;
+    border-radius: .5rem;
+    background: #bf2529;
+    color: white;
+    font: 700 .94rem Arial, sans-serif;
+    white-space: nowrap;
+    text-decoration: none;
+  }
+  .whats-new:hover { background: #d02b30; }
+  .whats-new:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+  @media (max-width: 700px) {
+    .whats-new { font-size: .85rem; padding-inline: .6rem; gap: .3rem; }
+  }
+  @media (max-width: 415px) {
+    :global(site-search) + .whats-new svg { display: none; }
+  }
+</style>

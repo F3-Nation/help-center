@@ -1,8 +1,12 @@
 ---
 import Analytics from './Analytics.astro';
+import ReleaseNav from './ReleaseNav.astro';
+import { getReleases } from '../data/releases';
 import DefaultMarkdownContent from '@astrojs/starlight/components/MarkdownContent.astro';
 import AppBadges from './AppBadges.astro';
+const { entry } = Astro.locals.starlightRoute;
 ---
 <Analytics />
-<AppBadges apps={Astro.locals.starlightRoute.entry.data.apps ?? []} audience={Astro.locals.starlightRoute.entry.data.audience} />
+<AppBadges apps={entry.data.apps ?? []} audience={entry.data.audience} />
 <DefaultMarkdownContent><slot /></DefaultMarkdownContent>
+{entry.data.releaseDate && <ReleaseNav id={entry.id} releases={await getReleases()} />}

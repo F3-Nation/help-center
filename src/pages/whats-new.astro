@@ -1,0 +1,14 @@
+---
+import { getReleases } from '../data/releases';
+const [latest] = await getReleases();
+const href = latest?.href ?? '/';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>What’s New? | F3 Tech Help</title>
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0;url=${href}`} />
+  </head>
+  <body><a href={href}>{latest?.title ?? 'F3 Tech Help'}</a></body>
+</html>

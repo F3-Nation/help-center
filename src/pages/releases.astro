@@ -1,0 +1,26 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { getReleases } from '../data/releases';
+const releases = await getReleases();
+---
+<StarlightPage frontmatter={{ title: 'Release history', apps: [], audience: 'Everyone', reviewStatus: 'Generated from release articles', description: 'What’s new in F3 Nation apps, newest first.', tableOfContents: false, pagination: false }}>
+  <ol class="releases not-content">
+    {releases.map((release, index) => (
+      <li>
+        <time datetime={release.date}>{release.label}</time>
+        {index === 0 && <strong>Latest release</strong>}
+        <h2><a href={release.href}>{release.title}</a></h2>
+        <p>{release.summary}</p>
+      </li>
+    ))}
+  </ol>
+</StarlightPage>
+<style>
+.releases{list-style:none;padding:0}
+.releases li{padding-block:1.5rem;border-bottom:1px solid var(--sl-color-hairline)}
+.releases time,.releases strong{font-size:.9rem}
+.releases strong{margin-left:.75rem;color:var(--sl-color-text-accent)}
+.releases a{color:var(--sl-color-text-accent);text-underline-offset:3px}
+.releases h2{font-size:1.3rem;margin:.45rem 0}
+.releases p{margin:0}
+</style>
