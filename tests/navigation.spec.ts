@@ -172,6 +172,20 @@ test('notice is compact on a phone and does not overflow', async ({ page }) => {
   await expect(selectedNotice.locator('.notice-detail')).toBeHidden();
 });
 
+test('home and standalone guides load the F3 font and red header action', async ({ page }) => {
+  for (const url of ['./', './admin/edit-recurring-event/']) {
+    if (url !== './') await page.goto(url);
+    const heading = page.locator('h1').first();
+    const fonts = await heading.evaluate(async el => {
+      const style = getComputedStyle(el);
+      const faces = await document.fonts.load(style.fontWeight + ' 16px ' + style.fontFamily, 'Help');
+      return faces.map(face => face.family);
+    });
+    expect(fonts).toContain('Montserrat Variable');
+    await expect(page.locator('header .whats-new')).toHaveCSS('background-color', 'rgb(200, 16, 46)');
+  }
+});
+
 test('standalone articles share the homepage brand and selected theme', async ({ page }) => {
   await page.getByLabel('Color theme').selectOption('dark');
   const brand = page.getByRole('link', { name: 'F3 Tech Help home' });
