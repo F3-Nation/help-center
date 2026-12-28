@@ -1,0 +1,7 @@
+:root {
+  --f3-font: 'Montserrat Variable', Arial, sans-serif;
+  --f3-red: #c8102e;
+  --f3-red-dark: #a00d25;
+}
+
+h2 { font-weight: 800; }

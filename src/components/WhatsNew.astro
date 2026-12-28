@@ -18,17 +18,21 @@ const [latest] = await getReleases();
     min-height: 44px;
     margin-left: auto;
     padding-inline: .9rem;
-    border-radius: .5rem;
-    background: #bf2529;
+    background: var(--f3-red);
     color: white;
-    font: 700 .94rem Arial, sans-serif;
+    font: 800 .75rem var(--f3-font);
+    text-transform: uppercase;
+    letter-spacing: .03em;
     white-space: nowrap;
     text-decoration: none;
   }
-  .whats-new:hover { background: #d02b30; }
+  .whats-new:hover { background: var(--f3-red-dark); }
   .whats-new:focus-visible { outline: 2px solid white; outline-offset: 3px; }
   @media (max-width: 700px) {
-    .whats-new { font-size: .85rem; padding-inline: .6rem; gap: .3rem; }
+    .whats-new { padding-inline: .6rem; gap: .3rem; }
+  }
+  @media (max-width: 600px) {
+    .whats-new { font-size: .625rem; }
   }
   @media (max-width: 415px) {
     :global(site-search) + .whats-new svg { display: none; }
