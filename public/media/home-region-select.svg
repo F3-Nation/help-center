@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 190" font-family="Arial, sans-serif" fill="#20212a" font-size="16">
+  <rect width="344" height="190" fill="#f7f9fb"/>
+  <text x="18" y="29" font-weight="bold">Edit User · Trail Mix</text>
+  <text x="18" y="59" fill="#475569">Home Region</text>
+  <rect x="17" y="70" width="310" height="38" rx="7" fill="white" stroke="#8997a6"/>
+  <text x="30" y="95">Pine Valley</text>
+  <path d="m296 86 6 6 6-6M172 113v17m-6-6 6 6 6-6" stroke="#475569" stroke-width="2" fill="none"/>
+  <rect x="17" y="136" width="310" height="38" rx="7" fill="white" stroke="#a62228" stroke-width="3"/>
+  <text x="30" y="161" font-weight="bold">Cedar Ridge</text>
+  <path d="m295 155 5 5 10-11" stroke="#922424" stroke-width="3" fill="none"/>
+</svg>
