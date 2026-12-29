@@ -15,6 +15,10 @@ apps: []
 2. Allow time for the next hourly access check. If the collection is still missing after a couple of hours, ask your [Regional Admin](https://apps.f3nation.com/org/) to verify that [the vault is enabled and your role is on the correct region](../../admin/password-vault/).
 3. If you already have access to another region, check for the new collection in your existing account. If only one login is missing, ask a **Password Manager** to [check where it was saved](../../pax/password-vault-logins/#add-or-edit-a-login).
 
+## Invitation not accepted because two-step login is required
+
+Your account was created, but you haven’t joined the organization yet. [Set up two-step login](../../pax/password-vault-two-step-login/#joining-an-organization-that-requires-it), then ask the person who invited you to resend the invitation. Open the new link and sign in to accept it.
+
 ## Nobody can see the passwords
 
 When a confirmed member loses access but others still have vault roles, the **lost access** email goes to regional Password Managers, or Regional Admins if there are no managers. [Review the affected accounts](../../pax/password-vault-logins/#when-someone-leaves).

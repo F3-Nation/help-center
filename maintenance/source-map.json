@@ -1222,7 +1222,7 @@
       "status": "provisional",
       "sources": [],
       "accuracyReviewedAt": "2026-12-21",
-      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Two-step login methods and invitation requirements rechecked on 2026-12-29 against the vault configuration and server code; the rest was not rechecked. Authenticated flows and email timing not verified."
     },
     {
       "article": "src/content/docs/admin/password-vault.md",
@@ -1254,7 +1254,7 @@
       "status": "provisional",
       "sources": [],
       "accuracyReviewedAt": "2026-12-21",
-      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Authenticated flows, deployment and email timing not verified."
+      "limitations": "Reviewed F3 Nation Password Vault user guidance on 2026-12-21. Private vault sources excluded from public tracking. Two-step login methods and invitation requirements rechecked on 2026-12-29 against the vault configuration and server code; the rest was not rechecked. Authenticated flows and email timing not verified."
     }
   ]
 }
