@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 176" font-family="Arial, sans-serif" fill="#20212a" font-size="16">
+  <rect width="344" height="176" fill="#f7f9fb"/>
+  <text x="18" y="29" font-weight="bold">Admin   ›   My Users</text>
+  <rect x="16" y="43" width="312" height="38" rx="7" fill="white" stroke="#8997a6"/>
+  <g stroke="#475569" fill="none" stroke-width="2"><circle cx="35" cy="60" r="7"/><path d="m40 65 6 6"/></g>
+  <text x="56" y="68">Trail Mix</text>
+  <g font-size="14" fill="#475569"><text x="26" y="107">F3 Name</text><text x="151" y="107">Home Region</text></g>
+  <rect x="16" y="116" width="275" height="42" rx="7" fill="#fff" stroke="#a62228" stroke-width="3"/>
+  <text x="26" y="143" font-weight="bold">Trail Mix</text><text x="151" y="143">Pine Valley</text>
+  <text x="305" y="142">•••</text>
+</svg>

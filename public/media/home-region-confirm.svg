@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 178" font-family="Arial, sans-serif" fill="#20212a" font-size="16">
+  <rect width="344" height="178" fill="#f7f9fb"/>
+  <text x="18" y="30" font-size="18" font-weight="bold">Change home region?</text>
+  <text x="18" y="60">Move this member to <tspan font-weight="bold" fill="#922424">Cedar Ridge</tspan>?</text>
+  <text x="18" y="83">You may lose edit access to this</text>
+  <text x="18" y="104">member after saving.</text>
+  <rect x="17" y="123" width="129" height="38" rx="7" fill="white" stroke="#8997a6"/>
+  <text x="82" y="148" text-anchor="middle">Keep editing</text>
+  <rect x="157" y="119" width="172" height="46" rx="9" fill="none" stroke="#a62228" stroke-width="3"/>
+  <rect x="161" y="123" width="164" height="38" rx="6" fill="#20212a"/>
+  <text x="243" y="148" text-anchor="middle" fill="white" font-weight="bold">Confirm change</text>
+</svg>
