@@ -72,7 +72,7 @@ The message goes to the host region’s Slack workspace, not your home workspace
 
 If you can no longer lead, select **Take myself off Q** in that form. It removes only your assignment. Coordinate with the host region about a replacement.
 
-Remote preblast access does not grant backblast access. You may still need to join the host region’s Slack workspace to submit the backblast.
+After the workout, if you’re still the Q or Co-Q, you can [write the host region’s backblast from your own Slack workspace](../backblast/#write-a-backblast-for-another-region). If it’s already posted, make corrections in the host region’s Slack or ask a Regional Admin there.
 
 <div class="annotated-screenshot">
 <img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor excerpt showing Take myself off Q above the example preblast text." />

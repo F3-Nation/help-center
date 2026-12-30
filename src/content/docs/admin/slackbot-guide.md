@@ -16,12 +16,14 @@ Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). A **R
 2. Send `/f3-nation-settings` and confirm you see the regional administration menu.
 3. Check region information, AO/channel associations, and existing schedules before adding records.
 4. Review preblast and backblast destinations separately.
-5. Review reminders and scheduled posting times together, so Qs receive a reminder before their preblast is due.
+5. Decide whether to remind Qs and check when preblasts will post.
 6. Verify one real workflow with an authorized Q. Do not create duplicate production workouts just to test visibility.
 
 [Installation and regional connection](../install-connect/)
 
 Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a name change or [Split a region (starfish)](../split-region/) if some AOs are moving.
+
+<span id="achievements-conditional-regional-feature"></span>
 
 ## Settings menu: where each option belongs
 
@@ -43,9 +45,6 @@ Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a
 | User Settings | Your own profile |
 | Emergency Info Access | Authorized access to emergency information |
 | Help Menu | Built-in usage help |
-
-Some features are conditional. For example, Achievement Settings is restricted to configured testing regions in the inspected source. A missing button is not proof the installation failed.
-
 
 <div class="annotated-screenshot">
 <img src="/media/settings-doors.png" alt="Form excerpt illustration: Choose the settings area for the task you need to do." />
@@ -82,6 +81,7 @@ Check both settings when one kind of post goes to the right place and the other 
 
 | Option | Meaning |
 | --- | --- |
+| **Preblast reminder DMs to Qs** | Choose **Off** to stop day-before reminder messages to Qs in this workspace. This doesn’t stop automated or scheduled preblasts or backblast reminders. |
 | Preblast Reminder Time | When Qs receive the day-before reminder to prepare their preblast |
 | Automated Preblast Options: Send for Qs | Generic automated posts for events with a Q |
 | Send even if no Q | Allows generic automated posts without a Q |
@@ -92,7 +92,7 @@ Check both settings when one kind of post goes to the right place and the other 
 
 With **Send only if no Q**, a planned Q or Co-Q suppresses the generic fallback, even if that leader has no display name. A prepared preblast can still be sent at the scheduled posting time; this option does not cancel it. The preblast reminder also avoids promising a generic fallback when a planned leader is present.
 
-Set the reminder earlier than the posting times. The form labels times **CST**; check the saved setting and observed behavior around daylight-saving changes rather than assuming your phone’s local timezone controls the job.
+[Turn preblast reminder DMs off or back on](../preblast-reminders/) for the whole workspace. Check that **Preblast Reminder Time** is earlier than the posting times. The form labels times **CST**; check the saved setting and observed behavior around daylight-saving changes rather than assuming your phone’s local timezone controls the job.
 
 ### Backblast reminders
 
@@ -362,15 +362,6 @@ For custom challenge trackers and reporting access, see [custom dashboards and c
 The mapping form identifies an **Originating Channel** and assigns its records to a **Region**, **AO**, and **Event Type**. Check all four together before saving. The form notes that an archived channel may need to be unarchived to appear in the selector; changing archive state is a regional operational decision, not an automatic troubleshooting step.
 
 A channel-name match is not enough to establish that historical data belongs to the currently selected AO. Record the intended mapping before making changes, and investigate an incorrect import before re-importing a second copy.
-
-## Achievements: conditional regional feature
-
-Achievement Settings is conditional in the inspected code. Its absence in an ordinary region is not evidence of a broken permissions assignment.
-
-Where enabled, reporting can be Enabled or Disabled, with a reporting channel and three delivery modes: individual channel announcements, a daily summary, or individual PAX DMs. The DM-only mode does not use the channel; individual channel announcements can generate many notifications.
-
-An achievement definition includes name, description, image URL, award mode, period, metric, threshold, and inclusion/exclusion filters for categories, event types, and event tags. The threshold is the minimum value to earn it. Review the combination rather than assuming its title fully defines eligibility. The manual-award screen selects an achievement, PAX, and achievement date.
-
 
 ## Turn off one AO’s monthly summary
 
