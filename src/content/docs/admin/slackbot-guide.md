@@ -44,7 +44,7 @@ Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a
 | Emergency Info Access | Authorized access to emergency information |
 | Help Menu | Built-in usage help |
 
-Some features are conditional. For example, Achievement Settings is restricted to configured testing regions in the inspected source. A missing button is not proof the installation failed.
+Only participating test regions have **Achievement Settings**. If you don’t see it, that alone doesn’t mean the installation failed.
 
 
 <div class="annotated-screenshot">
@@ -180,7 +180,7 @@ The editor contains:
 | Type of entry | Dropdown, Text, or Number |
 | Dropdown options | Comma-separated choices; required for a dropdown rather than free text or a number |
 
-Use a dropdown when everyone should choose from the same vocabulary. Use Number for a metric and Text when answers genuinely vary. For example, a synthetic regional metric might be **Sandbags**, with a numeric entry, rather than several differently spelled narrative answers.
+Use a dropdown when everyone should choose from the same vocabulary. Use Number for a metric and Text when answers genuinely vary. For example, you can track sandbags and kettlebells in two separate **Number** fields. When you edit a backblast, each field keeps its own value. If a dropdown is missing, check that it has at least one nonblank option.
 
 Before deleting a field or changing its meaning, check how your region uses its historical answers and reports. The settings screen alone does not establish whether every downstream consumer will reinterpret old values.
 
@@ -239,6 +239,8 @@ The **Slack invite link** field holds the invitation destination. The same link 
 
 **Downrange backblast cross-posting** offers Off or Enabled. When enabled, backblasts in other regions that tag PAX from your region can be cross-posted into your chosen **Cross-post channel**. This destination is distinct from the normal local backblast channel.
 
+Mentions in the copy don’t notify anyone in your workspace. The original backblast keeps its mentions.
+
 ### Visiting Qs
 
 **Take Q from other regions’ calendars** offers Allowed or Not allowed. The form states visitors can still HC. Disabling remote Q signup is therefore not the same as hiding the workout or preventing attendance.
@@ -280,7 +282,7 @@ To reschedule one workout or change its time or location for one day, use [Creat
 
 ### Location editor
 
-Enter the physical meeting point, not just a recognizable park name. Review both coordinates and written address so a visitor does not navigate to a different entrance. The country field supports locations outside the US. Check the saved event’s location afterward; changing a location’s details and assigning a different location are distinct operations.
+Enter the physical meeting point, not just a recognizable park name. If you’re correcting the address without moving the pin, leave **Latitude** and **Longitude** as they are. To move the pin, update the coordinates too. Check that the pin and address point visitors to the same entrance. The country field supports locations outside the US. Check the saved event’s location afterward; changing a location’s details and assigning a different location are distinct operations.
 
 ### Private vs. Off-The-Books
 
@@ -365,11 +367,20 @@ A channel-name match is not enough to establish that historical data belongs to 
 
 ## Achievements: conditional regional feature
 
-Achievement Settings is conditional in the inspected code. Its absence in an ordinary region is not evidence of a broken permissions assignment.
+Only Regional Admins in participating test regions can award achievements manually in Slack.
 
 Where enabled, reporting can be Enabled or Disabled, with a reporting channel and three delivery modes: individual channel announcements, a daily summary, or individual PAX DMs. The DM-only mode does not use the channel; individual channel announcements can generate many notifications.
 
-An achievement definition includes name, description, image URL, award mode, period, metric, threshold, and inclusion/exclusion filters for categories, event types, and event tags. The threshold is the minimum value to earn it. Review the combination rather than assuming its title fully defines eligibility. The manual-award screen selects an achievement, PAX, and achievement date.
+An achievement definition includes name, description, image URL, award mode, period, metric, threshold, and inclusion/exclusion filters for categories, event types, and event tags. The threshold is the minimum value to earn it. Review the combination rather than assuming its title fully defines eligibility.
+
+### Award an achievement manually
+
+Select the achievement and PAX. Check **Achievement Date** before submitting. It starts on today’s date in Central time. Choose a date in the period when the PAX earned the award.
+
+- **Some PAX already earned it:** Slackbot tells you who already has it for that period and awards the others. Only new awards qualify for announcements.
+- **A PAX is inactive:** No one in that submission receives a new award. Check the names and try again with active PAX.
+- **Slackbot can’t confirm the save:** Reopen the form and use the same date and selections. This won’t duplicate awards or announce previously saved ones.
+- **The awards were saved but the announcement failed:** Don’t submit again. Resubmitting won’t resend the announcement.
 
 
 ## Turn off one AO’s monthly summary

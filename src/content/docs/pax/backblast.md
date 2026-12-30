@@ -43,6 +43,10 @@ Site Qs and Regional Admins can also [find missing backblasts and remind the Q](
 
 A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same workout, ask your Regional ITQ to check the linked event. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
 
+## Who gets notified when a backblast is copied?
+
+If a visiting PAX’s home region has [downrange cross-posting](../../admin/slackbot-guide/#backblast-cross-posting) enabled, it can receive a copy of the backblast. Only the original post can trigger mention notifications.
+
 ## Weather on your backblast
 
 The bot captures weather for the workout and can display it on the backblast, including a below-freezing Gloom Misery Index. Your region controls display through [the admin weather setting](../../admin/slackbot-guide/#weather).

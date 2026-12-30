@@ -36,6 +36,8 @@ For a workout that is not already on the calendar, follow [the one-off event gui
 - **Send a day before the event:** schedules your message for the region’s **Scheduled Preblast Time**, including messages with rich-text formatting. It is not an unscheduled draft.
 - **Automated Preblasts:** a separate regional setting that can send a basic message when the Q has not posted one.
 
+When you edit a preblast in your own region, **Event Tag** can show a tag already on the workout even if it’s no longer available for new events. Leave it selected if you want to keep it.
+
 To change only an event tag, such as VQ, ask your Regional ITQ for help with [single-event settings](../../admin/manage-single-events/).
 
 ## Saved, but not in the channel?
