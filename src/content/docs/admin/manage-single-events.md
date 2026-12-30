@@ -143,7 +143,7 @@ If you leave the name blank, it defaults to the AO name and event type. Check th
 | **Do not send auto-preblasts** | Turns off automated preblasts for this event. |
 | **Highlight on Special Events List** | Highlights the event in the calendar image channel, if enabled. |
 
-When you change **Event Tag**, choose an active tag available nationwide, to the AO, or to its parent region. An event can keep a retired tag it already has. If you remove it, you can’t add it back while it’s retired.
+Choose an active **Event Tag** available nationwide, to the AO or to its parent region. An event can keep a retired tag it already has. If you remove it, you can’t add it back while it’s retired.
 
 ## Close, reopen, or delete
 

@@ -36,8 +36,6 @@ For a workout that is not already on the calendar, follow [the one-off event gui
 - **Send a day before the event:** schedules your message for the region’s **Scheduled Preblast Time**, including messages with rich-text formatting. It is not an unscheduled draft.
 - **Automated Preblasts:** a separate regional setting that can send a basic message when the Q has not posted one.
 
-When you edit a preblast in your own region, **Event Tag** can show a tag already on the workout even if it’s no longer available for new events. Leave it selected if you want to keep it.
-
 To change only an event tag, such as VQ, ask your Regional ITQ for help with [single-event settings](../../admin/manage-single-events/).
 
 ## Saved, but not in the channel?
@@ -74,7 +72,7 @@ The message goes to the host region’s Slack workspace, not your home workspace
 
 If you can no longer lead, select **Take myself off Q** in that form. It removes only your assignment. Coordinate with the host region about a replacement.
 
-Remote preblast access does not grant backblast access. You may still need to join the host region’s Slack workspace to submit the backblast.
+After the workout, if you’re still the Q or Co-Q, you can [write the host region’s backblast from your own Slack workspace](../backblast/#write-a-backblast-for-another-region). If it’s already posted, make corrections in the host region’s Slack or ask a Regional Admin there.
 
 <div class="annotated-screenshot">
 <img src="/media/cross-region-preblast.png" alt="Cross-region preblast editor excerpt showing Take myself off Q above the example preblast text." />

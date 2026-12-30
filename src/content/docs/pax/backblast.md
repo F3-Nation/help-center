@@ -33,6 +33,16 @@ Use the [visitor attendance guide](/pax/visiting-pax-attendance/) for PAX who ar
 
 Keep private COT details out of the Moleskine: that text can appear publicly in PAX Vault and other F3 tools. Add the group photo through the supported upload field rather than relying on a Slack reply as its long-term record.
 
+## Write a backblast for another region
+
+If you were the Q or Co-Q, you can use your own Slack workspace once the workout date arrives. The host workout must be active, open and public, with no backblast posted yet.
+
+1. Send `/backblast` and select the host AO and date. Check the Q and Co-Qs. If the lineup is wrong, ask the host region to correct it first.
+2. Under **The PAX**, search by F3 name. The leaders are already included. Check who actually attended rather than counting every HC.
+3. Choose **Send now** to post in the host region’s Slack or **Save and send later** to keep a draft. Check the confirmation. If the host has no channel for the post, the backblast can be saved without appearing in Slack.
+
+Already posted? Use **Edit** on the original post in the host region’s Slack or ask a Regional Admin there for help.
+
 ## Need to correct something?
 
 Open the original backblast's edit action and confirm the event before saving. When editing is locked, the Q, Co-Qs, original poster, Site Qs, and Regional Admins can still edit the posted backblast. For an older event, move the calendar search start date backward. For date or event-tag corrections, ask your Regional ITQ for help with [single-event settings](../../admin/manage-single-events/).
@@ -42,10 +52,6 @@ If someone changes the workout date, location or photo while you’re editing, s
 Site Qs and Regional Admins can also [find missing backblasts and remind the Q](../missing-backblasts/).
 
 A Slack message's posting date is not necessarily the workout date. If two posts appear to edit the same workout, ask your Regional ITQ to check the linked event. Deleting a Slack message does not delete the underlying event, and posting another backblast can create more confusion.
-
-## Who gets notified when a backblast is copied?
-
-If a visiting PAX’s home region has [downrange cross-posting](../../admin/slackbot-guide/#backblast-cross-posting) enabled, it can receive a copy of the backblast. Only the original post can trigger mention notifications.
 
 ## Weather on your backblast
 
