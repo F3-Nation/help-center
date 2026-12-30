@@ -378,7 +378,7 @@ test('release links follow the archive order and keep dated reader links', async
   const links = page.locator('.releases h2 a');
   const dates = await page.locator('.releases time').evaluateAll(nodes => nodes.map(n => n.getAttribute('datetime')!));
   expect(dates).toEqual([...dates].sort().reverse());
-  expect(dates).toEqual(expect.arrayContaining(['2026-12-25', '2026-12-24', '2026-12-21']));
+  expect(dates).toEqual(expect.arrayContaining(['2026-12-29', '2026-12-25', '2026-12-24', '2026-12-21']));
   const latest = await links.first().getAttribute('href');
   const previous = await links.nth(1).getAttribute('href');
   await expect(page.locator('header .whats-new')).toHaveAttribute('href', latest!);
@@ -408,7 +408,7 @@ test('release search is chronological, while task searches favor guides', async 
     await page.fill('#search', query);
     const results = page.locator('#articles article:visible');
     const dates = await results.evaluateAll(nodes => nodes.map(n => n.dataset.release).filter(Boolean));
-    expect(dates.length).toBeGreaterThanOrEqual(3);
+    expect(dates.length).toBeGreaterThanOrEqual(4);
     expect(dates).toEqual([...dates].sort().reverse());
     await expect(first).toHaveAttribute('href', /whats-new-/);
   }

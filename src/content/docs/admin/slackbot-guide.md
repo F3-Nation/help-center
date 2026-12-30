@@ -92,7 +92,7 @@ Check both settings when one kind of post goes to the right place and the other 
 
 With **Send only if no Q**, a planned Q or Co-Q suppresses the generic fallback, even if that leader has no display name. A prepared preblast can still be sent at the scheduled posting time; this option does not cancel it. The preblast reminder also avoids promising a generic fallback when a planned leader is present.
 
-To resume reminders, open **Backblast & Preblast Settings**, choose **On** for **Preblast reminder DMs to Qs** and save. Check that **Preblast Reminder Time** is earlier than the posting times. The form labels times **CST**; check the saved setting and observed behavior around daylight-saving changes rather than assuming your phone’s local timezone controls the job.
+[Turn preblast reminder DMs off or back on](../preblast-reminders/) for the whole workspace. Check that **Preblast Reminder Time** is earlier than the posting times. The form labels times **CST**; check the saved setting and observed behavior around daylight-saving changes rather than assuming your phone’s local timezone controls the job.
 
 ### Backblast reminders
 

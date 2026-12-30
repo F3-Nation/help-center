@@ -76,6 +76,24 @@
       "limitations": "Candidate responsibility: install connect; mapped areas: apps/slackbot/features/connect.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial review 2026-12-21: Existing connection steps and three annotated Builder previews moved from the split guide (2026-12-16 captures; Builder-only Close controls omitted). Connection form and labels checked at a586c0db4ec85521b5c5692b790db395a533cabe. Installation SOP, permissions, approval and mobile appearance not live-tested."
     },
     {
+      "article": "src/content/docs/admin/preblast-reminders.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/scripts/preblast_reminders.py",
+            "docs/specs/slack-preblast-reminders.md"
+          ],
+          "accuracyReviewedRevision": null
+        }
+      ],
+      "accuracyReviewedAt": null,
+      "limitations": "Production source checked 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77. Existing settings illustration reused; no live save or dedicated switch capture."
+    },
+    {
       "article": "src/content/docs/admin/slackbot-guide.md",
       "status": "provisional",
       "sources": [
@@ -273,13 +291,14 @@
           "paths": [
             "apps/me/**",
             "apps/slackbot/features/user.py",
-            "apps/me/src/components/profile-form.tsx"
+            "apps/me/src/components/profile-form.tsx",
+            "apps/me/src/components/navbar.tsx"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: f3 me quick guide; mapped areas: apps/me/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Personal Information labels and save controls checked at F3-Nation/f3-nation ce0e283643d97c23c0318cc4bfabc5057c80e2c3. Existing Slack User Settings capture reused. At initial refinement, authenticated web capture and saves were not tested. Follow-up 2026-12-20: authenticated staging F3 Me desktop sections observed and captured with profile values redacted; emergency fields empty. No saves, sharing changes or uploads performed. The initial captures showed the unchanged form; mobile captures remain pending. Follow-up: captured staging desktop dirty-form Save Changes with a synthetic unsaved About Me note, restored the original field, and did not save. Earlier F3 Me mobile capture was blocked by shared-browser viewport mismatch; At that stage the Slack Builder replacement awaited sign-in. Capture update 2026-12-21: full User Settings form rendered in Slack Block Kit Builder from checked user.py FORM definitions, synthetic Example PAX, empty emergency fields. Existing F3 logo used for capture branding; modal expanded for complete field/footer visibility. Optional existing avatar image omitted for no-avatar example after Builder rejected SVG image download. No Preview in Slack or Submit action used. Desktop replacement captured. Builder modal preview mode selector is aria-disabled=true on Desktop; no mobile modal preview is offered. At that stage F3 Me mobile capture remained pending. Capture completion 2026-12-21: authenticated staging F3 Me narrow layout captured after user resized browser pane; cards stack and About Me fields use one column. Profile identifiers redacted; emergency fields empty. Mobile Save Changes captured with temporary synthetic About Me text, original restored without saving. Both web device views now share Desktop/Mobile tabs. Earlier capture gaps above are historical; no remaining available-view capture gap. Builder itself offers Desktop-only modal preview, not a mobile modal view. Live saves and sharing behavior remain untested. Editorial review 2026-12-21: Checked avatar upload, profile form, save confirmation and Slack user fields at a586c0db4ec85521b5c5692b790db395a533cabe. Reused existing images; no uploads or saves tested. Targeted review 2026-12-26 at e4e21241ff6dcf9c4fd6e8b6a49ed879eb7a7271: checked the link to the annual recap. No authenticated writes or whole-article revalidation. Targeted production source review 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77: checked email help link; existing screenshots show the older email instruction. No authenticated testing or whole-article revalidation."
+      "limitations": "Candidate responsibility: f3 me quick guide; mapped areas: apps/me/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Personal Information labels and save controls checked at F3-Nation/f3-nation ce0e283643d97c23c0318cc4bfabc5057c80e2c3. Existing Slack User Settings capture reused. At initial refinement, authenticated web capture and saves were not tested. Follow-up 2026-12-20: authenticated staging F3 Me desktop sections observed and captured with profile values redacted; emergency fields empty. No saves, sharing changes or uploads performed. The initial captures showed the unchanged form; mobile captures remain pending. Follow-up: captured staging desktop dirty-form Save Changes with a synthetic unsaved About Me note, restored the original field, and did not save. Earlier F3 Me mobile capture was blocked by shared-browser viewport mismatch; At that stage the Slack Builder replacement awaited sign-in. Capture update 2026-12-21: full User Settings form rendered in Slack Block Kit Builder from checked user.py FORM definitions, synthetic Example PAX, empty emergency fields. Existing F3 logo used for capture branding; modal expanded for complete field/footer visibility. Optional existing avatar image omitted for no-avatar example after Builder rejected SVG image download. No Preview in Slack or Submit action used. Desktop replacement captured. Builder modal preview mode selector is aria-disabled=true on Desktop; no mobile modal preview is offered. At that stage F3 Me mobile capture remained pending. Capture completion 2026-12-21: authenticated staging F3 Me narrow layout captured after user resized browser pane; cards stack and About Me fields use one column. Profile identifiers redacted; emergency fields empty. Mobile Save Changes captured with temporary synthetic About Me text, original restored without saving. Both web device views now share Desktop/Mobile tabs. Earlier capture gaps above are historical; no remaining available-view capture gap. Builder itself offers Desktop-only modal preview, not a mobile modal view. Live saves and sharing behavior remain untested. Editorial review 2026-12-21: Checked avatar upload, profile form, save confirmation and Slack user fields at a586c0db4ec85521b5c5692b790db395a533cabe. Reused existing images; no uploads or saves tested. Targeted review 2026-12-26 at e4e21241ff6dcf9c4fd6e8b6a49ed879eb7a7271: checked the link to the annual recap. No authenticated writes or whole-article revalidation. Targeted production source review 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77: checked email help link; personal and save screenshots rendered locally with synthetic profile data from the released components. No authenticated testing or whole-article revalidation."
     },
     {
       "article": "src/content/docs/pax/one-profile-many-workspaces.md",
@@ -359,6 +378,25 @@
       "limitations": "Candidate responsibility: preblast; mapped areas: apps/slackbot/features/calendar/event_preblast.py, apps/slackbot/application/preblast/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published. Screenshot follow-up 2026-12-14: Slack captures generated from pinned source builders using slack-sdk with synthetic values and rendered in Block Kit Builder, repository F3 icon substituted, native controls unchanged. Map captures use actual public UI with displayed names/address/notes/logo/count replaced by synthetic values; debug identifiers and surrounding map/workspace excluded. Captures do not test live actions. Authenticated Admin captures completed in the relevant article mapping. Targeted follow-up at f905c9147d7b736f1d5e63302e425ca49cabd423 on 2026-12-14: Written-preblast detection checks plain and rich text; scheduled-hour gate inspected. Whole-article review baseline unchanged. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Editorial refinement 2026-12-15 UTC: shorter existing instructions, consistent help links, remote-preblast coverage consolidated into preblast guide. Existing article-wide baseline retained; source spot-checks of calendar/home.py, calendar/preblast_views.py, calendar/other_region_preblast.py and backblast.py at 4a710665211445dc2cf63085eabfcdce6cff6e5b. No live save, delivery, or new screenshot capture. Remote backblast submission and posted-edit guidance checked against Slackbot ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77 on 2026-12-30. No authenticated submission or whole-article revalidation."
     },
     {
+      "article": "src/content/docs/pax/q-another-region.md",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/features/calendar/home.py",
+            "apps/slackbot/features/calendar/other_region_preblast.py",
+            "apps/slackbot/features/calendar/other_region_backblast.py",
+            "apps/slackbot/features/backblast.py",
+            "docs/specs/slack-calendar-home-other-regions.md"
+          ],
+          "accuracyReviewedRevision": null
+        }
+      ],
+      "accuracyReviewedAt": null,
+      "limitations": "Production source checked 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77. Existing menu and preblast images reused; no live signup, posting or host backblast capture."
+    },
+    {
       "article": "src/content/docs/pax/region-pages-quick-guide.mdx",
       "status": "provisional",
       "sources": [
@@ -366,13 +404,15 @@
           "repository": "F3-Nation/f3-nation",
           "paths": [
             "apps/region-pages/**",
-            "apps/region-pages/src/components/workout-card.tsx"
+            "apps/region-pages/src/components/workout-card.tsx",
+            "apps/map/src/app/_components/map/desktop-location-panel-content.tsx",
+            "packages/api/src/router/map/location.ts"
           ],
           "accuracyReviewedRevision": null
         }
       ],
       "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: region pages quick guide; mapped areas: apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Public Region Pages directory search and Wichita page controls observed 2026-12-20. New directory search capture contains public region name only; no personal records or contact fields. Existing workout-filter capture reused. No geolocation permission granted. Follow-up: observed and captured public directory and expanded Filter Workouts at 390px; mobile day/type controls are dropdowns. No geolocation granted. Editorial review 2026-12-21: Adjusted wording, structure or related links only; existing accuracy baseline retained. Targeted production source review 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77: checked schedule labels; also observed monthly labels on a public region page. No authenticated testing or whole-article revalidation."
+      "limitations": "Candidate responsibility: region pages quick guide; mapped areas: apps/region-pages/**. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial refinement 2026-12-20: clearer task steps and numbered visual layout; existing accuracy baseline retained. Public Region Pages directory search and Wichita page controls observed 2026-12-20. New directory search capture contains public region name only; no personal records or contact fields. Existing workout-filter capture reused. No geolocation permission granted. Follow-up: observed and captured public directory and expanded Filter Workouts at 390px; mobile day/type controls are dropdowns. No geolocation granted. Editorial review 2026-12-21: Adjusted wording, structure or related links only; existing accuracy baseline retained. Targeted production source review 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77: checked schedule labels; also observed monthly labels on a public region page. No authenticated testing or whole-article revalidation. Public Map and Region Pages cards captured 2026-12-30 with synthetic workout details."
     },
     {
       "article": "src/content/docs/pax/slackbot-guide.md",
@@ -485,6 +525,34 @@
       ],
       "accuracyReviewedAt": "2026-12-26",
       "limitations": "Website only, dated by deployment in UTC. Public nationwide breakdown captured December 26. Directory wrapping checked against source. The other applications rolled out separately."
+    },
+    {
+      "article": "src/content/docs/pax/whats-new-2026-12-29.mdx",
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "apps/slackbot/features/calendar/home.py",
+            "apps/slackbot/features/calendar/other_region_preblast.py",
+            "apps/slackbot/features/calendar/other_region_backblast.py",
+            "apps/slackbot/features/backblast.py",
+            "docs/specs/slack-calendar-home-other-regions.md",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/slack/forms.py",
+            "apps/slackbot/scripts/preblast_reminders.py",
+            "docs/specs/slack-preblast-reminders.md",
+            "apps/region-pages/src/components/workout-card.tsx",
+            "apps/map/src/app/_components/map/desktop-location-panel-content.tsx",
+            "packages/api/src/router/map/location.ts",
+            "apps/me/src/components/profile-form.tsx",
+            "packages/api/src/router/event.ts"
+          ],
+          "accuracyReviewedRevision": null
+        }
+      ],
+      "accuracyReviewedAt": null,
+      "limitations": "Production source checked 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77. Selected production highlights; API at afacd2cfdf5cff5ee741b182bcc3c97257eb7563. No authenticated flows tested."
     },
     {
       "article": "src/content/docs/pax/whats-new-2026-12-25.mdx",

@@ -35,7 +35,7 @@ Keep private COT details out of the Moleskine: that text can appear publicly in 
 
 ## Write a backblast for another region
 
-If you were the Q or Co-Q, you can use your own Slack workspace once the workout date arrives. The host workout must be active, open and public, with no backblast posted yet.
+[Leading a workout in another region](../q-another-region/)? If you were the Q or Co-Q, you can use your own Slack workspace once the workout date arrives. The host workout must be active, open and public, with no backblast posted yet.
 
 1. Send `/backblast` and select the host AO and date. Check the Q and Co-Qs. If the lineup is wrong, ask the host region to correct it first.
 2. Under **The PAX**, search by F3 name. The leaders are already included. Check who actually attended rather than counting every HC.

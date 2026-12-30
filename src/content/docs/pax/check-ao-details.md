@@ -31,7 +31,7 @@ When reporting a correction, separate **where to meet** from **what to expect**.
 
 Use **Filters** to narrow results, including the **This weekend** quick pick. On a phone, Filters opens its own view; return to the map after choosing your options. Check active filters before assuming a workout was removed.
 
-For workouts that meet monthly or skip weeks, check the **next date** on F3 Map, not just the weekday. Even if that date is more than 30 days away, it can appear on the map. Check for a closure before you travel.
+For workouts that meet monthly or skip weeks, check the **next date** on F3 Map, not just the weekday. Even if that date is more than 30 days away, it can appear on the map. Check for a closure before you travel. [Compare a monthly workout on Region Pages and F3 Map](../region-pages-quick-guide/#check-how-often-a-workout-meets).
 
 Prefer a lighter view? Open **Settings**, then choose **Light** under **Theme**. **Dark** and **System** are also available.
 

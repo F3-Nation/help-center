@@ -37,17 +37,7 @@ After you take the Q, the workout no longer appears in the open-slot list.
 
 ## Take the Q in a nearby region
 
-You can sign up from your own region’s Slack calendar when the host region allows it.
-
-1. Open `/f3-calendar` in your region’s Slack workspace.
-2. Expand the filters if they are hidden. Select a region under **Nearby regions**, or search for it under **Other regions**.
-3. Clear any AO or location filters that would exclude the workout, then turn on **Show only open Q slots**.
-4. Find the workout, check its region, AO, date, time, and location, then choose **Take Q** from its **…** menu.
-5. Turn off **Show only open Q slots**, turn on **Show only my events**, and check that you are listed as Q.
-
-**Take Q** appears only when the slot is open and the host region has enabled **Take Q from other regions’ calendars**. If it is missing, contact your [Regional ITQ](../organization-and-itqs/#quick-start-find-someone-who-can-help) for help coordinating with the host region.
-
-After signup, you can [edit the event’s preblast from your home calendar](../calendar-views/#edit-a-preblast-for-another-region). This does not give you access to every tool in the host region’s Slack workspace.
+If the host allows it, you can [take the Q, write the preblast and submit the backblast from your home Slack workspace](../q-another-region/).
 
 ## HC and Q assignments are different
 
