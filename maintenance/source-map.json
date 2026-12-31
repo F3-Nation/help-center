@@ -67,13 +67,21 @@
           "paths": [
             "apps/slackbot/features/connect.py",
             "apps/slackbot/utilities/slack/forms.py",
-            "apps/slackbot/README.md"
+            "apps/slackbot/README.md",
+            "apps/slackbot/main.py",
+            "apps/slackbot/utilities/helper_functions.py",
+            "apps/slackbot/utilities/slack_tokens/**",
+            "apps/slackbot/utilities/routing.py",
+            "apps/slackbot/features/config.py",
+            "apps/slackbot/utilities/database/special_queries.py",
+            "apps/slackbot/features/calendar/home.py",
+            "apps/slackbot/tests/utilities/slack_tokens/test_store_postgres.py"
           ],
-          "accuracyReviewedRevision": null
+          "accuracyReviewedRevision": "db28a274dbb78d25ecd4630b9172685919e66a9b"
         }
       ],
-      "accuracyReviewedAt": null,
-      "limitations": "Candidate responsibility: install connect; mapped areas: apps/slackbot/features/connect.py. Source-area candidates selected by article topic and repository tree inspection; handlers, permissions, tests and all article instructions have not been exhaustively traced. Earlier local mapping-only inspection on 2026-12-10 used F3-Nation/f3-nation 4f5b5e92fa66b78bfa3a79ace309296d3cb5baf1; this older checkout is not current-main evidence, an accuracy-reviewed revision, or evidence of deployment. External Slack behavior, SOPs, regional configuration and downstream consumers remain unverified where relevant. Remote main tree cross-check via read-only GitHub API on 2026-12-10 at 662d29e3d96229324014d1d2fddedf9ef1897696 confirmed candidate paths exist; local inspection pin above is older. Changes between pins and full behavioral accuracy remain unaudited. Editorial review 2026-12-21: Existing connection steps and three annotated Builder previews moved from the split guide (2026-12-16 captures; Builder-only Close controls omitted). Connection form and labels checked at a586c0db4ec85521b5c5692b790db395a533cabe. Installation SOP, permissions, approval and mobile appearance not live-tested."
+      "accuracyReviewedAt": "2026-12-31",
+      "limitations": "Checked the installation guide, workspace installation handling, regional admin checks, settings menus, calendar command and separate connection approval flow. Existing connection images are desktop Builder previews from 2026-12-16. No live reinstall, migration, channel delivery or deployment verification; workspace policies and recovery outcomes may vary."
     },
     {
       "article": "src/content/docs/admin/preblast-reminders.md",
