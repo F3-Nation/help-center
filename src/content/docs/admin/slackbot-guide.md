@@ -19,7 +19,7 @@ Use this handbook alongside the [PAX handbook](../../pax/slackbot-guide/). A **R
 5. Decide whether to remind Qs and check when preblasts will post.
 6. Verify one real workflow with an authorized Q. Do not create duplicate production workouts just to test visibility.
 
-[Installation and regional connection](../install-connect/)
+[Install the Slackbot and connect your region](../install-connect/) or [reinstall the Slackbot in an already-connected workspace](../install-connect/#reinstall-the-slackbot).
 
 Keeping the same Slack workspace? See [Rename a region](../rename-region/) for a name change or [Split a region (starfish)](../split-region/) if some AOs are moving.
 
