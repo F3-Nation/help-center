@@ -1,0 +1,145 @@
+<schedule-builder>
+  <div class="settings">
+    <label>Select region<select name="region"><option value="36533">Wichita · 36533</option></select></label>
+    <label>Schedule title<input name="title" maxlength="80" placeholder="F3 Wichita" /></label>
+    <label>Website (optional)<input type="url" name="website" placeholder="https://example.org" /></label>
+    <label>Header color<select name="color">
+      <option value="#17364a">Midnight blue</option><option value="#171717">Black</option>
+      <option value="#126358">Evergreen</option><option value="#982d2d">Brick red</option>
+    </select></label>
+    <label class="hide"><input type="checkbox" name="hide" /> Hide closed workouts</label>
+    <div role="status" class="directory">Loading regions…</div>
+  </div>
+  <strong>Live preview</strong>
+  <iframe title="Schedule preview" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe>
+  <button type="button" disabled>Copy embed code</button>
+  <span role="status"></span>
+  <details><summary>View embed code</summary><textarea aria-label="Embed HTML" readonly rows="5"></textarea></details>
+</schedule-builder>
+<style>
+  schedule-builder { display:block; padding:clamp(12px,3vw,22px); border-radius:14px; border:1px solid #cbd8de;
+    background:#f5f8fa; color:#17364a; color-scheme:light; font:16px/1.5 system-ui,sans-serif }
+  schedule-builder :where(*) { box-sizing:border-box; margin:0; min-width:0 }
+  schedule-builder .settings { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:14px; margin-bottom:18px }
+  label, summary { font-size:14px; font-weight:650 }
+  input:not([type=checkbox]), select, textarea { display:block; width:100%; background:white; color:#17364a;
+    border:1px solid #879ca9; border-radius:6px; padding:9px; font:400 16px/1.4 system-ui; margin-top:5px }
+  .hide { display:flex; align-items:center; gap:8px }
+  input[type=checkbox] { width:18px; height:18px; accent-color:#126358 }
+  schedule-builder iframe { display:block; width:100%; height:470px; border:0; margin:8px 0 16px; background:white; border-radius:12px }
+  button { background:#126358; color:white; font:inherit; font-weight:650; border:0; padding:11px 16px; border-radius:7px; cursor:pointer }
+  button:disabled { opacity:.55; cursor:not-allowed }
+  summary { cursor:pointer }
+  schedule-builder details { margin-top:12px }
+  textarea { font:13px/1.5 monospace }
+  .directory:empty { display:none }
+  [role=status] { font-size:14px }
+</style>
+<script>
+  import script from '../lib/schedule-embed.js?raw';
+
+  class ScheduleBuilder extends HTMLElement {
+    connectedCallback() {
+      const article = this.closest('.reader-article');
+      if (!article) {
+        this.start();
+        return;
+      }
+      const observer = new IntersectionObserver(entries => {
+        if (!entries.some(entry => entry.isIntersecting)) return;
+        observer.disconnect();
+        this.start();
+      });
+      observer.observe(article);
+    }
+
+    async start() {
+      const region = this.querySelector('select')!;
+      const title = this.querySelector<HTMLInputElement>('[name=title]')!;
+      const website = this.querySelector<HTMLInputElement>('[name=website]')!;
+      const color = this.querySelector<HTMLSelectElement>('[name=color]')!;
+      const hide = this.querySelector<HTMLInputElement>('[name=hide]')!;
+      const preview = this.querySelector('iframe')!;
+      const copy = this.querySelector('button')!;
+      const code = this.querySelector('textarea')!;
+      const message = this.querySelector('span')!;
+      const directory = this.querySelector<HTMLElement>('.directory')!;
+      let timer: number;
+
+      function update() {
+        clearTimeout(timer);
+        let url = '';
+        if (website.value) {
+          try {
+            const parsed = new URL(website.value);
+            if (parsed.protocol !== 'https:' || parsed.username || parsed.password) throw new Error();
+            url = parsed.href;
+          } catch {
+            message.textContent = 'Enter an HTTPS website address without sign-in details.';
+            copy.disabled = true;
+            code.value = '';
+            preview.srcdoc = '';
+            return;
+          }
+        }
+        message.textContent = '';
+        copy.disabled = false;
+        const host = document.createElement('div');
+        Object.assign(host.dataset, { region: region.value, title: title.value.trim() || title.placeholder,
+          color: color.value, website: url, hide: String(hide.checked) });
+        // The browser serializes user input as attributes, never as executable JavaScript.
+        code.value = host.outerHTML + '<script>' + script + '</' + 'script>';
+        timer = window.setTimeout(() => {
+          preview.srcdoc = '<!doctype html><body style="margin:0;--f3-height:100vh">' + code.value;
+        }, 250);
+      }
+
+      region.onchange = () => {
+        title.value = '';
+        title.placeholder = 'F3 ' + region.selectedOptions[0].dataset.name;
+        website.value = '';
+        update();
+      };
+      for (const control of [title, website, color, hide]) control.oninput = update;
+      copy.onclick = async () => {
+        try {
+          await navigator.clipboard.writeText(code.value);
+          message.textContent = 'Embed code copied.';
+        } catch {
+          this.querySelector('details')!.open = true;
+          code.select();
+          message.textContent = 'Copy the selected HTML using your device’s Copy command.';
+        }
+      };
+      update();
+      try {
+        const regions = new Map<number, string>();
+        for (let page = 0; ; page++) {
+          const response = await fetch('https://api.f3nation.com/v1/org?orgTypes=region&pageSize=100&pageIndex=' + page,
+            { credentials: 'omit' });
+          if (!response.ok) throw new Error();
+          const { orgs, total } = await response.json();
+          const before = regions.size;
+          for (const org of orgs) regions.set(org.id, org.name);
+          if (regions.size === before) throw new Error();
+          if (regions.size >= total) break;
+        }
+        const options = Array.from(regions).sort((a,b) => a[1].localeCompare(b[1])).map(([id,name]) => {
+          const option = new Option(name + ' · ' + id, String(id));
+          option.dataset.name = name;
+          return option;
+        });
+        region.replaceChildren(...options);
+        region.value = '36533';
+        if (!region.value) {
+          region.selectedIndex = 0;
+          region.dispatchEvent(new Event('change'));
+        }
+        directory.textContent = '';
+      } catch {
+        directory.textContent = 'Only the Wichita example is available. Reload to retry the region list.';
+      }
+    }
+  }
+  customElements.define('schedule-builder', ScheduleBuilder);
+</script>

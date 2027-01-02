@@ -110,6 +110,23 @@
       "limitations": "Production source checked 2026-12-30 at ad9c5c6df52b74ff855633e27a2a8bdb07aa3c77. Existing settings illustration reused; no live save or dedicated switch capture."
     },
     {
+      "article": "src/content/docs/admin/schedule-widget.mdx",
+      "status": "verified",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/api/src/router/org.ts",
+            "packages/api/src/router/event-instance.ts",
+            "packages/api/src/router/api-key.ts"
+          ],
+          "accuracyReviewedRevision": "ce0e283643d97c23c0318cc4bfabc5057c80e2c3"
+        }
+      ],
+      "accuracyReviewedAt": "2026-12-21",
+      "limitations": "Checked public region and schedule contracts, key roles and anonymous live responses. The inspected source revision is not a deployment guarantee. Website builder guidance is based on vendor documentation, not authenticated editor tests."
+    },
+    {
       "article": "src/content/docs/admin/slackbot-guide.md",
       "status": "provisional",
       "sources": [

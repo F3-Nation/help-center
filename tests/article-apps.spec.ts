@@ -4,7 +4,7 @@ test('app filtering combines with role, survives search, and resets', async ({ p
   await page.goto('./');
   const app = page.getByRole('combobox', { name: 'Filter articles by app', exact: true });
   await app.selectOption('api');
-  await expect(page.locator('#articles article:visible')).toHaveCount(2);
+  await expect(page.locator('#articles article:visible')).toHaveCount(3);
   await page.locator('#search').fill('attendance');
   await expect(page.locator('#articles article:visible').first()).toHaveAttribute('data-apps', /api/);
   await page.locator('#audience').selectOption('PAX');
