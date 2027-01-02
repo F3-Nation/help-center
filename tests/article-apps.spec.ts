@@ -8,6 +8,8 @@ test('app filtering combines with role, survives search, and resets', async ({ p
   await page.locator('#search').fill('attendance');
   await expect(page.locator('#articles article:visible').first()).toHaveAttribute('data-apps', /api/);
   await page.locator('#audience').selectOption('PAX');
+  await expect(page.locator('#articles article:visible [data-reader-link]')).toHaveText(['Custom dashboards and challenge trackers']);
+  await page.locator('#search').fill('technical checklist');
   await expect(page.locator('#empty')).toBeVisible();
   await page.getByRole('button', { name: 'Clear all filters' }).click();
   await expect(app).toHaveValue('');
