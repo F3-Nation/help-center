@@ -30,10 +30,18 @@
     },
     {
       "article": "src/content/docs/admin/custom-reporting.md",
-      "status": "external-only",
-      "sources": [],
+      "status": "provisional",
+      "sources": [
+        {
+          "repository": "F3-Nation/f3-nation",
+          "paths": [
+            "packages/api/src/router/event-instance.ts"
+          ],
+          "accuracyReviewedRevision": null
+        }
+      ],
       "accuracyReviewedAt": null,
-      "limitations": "Non-code evidence identified in the pinned article: supplied December 2026 data-access support discussion; exact discussion day unknown. Only the article evidence description was checked on 2026-12-10, not the underlying discussion or current BigQuery access policy. Access approval remains external; accuracy review not performed. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Editorial review 2026-12-21: Adjusted wording, structure or related links only; existing accuracy baseline retained."
+      "limitations": "Non-code evidence identified in the pinned article: supplied December 2026 data-access support discussion; exact discussion day unknown. Only the article evidence description was checked on 2026-12-10, not the underlying discussion or current BigQuery access policy. Access approval remains external; accuracy review not performed. Targeted additional-release review on 2026-12-14 at f905c9147d7b736f1d5e63302e425ca49cabd423: newly added claims checked against relevant source handlers, forms and contracts. Whole-article baseline retained. No authenticated save, Slack action or full live Map flow tested. Public schedule probe with synthetic invalid region ID returned input validation, not proof of successful schedule delivery. No new media or production data published. Combined release integration/privacy review on 2026-12-14: article text and referenced images inspected; reused real-location workout image replaced with synthetic Map capture, and preblast image cropped to exclude unrelated person-naming help text. Public product/UI names and established demo AO labels retained; no real member contact or location records in audited final media. Scope limited to affected articles and referenced media, not all repository content or Git history. Editorial review 2026-12-21: Adjusted wording, structure or related links only; existing accuracy baseline retained. Targeted review 2027-01-02 UTC: supplied F3 access guidance, signed-out F3 Data Analytics group page and Google Groups Help (1067205) confirm the destination and general request wording. The signed-in form, approval process and effective permissions were not tested. The public schedule API path is a candidate only; no new code review or whole-article baseline."
     },
     {
       "article": "src/content/docs/admin/fng-invite-setup.md",
