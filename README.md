@@ -173,3 +173,30 @@ change DNS or claim the custom domain is live solely because a build passed.
 ### Browser regression checks
 
 After building, run `npx playwright install chromium` once, then `npm run test:e2e`. The tests start an isolated static preview on loopback port 8961 and stop it afterward; leave that port free. They cover related-article navigation, search excerpts and section jumps, and clearing search when selecting a topic.
+
+## Optional article analytics
+
+The Help Center uses GA4 directly, without a Tag Manager container. Tracking
+is off by default. Only the HTTPS production site loads the Google tag.
+Local builds served on loopback, preview hosts and preview articles do not.
+
+1. Confirm the Help Center web stream and the site's privacy and consent
+   requirements before activation. Leave tracking off if consent controls
+   are needed but not yet in place. Disable enhanced measurement (including
+   history, site search and scroll), advertising features and user-provided
+   data collection. Automatic events can duplicate views or measure the
+   hidden frame instead of the article.
+2. For an approved rollout, set the repository Actions variable
+   `PUBLIC_GA_MEASUREMENT_ID` to the public web stream ID (`G-` followed by
+   ten uppercase letters or digits). The Pages build on `main` reads it.
+   To disable, remove the variable. Either change requires a new build and
+   publication through the normal Pages process.
+3. Check a direct article and a different article in the homepage reader.
+   Verify one `page_view` per open in GA4 Realtime and inspect network
+   requests with synthetic data. Check that URLs omit queries and fragments,
+   referrers are empty and search text is absent. The tag runs in a blank
+   same-origin frame so automatic search detection sees a clean URL.
+   This is not a security sandbox; review Google tag settings when they change.
+4. In **Pages and screens**, select a date range, choose **Page path and
+   screen class**, filter to article paths and sort by **Views** descending.
+   Reader opens and standalone visits use the same article path.
