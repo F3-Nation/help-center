@@ -1,6 +1,6 @@
 ---
 title: "Set up two-step login for the F3 Nation Password Vault"
-description: "Add an authenticator app, passkey or security key and keep a recovery code in case you lose your device."
+description: "Add an authenticator app, passkey, security key or email codes and keep a recovery code in case you lose your device."
 audience: "PAX"
 reviewStatus: "Password Vault guidance reviewed; authenticated procedures not tested"
 topic: "Getting started"
@@ -16,9 +16,14 @@ Two-step login asks for more than your master password. F3 Nation requires it fo
 3. Choose a method:
    - **Authenticator app**: select **Manage**, scan the QR code with your authenticator app and enter the six-digit code it generates.
    - **Passkey** or **FIDO2 WebAuthn**: follow the prompts to register your device or security key.
+   - **Email**: get a code by email each time you’re asked for a second step. An app, passkey or security key is safer. Don’t use email codes if other people can read your inbox.
 4. Confirm that your method is enabled. Save your **recovery code** somewhere secure **outside** the F3 vault, such as a printed copy in a safe place.
 
-Email codes aren’t available for two-step login on this vault.
+## Joining an organization that requires it
+
+Some vault organizations require two-step login for every member. When you create your account from one of their invitations, email codes are turned on for you. Check your inbox for the code when you sign in. You can add a safer method later using the steps above.
+
+If you already have an account without two-step login, set it up first. Then open the invitation link again and sign in to accept it. If the link takes you to account creation instead, ask the person who invited you to resend the invitation.
 
 ## Lost your phone or security key?
 
